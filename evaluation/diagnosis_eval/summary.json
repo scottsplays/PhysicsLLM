@@ -1,0 +1,61 @@
+{
+ "cases": 325,
+ "steps": 13,
+ "overall": {
+  "n": 325,
+  "correct": 325
+ },
+ "correct_accepted": 63,
+ "correct_total": 63,
+ "wrong_rejected": 262,
+ "wrong_total": 262,
+ "by_kind": {
+  "formula|algebraic": {
+   "n": 10,
+   "correct": 10
+  },
+  "formula|conceptual": {
+   "n": 2,
+   "correct": 2
+  },
+  "formula|correct": {
+   "n": 10,
+   "correct": 10
+  },
+  "number|algebraic": {
+   "n": 87,
+   "correct": 87
+  },
+  "number|conceptual": {
+   "n": 22,
+   "correct": 22
+  },
+  "number|correct": {
+   "n": 53,
+   "correct": 53
+  },
+  "number|numerical": {
+   "n": 44,
+   "correct": 44
+  },
+  "number|units": {
+   "n": 97,
+   "correct": 97
+  }
+ },
+ "confusion": {
+  "algebraic|algebraic": 97,
+  "conceptual|conceptual": 24,
+  "correct|correct": 63,
+  "numerical|numerical": 44,
+  "units|units": 97
+ },
+ "sympy": true,
+ "combined_slips": {
+  "n": 66,
+  "rejected": 66,
+  "labels": {
+   "conceptual": 66
+  }
+ }
+}

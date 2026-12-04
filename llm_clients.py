@@ -42,7 +42,19 @@ EXTRA_MODELS = {
     "gemini-3.1-pro-preview": {"provider": "gemini", "id": "gemini-3.1-pro-preview",
                                "label": "Gemini 3.1 Pro (Google)", "size": "large hosted"},
 }
-ALL_MODELS = {**MODELS, **EXTRA_MODELS}
+# Open-weight models on this computer's GPU (local_models.py); evaluated with run_open_models.py.
+LOCAL_MODELS = {
+    "qwen2.5-1.5b": {"provider": "local", "id": "Qwen/Qwen2.5-1.5B-Instruct",
+                     "label": "Qwen 2.5 1.5B (local GPU)", "size": "open, 1.5B"},
+    "llama3.2-1b": {"provider": "local", "id": "meta-llama/Llama-3.2-1B-Instruct",
+                    "label": "Llama 3.2 1B (local GPU)", "size": "open, 1B"},
+    # Stronger small models that still fit a 6 GB GPU in float16 (not yet evaluated):
+    "qwen3-1.7b": {"provider": "local", "id": "Qwen/Qwen3-1.7B",
+                   "label": "Qwen3 1.7B (local GPU)", "size": "open, 1.7B, reasoning"},
+    "qwen2.5-math-1.5b": {"provider": "local", "id": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+                          "label": "Qwen2.5-Math 1.5B (local GPU)", "size": "open, 1.5B, math-tuned"},
+}
+ALL_MODELS = {**MODELS, **EXTRA_MODELS, **LOCAL_MODELS}
 
 KEY_NAMES = {
     "openai": ("OPENAI_API_KEY",),
@@ -105,6 +117,9 @@ def _find_key(provider):
 
 
 def has_key(provider):
+    if provider == "local":
+        import local_models
+        return local_models.available()
     return provider == "slm" or bool(get_key(provider))
 
 
@@ -247,6 +262,9 @@ def chat(model_key, system, user, temperature=0.2, max_tokens=1500, retries=2, t
     provider = spec["provider"]
     if provider == "slm":
         raise ValueError("PhysicsSLM is local; use slm_adapter.answer().")
+    if provider == "local":
+        import local_models
+        return local_models.chat(model_key, system, user, temperature, max_tokens)
     key = get_key(provider)
     if not key:
         return Reply("", model_key, 0.0, error=f"No API key for {provider}.")

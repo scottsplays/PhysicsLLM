@@ -43,3 +43,36 @@ evaluation/raw/mcq.jsonl
 colab_bundle.zip
 open_model_results.zip
 evaluation/raw/mcq_*.jsonl
+
+# AP Physics C workbooks: student copies only, not for republishing
+2013cbook2_1.pdf
+ap_physics_c_revision_guide.pdf
+
+# AP Physics C problems extracted from the workbooks (local only)
+evaluation/apc/mcq_apc.csv
+evaluation/apc/img/
+
+# Study page: cached step plans (include workbook text) and the activity log
+evaluation/study_cache/
+evaluation/study_log.jsonl
+evaluation/study_eval/raw/
+# per-problem plans restate workbook questions: keep them local (summary.json and results.csv are fine)
+evaluation/plan_compare/*/
+
+# submission build and personal study data
+submission/
+PhysicsLLM_submission.zip
+evaluation/bookmarks.json
+evaluation/preferences.json
+evaluation/apc/img_before/
+evaluation/apc/*.before_recrop.csv
+evaluation/apc/clean_text.json
+evaluation/apc/img_before*/
+evaluation/apc/*.before_recrop*.csv
+evaluation/apc/_to_delete/
+evaluation/my_problems.json
+# saved result summaries are part of the project (overrides *.json above)
+!evaluation/plan_compare/summary.json
+!evaluation/diagnosis_eval/summary.json
+# results of the Teaching my Transformer experiments (no workbook content)
+!teach/**/*.json

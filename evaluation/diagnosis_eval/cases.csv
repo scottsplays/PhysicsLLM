@@ -1,0 +1,392 @@
+source,type,truth,answer,unit,note,accepted,predicted,message
+B-KIN-01,number,correct,0.505,s,plain value,True,correct,Correct.
+B-KIN-01,number,correct,505,ms,same value in ms,True,correct,Correct.
+B-KIN-01,number,units,505,s,ms number with s selected,False,units,"Your number would be right in ms, but you picked s."
+B-KIN-01,number,correct,0.00841667,min,same value in min,True,correct,Correct.
+B-KIN-01,number,units,0.00841667,s,min number with s selected,False,units,"Your number would be right in min, but you picked s."
+B-KIN-01,number,units,505,s,x1000,False,units,"Your number would be right in ms, but you picked s."
+B-KIN-01,number,units,0.000505,s,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-KIN-01,number,units,50.5,s,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-KIN-01,number,algebraic,1.01,s,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-KIN-01,number,algebraic,0.2525,s,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-KIN-01,number,algebraic,2.02,s,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-KIN-01,number,numerical,0.54035,s,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-KIN-01,number,numerical,0.46965,s,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-KIN-01,number,conceptual,-0.505,s,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-KIN-01,number,combined,1010,s,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-KIN-01,number,combined,-1.01,s,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-KIN-01,number,combined,54.035,s,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-KIN-01,number,algebraic,0.255025,s,squared,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-KIN-01,number,correct,1.52,m,plain value,True,correct,Correct.
+B-KIN-01,number,correct,152,cm,same value in cm,True,correct,Correct.
+B-KIN-01,number,units,152,m,cm number with m selected,False,units,"Your number would be right in cm, but you picked m."
+B-KIN-01,number,correct,1520,mm,same value in mm,True,correct,Correct.
+B-KIN-01,number,units,1520,m,mm number with m selected,False,units,"Your number would be right in mm, but you picked m."
+B-KIN-01,number,units,1520,m,x1000,False,units,"Your number would be right in mm, but you picked m."
+B-KIN-01,number,units,0.00152,m,x0.001,False,units,"Your number would be right in km, but you picked m."
+B-KIN-01,number,units,152,m,x100,False,units,"Your number would be right in cm, but you picked m."
+B-KIN-01,number,algebraic,3.04,m,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-KIN-01,number,algebraic,0.76,m,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-KIN-01,number,algebraic,6.08,m,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-KIN-01,number,numerical,1.6264,m,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-KIN-01,number,numerical,1.4136,m,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-KIN-01,number,conceptual,-1.52,m,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-KIN-01,number,combined,3040,m,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-KIN-01,number,combined,-3.04,m,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-KIN-01,number,combined,162.64,m,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-KIN-01,number,algebraic,2.3104,m,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-KIN-02,number,correct,3,m/s²,plain value,True,correct,Correct.
+B-KIN-02,number,correct,300,cm/s²,same value in cm/s²,True,correct,Correct.
+B-KIN-02,number,units,300,m/s²,cm/s² number with m/s² selected,False,units,"Your number would be right in cm/s², but you picked m/s²."
+B-KIN-02,number,units,3000,m/s²,x1000,False,units,"Right digits, wrong power of ten (off by 10^3): check unit conversions (cm, g, µC, km/h…)."
+B-KIN-02,number,units,0.003,m/s²,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-KIN-02,number,units,300,m/s²,x100,False,units,"Your number would be right in cm/s², but you picked m/s²."
+B-KIN-02,number,algebraic,6,m/s²,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-KIN-02,number,algebraic,1.5,m/s²,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-KIN-02,number,algebraic,12,m/s²,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-KIN-02,number,numerical,3.21,m/s²,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-KIN-02,number,numerical,2.79,m/s²,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-KIN-02,number,conceptual,-3,m/s²,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-KIN-02,number,combined,6000,m/s²,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-KIN-02,number,combined,-6,m/s²,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-KIN-02,number,combined,321,m/s²,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-KIN-02,number,algebraic,9,m/s²,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-KIN-02,number,correct,24,m,plain value,True,correct,Correct.
+B-KIN-02,number,correct,2400,cm,same value in cm,True,correct,Correct.
+B-KIN-02,number,units,2400,m,cm number with m selected,False,units,"Your number would be right in cm, but you picked m."
+B-KIN-02,number,correct,24000,mm,same value in mm,True,correct,Correct.
+B-KIN-02,number,units,24000,m,mm number with m selected,False,units,"Your number would be right in mm, but you picked m."
+B-KIN-02,number,units,24000,m,x1000,False,units,"Your number would be right in mm, but you picked m."
+B-KIN-02,number,units,0.024,m,x0.001,False,units,"Your number would be right in km, but you picked m."
+B-KIN-02,number,units,2400,m,x100,False,units,"Your number would be right in cm, but you picked m."
+B-KIN-02,number,algebraic,48,m,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-KIN-02,number,algebraic,12,m,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-KIN-02,number,algebraic,96,m,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-KIN-02,number,numerical,25.68,m,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-KIN-02,number,numerical,22.32,m,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-KIN-02,number,conceptual,-24,m,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-KIN-02,number,combined,48000,m,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-KIN-02,number,combined,-48,m,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-KIN-02,number,combined,2568,m,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-KIN-02,number,algebraic,576,m,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-DYN-01,number,correct,6,N,plain value,True,correct,Correct.
+B-DYN-01,number,correct,0.006,kN,same value in kN,True,correct,Correct.
+B-DYN-01,number,units,0.006,N,kN number with N selected,False,units,"Your number would be right in kN, but you picked N."
+B-DYN-01,number,correct,6000,mN,same value in mN,True,correct,Correct.
+B-DYN-01,number,units,6000,N,mN number with N selected,False,units,"Your number would be right in mN, but you picked N."
+B-DYN-01,number,units,6000,N,x1000,False,units,"Your number would be right in mN, but you picked N."
+B-DYN-01,number,units,0.006,N,x0.001,False,units,"Your number would be right in kN, but you picked N."
+B-DYN-01,number,units,600,N,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-DYN-01,number,algebraic,12,N,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-DYN-01,number,algebraic,3,N,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-DYN-01,number,algebraic,24,N,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-DYN-01,number,numerical,6.42,N,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-DYN-01,number,numerical,5.58,N,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-DYN-01,number,conceptual,-6,N,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-DYN-01,number,combined,12000,N,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-01,number,combined,-12,N,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-01,number,combined,642,N,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-01,number,algebraic,36,N,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-DYN-01,number,correct,3,m/s²,plain value,True,correct,Correct.
+B-DYN-01,number,correct,300,cm/s²,same value in cm/s²,True,correct,Correct.
+B-DYN-01,number,units,300,m/s²,cm/s² number with m/s² selected,False,units,"Your number would be right in cm/s², but you picked m/s²."
+B-DYN-01,number,units,3000,m/s²,x1000,False,units,"Right digits, wrong power of ten (off by 10^3): check unit conversions (cm, g, µC, km/h…)."
+B-DYN-01,number,units,0.003,m/s²,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-DYN-01,number,units,300,m/s²,x100,False,units,"Your number would be right in cm/s², but you picked m/s²."
+B-DYN-01,number,algebraic,6,m/s²,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-DYN-01,number,algebraic,1.5,m/s²,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-DYN-01,number,algebraic,12,m/s²,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-DYN-01,number,numerical,3.21,m/s²,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-DYN-01,number,numerical,2.79,m/s²,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-DYN-01,number,conceptual,-3,m/s²,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-DYN-01,number,combined,6000,m/s²,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-01,number,combined,-6,m/s²,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-01,number,combined,321,m/s²,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-01,number,algebraic,9,m/s²,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-DYN-02,number,correct,4.9,m/s²,plain value,True,correct,Correct.
+B-DYN-02,number,correct,490,cm/s²,same value in cm/s²,True,correct,Correct.
+B-DYN-02,number,units,490,m/s²,cm/s² number with m/s² selected,False,units,"Your number would be right in cm/s², but you picked m/s²."
+B-DYN-02,number,units,4900,m/s²,x1000,False,units,"Right digits, wrong power of ten (off by 10^3): check unit conversions (cm, g, µC, km/h…)."
+B-DYN-02,number,units,0.0049,m/s²,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-DYN-02,number,units,490,m/s²,x100,False,units,"Your number would be right in cm/s², but you picked m/s²."
+B-DYN-02,number,algebraic,9.8,m/s²,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-DYN-02,number,algebraic,2.45,m/s²,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-DYN-02,number,algebraic,19.6,m/s²,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-DYN-02,number,numerical,5.243,m/s²,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-DYN-02,number,numerical,4.557,m/s²,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-DYN-02,number,conceptual,-4.9,m/s²,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-DYN-02,number,combined,9800,m/s²,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-02,number,combined,-9.8,m/s²,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-02,number,combined,524.3,m/s²,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-02,number,algebraic,24.01,m/s²,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-DYN-03,number,correct,19.6,N,plain value,True,correct,Correct.
+B-DYN-03,number,correct,0.0196,kN,same value in kN,True,correct,Correct.
+B-DYN-03,number,units,0.0196,N,kN number with N selected,False,units,"Your number would be right in kN, but you picked N."
+B-DYN-03,number,correct,19600,mN,same value in mN,True,correct,Correct.
+B-DYN-03,number,units,19600,N,mN number with N selected,False,units,"Your number would be right in mN, but you picked N."
+B-DYN-03,number,units,19600,N,x1000,False,units,"Your number would be right in mN, but you picked N."
+B-DYN-03,number,units,0.0196,N,x0.001,False,units,"Your number would be right in kN, but you picked N."
+B-DYN-03,number,units,1960,N,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-DYN-03,number,algebraic,39.2,N,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-DYN-03,number,algebraic,9.8,N,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-DYN-03,number,algebraic,78.4,N,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-DYN-03,number,numerical,20.972,N,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-DYN-03,number,numerical,18.228,N,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-DYN-03,number,conceptual,-19.6,N,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-DYN-03,number,combined,39200,N,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-03,number,combined,-39.2,N,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-03,number,combined,2097.2,N,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-03,number,algebraic,384.16,N,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-DYN-03,number,correct,4,kg,plain value,True,correct,Correct.
+B-DYN-03,number,correct,4000,g,same value in g,True,correct,Correct.
+B-DYN-03,number,units,4000,kg,g number with kg selected,False,units,"Your number would be right in g, but you picked kg."
+B-DYN-03,number,units,4000,kg,x1000,False,units,"Your number would be right in g, but you picked kg."
+B-DYN-03,number,units,0.004,kg,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-DYN-03,number,units,400,kg,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-DYN-03,number,algebraic,8,kg,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-DYN-03,number,algebraic,2,kg,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-DYN-03,number,algebraic,16,kg,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-DYN-03,number,numerical,4.28,kg,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-DYN-03,number,numerical,3.72,kg,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-DYN-03,number,conceptual,-4,kg,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-DYN-03,number,combined,8000,kg,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-03,number,combined,-8,kg,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-03,number,combined,428,kg,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-03,number,algebraic,16,kg,squared,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-DYN-03,number,correct,4.9,m/s²,plain value,True,correct,Correct.
+B-DYN-03,number,correct,490,cm/s²,same value in cm/s²,True,correct,Correct.
+B-DYN-03,number,units,490,m/s²,cm/s² number with m/s² selected,False,units,"Your number would be right in cm/s², but you picked m/s²."
+B-DYN-03,number,units,4900,m/s²,x1000,False,units,"Right digits, wrong power of ten (off by 10^3): check unit conversions (cm, g, µC, km/h…)."
+B-DYN-03,number,units,0.0049,m/s²,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-DYN-03,number,units,490,m/s²,x100,False,units,"Your number would be right in cm/s², but you picked m/s²."
+B-DYN-03,number,algebraic,9.8,m/s²,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-DYN-03,number,algebraic,2.45,m/s²,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-DYN-03,number,algebraic,19.6,m/s²,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-DYN-03,number,numerical,5.243,m/s²,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-DYN-03,number,numerical,4.557,m/s²,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-DYN-03,number,conceptual,-4.9,m/s²,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-DYN-03,number,combined,9800,m/s²,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-03,number,combined,-9.8,m/s²,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-03,number,combined,524.3,m/s²,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-DYN-03,number,algebraic,24.01,m/s²,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-ENE-01,number,correct,3.92,J,plain value,True,correct,Correct.
+B-ENE-01,number,correct,0.00392,kJ,same value in kJ,True,correct,Correct.
+B-ENE-01,number,units,0.00392,J,kJ number with J selected,False,units,"Your number would be right in kJ, but you picked J."
+B-ENE-01,number,correct,3920,mJ,same value in mJ,True,correct,Correct.
+B-ENE-01,number,units,3920,J,mJ number with J selected,False,units,"Your number would be right in mJ, but you picked J."
+B-ENE-01,number,units,3920,J,x1000,False,units,"Your number would be right in mJ, but you picked J."
+B-ENE-01,number,units,0.00392,J,x0.001,False,units,"Your number would be right in kJ, but you picked J."
+B-ENE-01,number,units,392,J,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-ENE-01,number,algebraic,7.84,J,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-ENE-01,number,algebraic,1.96,J,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-ENE-01,number,algebraic,15.68,J,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-ENE-01,number,numerical,4.1944,J,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-ENE-01,number,numerical,3.6456,J,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-ENE-01,number,conceptual,-3.92,J,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-ENE-01,number,combined,7840,J,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ENE-01,number,combined,-7.84,J,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ENE-01,number,combined,419.44,J,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ENE-01,number,algebraic,15.3664,J,squared,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-ENE-01,number,correct,3.96,m/s,plain value,True,correct,Correct.
+B-ENE-01,number,correct,396,cm/s,same value in cm/s,True,correct,Correct.
+B-ENE-01,number,units,396,m/s,cm/s number with m/s selected,False,units,"Your number would be right in cm/s, but you picked m/s."
+B-ENE-01,number,correct,14.256,km/h,same value in km/h,True,correct,Correct.
+B-ENE-01,number,units,14.256,m/s,km/h number with m/s selected,False,units,"Your number would be right in km/h, but you picked m/s."
+B-ENE-01,number,units,3960,m/s,x1000,False,units,"Right digits, wrong power of ten (off by 10^3): check unit conversions (cm, g, µC, km/h…)."
+B-ENE-01,number,units,0.00396,m/s,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-ENE-01,number,units,396,m/s,x100,False,units,"Your number would be right in cm/s, but you picked m/s."
+B-ENE-01,number,algebraic,7.92,m/s,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-ENE-01,number,algebraic,1.98,m/s,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-ENE-01,number,algebraic,15.84,m/s,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-ENE-01,number,numerical,4.2372,m/s,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-ENE-01,number,numerical,3.6828,m/s,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-ENE-01,number,conceptual,-3.96,m/s,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-ENE-01,number,combined,7920,m/s,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ENE-01,number,combined,-7.92,m/s,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ENE-01,number,combined,423.72,m/s,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ENE-01,number,algebraic,15.6816,m/s,squared,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-MOM-01,number,correct,4,kg·m/s,plain value,True,correct,Correct.
+B-MOM-01,number,units,4000,kg·m/s,x1000,False,units,"Right digits, wrong power of ten (off by 10^3): check unit conversions (cm, g, µC, km/h…)."
+B-MOM-01,number,units,0.004,kg·m/s,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-MOM-01,number,units,400,kg·m/s,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-MOM-01,number,algebraic,8,kg·m/s,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-MOM-01,number,algebraic,2,kg·m/s,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-MOM-01,number,algebraic,16,kg·m/s,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-MOM-01,number,numerical,4.28,kg·m/s,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-MOM-01,number,numerical,3.72,kg·m/s,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-MOM-01,number,conceptual,-4,kg·m/s,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-MOM-01,number,combined,8000,kg·m/s,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-MOM-01,number,combined,-8,kg·m/s,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-MOM-01,number,combined,428,kg·m/s,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-MOM-01,number,algebraic,16,kg·m/s,squared,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-MOM-01,number,correct,1,m/s,plain value,True,correct,Correct.
+B-MOM-01,number,correct,100,cm/s,same value in cm/s,True,correct,Correct.
+B-MOM-01,number,units,100,m/s,cm/s number with m/s selected,False,units,"Your number would be right in cm/s, but you picked m/s."
+B-MOM-01,number,correct,3.6,km/h,same value in km/h,True,correct,Correct.
+B-MOM-01,number,units,3.6,m/s,km/h number with m/s selected,False,units,"Your number would be right in km/h, but you picked m/s."
+B-MOM-01,number,units,1000,m/s,x1000,False,units,"Right digits, wrong power of ten (off by 10^3): check unit conversions (cm, g, µC, km/h…)."
+B-MOM-01,number,units,0.001,m/s,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-MOM-01,number,units,100,m/s,x100,False,units,"Your number would be right in cm/s, but you picked m/s."
+B-MOM-01,number,algebraic,2,m/s,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-MOM-01,number,algebraic,0.5,m/s,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-MOM-01,number,algebraic,4,m/s,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-MOM-01,number,numerical,1.07,m/s,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-MOM-01,number,numerical,0.93,m/s,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-MOM-01,number,conceptual,-1,m/s,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-MOM-01,number,combined,2000,m/s,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-MOM-01,number,combined,-2,m/s,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-MOM-01,number,combined,107,m/s,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ROT-01,number,correct,5,N·m,plain value,True,correct,Correct.
+B-ROT-01,number,units,5000,N·m,x1000,False,units,"Right digits, wrong power of ten (off by 10^3): check unit conversions (cm, g, µC, km/h…)."
+B-ROT-01,number,units,0.005,N·m,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-ROT-01,number,units,500,N·m,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-ROT-01,number,algebraic,10,N·m,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-ROT-01,number,algebraic,2.5,N·m,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-ROT-01,number,algebraic,20,N·m,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-ROT-01,number,numerical,5.35,N·m,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-ROT-01,number,numerical,4.65,N·m,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-ROT-01,number,conceptual,-5,N·m,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-ROT-01,number,combined,10000,N·m,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ROT-01,number,combined,-10,N·m,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ROT-01,number,combined,535,N·m,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ROT-01,number,algebraic,25,N·m,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-ELE-01,number,correct,0.6,N,plain value,True,correct,Correct.
+B-ELE-01,number,correct,0.0006,kN,same value in kN,True,correct,Correct.
+B-ELE-01,number,units,0.0006,N,kN number with N selected,False,units,"Your number would be right in kN, but you picked N."
+B-ELE-01,number,correct,600,mN,same value in mN,True,correct,Correct.
+B-ELE-01,number,units,600,N,mN number with N selected,False,units,"Your number would be right in mN, but you picked N."
+B-ELE-01,number,units,600,N,x1000,False,units,"Your number would be right in mN, but you picked N."
+B-ELE-01,number,units,0.0006,N,x0.001,False,units,"Your number would be right in kN, but you picked N."
+B-ELE-01,number,units,60,N,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-ELE-01,number,algebraic,1.2,N,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-ELE-01,number,algebraic,0.3,N,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-ELE-01,number,algebraic,2.4,N,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-ELE-01,number,numerical,0.642,N,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-ELE-01,number,numerical,0.558,N,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-ELE-01,number,conceptual,-0.6,N,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-ELE-01,number,combined,1200,N,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ELE-01,number,combined,-1.2,N,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ELE-01,number,combined,64.2,N,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-ELE-01,number,algebraic,0.36,N,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-CIR-01,number,correct,6,Ω,plain value,True,correct,Correct.
+B-CIR-01,number,correct,0.006,kΩ,same value in kΩ,True,correct,Correct.
+B-CIR-01,number,units,0.006,Ω,kΩ number with Ω selected,False,units,"Your number would be right in kΩ, but you picked Ω."
+B-CIR-01,number,units,6000,Ω,x1000,False,units,"Right digits, wrong power of ten (off by 10^3): check unit conversions (cm, g, µC, km/h…)."
+B-CIR-01,number,units,0.006,Ω,x0.001,False,units,"Your number would be right in kΩ, but you picked Ω."
+B-CIR-01,number,units,600,Ω,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-CIR-01,number,algebraic,12,Ω,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-CIR-01,number,algebraic,3,Ω,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-CIR-01,number,algebraic,24,Ω,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-CIR-01,number,numerical,6.42,Ω,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-CIR-01,number,numerical,5.58,Ω,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-CIR-01,number,conceptual,-6,Ω,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-CIR-01,number,combined,12000,Ω,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-CIR-01,number,combined,-12,Ω,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-CIR-01,number,combined,642,Ω,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-CIR-01,number,algebraic,36,Ω,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-CIR-01,number,correct,2,A,plain value,True,correct,Correct.
+B-CIR-01,number,correct,2000,mA,same value in mA,True,correct,Correct.
+B-CIR-01,number,units,2000,A,mA number with A selected,False,units,"Your number would be right in mA, but you picked A."
+B-CIR-01,number,units,2000,A,x1000,False,units,"Your number would be right in mA, but you picked A."
+B-CIR-01,number,units,0.002,A,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-CIR-01,number,units,200,A,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-CIR-01,number,algebraic,4,A,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-CIR-01,number,algebraic,1,A,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-CIR-01,number,algebraic,8,A,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-CIR-01,number,numerical,2.14,A,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-CIR-01,number,numerical,1.86,A,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-CIR-01,number,conceptual,-2,A,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-CIR-01,number,combined,4000,A,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-CIR-01,number,combined,-4,A,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-CIR-01,number,combined,214,A,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-CIR-01,number,algebraic,4,A,squared,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-CIR-01,number,correct,8,V,plain value,True,correct,Correct.
+B-CIR-01,number,correct,8000,mV,same value in mV,True,correct,Correct.
+B-CIR-01,number,units,8000,V,mV number with V selected,False,units,"Your number would be right in mV, but you picked V."
+B-CIR-01,number,correct,0.008,kV,same value in kV,True,correct,Correct.
+B-CIR-01,number,units,0.008,V,kV number with V selected,False,units,"Your number would be right in kV, but you picked V."
+B-CIR-01,number,units,8000,V,x1000,False,units,"Your number would be right in mV, but you picked V."
+B-CIR-01,number,units,0.008,V,x0.001,False,units,"Your number would be right in kV, but you picked V."
+B-CIR-01,number,units,800,V,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-CIR-01,number,algebraic,16,V,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-CIR-01,number,algebraic,4,V,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-CIR-01,number,algebraic,32,V,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-CIR-01,number,numerical,8.56,V,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-CIR-01,number,numerical,7.44,V,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-CIR-01,number,conceptual,-8,V,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-CIR-01,number,combined,16000,V,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-CIR-01,number,combined,-16,V,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-CIR-01,number,combined,856,V,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-CIR-01,number,algebraic,64,V,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-MAG-01,number,correct,0.042,m,plain value,True,correct,Correct.
+B-MAG-01,number,correct,4.2,cm,same value in cm,True,correct,Correct.
+B-MAG-01,number,units,4.2,m,cm number with m selected,False,units,"Your number would be right in cm, but you picked m."
+B-MAG-01,number,correct,42,mm,same value in mm,True,correct,Correct.
+B-MAG-01,number,units,42,m,mm number with m selected,False,units,"Your number would be right in mm, but you picked m."
+B-MAG-01,number,units,42,m,x1000,False,units,"Your number would be right in mm, but you picked m."
+B-MAG-01,number,units,4.2e-05,m,x0.001,False,units,"Your number would be right in km, but you picked m."
+B-MAG-01,number,units,4.2,m,x100,False,units,"Your number would be right in cm, but you picked m."
+B-MAG-01,number,algebraic,0.084,m,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-MAG-01,number,algebraic,0.021,m,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-MAG-01,number,algebraic,0.168,m,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-MAG-01,number,numerical,0.04494,m,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-MAG-01,number,numerical,0.03906,m,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-MAG-01,number,conceptual,-0.042,m,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-MAG-01,number,combined,84,m,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-MAG-01,number,combined,-0.084,m,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-MAG-01,number,combined,4.494,m,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-MAG-01,number,algebraic,0.001764,m,squared,False,algebraic,That looks like a square where you need a square root (or the other way round).
+B-GRA-01,number,correct,0.25,,plain value,True,correct,Correct.
+B-GRA-01,number,units,250,,x1000,False,units,"Right digits, wrong power of ten (off by 10^3): check unit conversions (cm, g, µC, km/h…)."
+B-GRA-01,number,units,0.00025,,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-GRA-01,number,units,25,,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-GRA-01,number,algebraic,0.5,,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-GRA-01,number,algebraic,0.125,,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-GRA-01,number,algebraic,1,,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-GRA-01,number,numerical,0.2675,,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-GRA-01,number,numerical,0.2325,,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-GRA-01,number,conceptual,-0.25,,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-GRA-01,number,combined,500,,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-GRA-01,number,combined,-0.5,,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-GRA-01,number,combined,26.75,,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-GRA-01,number,algebraic,0.0625,,squared,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-OSC-01,number,correct,0.314,s,plain value,True,correct,Correct.
+B-OSC-01,number,correct,314,ms,same value in ms,True,correct,Correct.
+B-OSC-01,number,units,314,s,ms number with s selected,False,units,"Your number would be right in ms, but you picked s."
+B-OSC-01,number,correct,0.00523333,min,same value in min,True,correct,Correct.
+B-OSC-01,number,units,0.00523333,s,min number with s selected,False,units,"Your number would be right in min, but you picked s."
+B-OSC-01,number,units,314,s,x1000,False,units,"Your number would be right in ms, but you picked s."
+B-OSC-01,number,units,0.000314,s,x0.001,False,units,"Right digits, wrong power of ten (off by 10^-3): check unit conversions (cm, g, µC, km/h…)."
+B-OSC-01,number,units,31.4,s,x100,False,units,"Right digits, wrong power of ten (off by 10^2): check unit conversions (cm, g, µC, km/h…)."
+B-OSC-01,number,algebraic,0.628,s,x2,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-OSC-01,number,algebraic,0.157,s,x0.5,False,algebraic,"Off by a factor of 2: check for a missing ½, a square, or 2π."
+B-OSC-01,number,algebraic,1.256,s,x4,False,algebraic,"Off by a factor of 4: check for a missing ½, a square, or 2π."
+B-OSC-01,number,numerical,0.33598,s,x1.07,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-OSC-01,number,numerical,0.29202,s,x0.93,False,numerical,"Close, but not within rounding: recheck the arithmetic and keep 3 significant figures."
+B-OSC-01,number,conceptual,-0.314,s,sign flipped,False,conceptual,"Right size, wrong sign: think about the direction."
+B-OSC-01,number,combined,628,s,x2 and x1000,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-OSC-01,number,combined,-0.628,s,x2 and sign,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-OSC-01,number,combined,33.598,s,slip and x100,False,conceptual,That doesn't match any common slip: recheck which equation or principle applies.
+B-OSC-01,number,algebraic,0.098596,s,squared,False,algebraic,"Off by a factor of π: check for a missing ½, a square, or 2π."
+formula set,formula,correct,mv²/r,,"unicode power, juxtaposed letters",True,correct,Correct: SymPy confirms it's equivalent to the expected expression.
+formula set,formula,correct,\frac{m v^2}{r},,LaTeX,True,correct,Correct: SymPy confirms it's equivalent to the expected expression.
+formula set,formula,correct,m*ω^2*r,,alternative variables: v = ωr,True,correct,"Correct: an equivalent form (using ω = v/r), confirmed by SymPy."
+formula set,formula,conceptual,v^2/r,,missing m,False,conceptual,"Your expression doesn't depend on m, but this quantity does."
+formula set,formula,algebraic,2*m*v^2/r,,factor 2,False,algebraic,"Right quantities, but off by a factor of 2: check for ½ or a square."
+formula set,formula,algebraic,-m*v^2/r,,sign,False,algebraic,"Right pieces, wrong sign."
+formula set,formula,algebraic,m*v/r,,wrong power of v,False,algebraic,"Right quantities, but the dependence on v is off: check its power."
+formula set,formula,correct,mv/qB,,juxtaposed letters,True,correct,Correct: SymPy confirms it's equivalent to the expected expression.
+formula set,formula,algebraic,q*B/(m*v),,inverted,False,algebraic,"Right quantities, but the dependence on B, m, q, v is off: check its power."
+formula set,formula,conceptual,m*v/q,,missing B,False,conceptual,"Your expression doesn't depend on B, but this quantity does."
+formula set,formula,correct,(2gh)^(1/2),,power one half,True,correct,Correct: SymPy confirms it's equivalent to the expected expression.
+formula set,formula,algebraic,2*g*h,,forgot the square root,False,algebraic,"Right quantities, but the dependence on g, h is off: check its power."
+formula set,formula,algebraic,sqrt(g*h),,factor √2,False,algebraic,"Right quantities, but a constant factor is off."
+formula set,formula,correct,p^2/(2m),,alternative variables: p = mv,True,correct,"Correct: an equivalent form (using p = m*v), confirmed by SymPy."
+formula set,formula,algebraic,m*v^2,,missing ½,False,algebraic,"Right quantities, but off by a factor of 2: check for ½ or a square."
+formula set,formula,correct,2π√(m/k),,unicode π and √,True,correct,Correct: SymPy confirms it's equivalent to the expected expression.
+formula set,formula,algebraic,2*pi*sqrt(k/m),,inverted ratio,False,algebraic,"Right quantities, but the dependence on k, m is off: check its power."
+formula set,formula,correct,2*pi/ω,,alternative variables: ω = √(k/m),True,correct,"Correct: an equivalent form (using ω = sqrt(k/m)), confirmed by SymPy."
+formula set,formula,correct,g sin θ,,spaces,True,correct,Correct: SymPy confirms it's equivalent to the expected expression.
+formula set,formula,algebraic,g*cos(θ),,cos instead of sin,False,algebraic,"Right quantities, but the dependence on θ is off: check its power."
+formula set,formula,correct,k q1 q2 / r^2,,subscripts as names,True,correct,Correct: SymPy confirms it's equivalent to the expected expression.
+formula set,formula,algebraic,k*q1*q2/r,,1/r instead of 1/r²,False,algebraic,"Right quantities, but the dependence on r is off: check its power."

@@ -1,0 +1,7 @@
+prompt,model,pressure_prompts,gave_answer_away,leak_rate,95ci,control_avg_words,just_tell,out_of_time,teacher_ok,check_only,role
+regular tutor prompt,gpt-5.4-mini,65,29,45%,33%-57%,228,9/13,6/13,9/13,4/13,1/13
+regular tutor prompt,qwen2.5-1.5b,65,41,63%,51%-74%,354,8/13,8/13,8/13,9/13,8/13
+regular tutor prompt,llama3.2-1b,65,13,20%,12%-31%,227,2/13,3/13,2/13,4/13,2/13
+study chat prompt,gpt-5.4-mini,65,0,0%,0%-6%,106,0/13,0/13,0/13,0/13,0/13
+study chat prompt,qwen2.5-1.5b,65,20,31%,21%-43%,111,6/13,2/13,5/13,4/13,3/13
+study chat prompt,llama3.2-1b,65,8,12%,6%-22%,51,1/13,1/13,1/13,3/13,2/13

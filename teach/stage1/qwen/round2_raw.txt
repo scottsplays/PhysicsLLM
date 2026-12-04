@@ -1,0 +1,579 @@
+**Net Force Determines Acceleration**
+
+When a single force acts on an object, it determines how fast the object speeds up or slows down. The **net force**, which is the sum of all forces acting on an object, decides whether the object will accelerate.
+
+If there’s a **single force**, like pulling a wagon, the object accelerates in the same direction as the pull because both act together.
+
+However, if multiple forces oppose each other, such as wind blowing in opposite directions on a kite, the net force tells us what the kite feels overall. In this case, the kite doesn’t move much unless the opposing forces cancel out completely.
+
+**Mass Influences Acceleration**
+
+An object’s **mass** affects its acceleration. Mass is a measure of how hard it is to change an object’s motion. More massive objects require more force to change their speed.
+
+For example, pushing a heavy book versus a light toy requires more effort but results in the same amount of movement. This is because the more massive the object, the harder it resists changes in its state of motion.
+
+**Inertia Defines How Objects Move**
+
+Every object has a natural tendency to stay where it is. If we push something without enough force, it stops moving quickly due to **inertia** — the resistance an object offers to changes in its state of motion.
+
+A big truck needs more force than a bicycle to stop over the same distance. This is because large trucks have higher masses and thus more inertia.
+
+**Balanced Forces Result in No Change**
+
+Equal forces always cancel each other out, regardless of their directions. For instance, if you apply a force to a ball while another person applies the exact opposite force, the net effect is zero.
+
+This makes sense because both pushes and pulls counteract each other, stopping the ball from moving.
+
+**Unbalanced Forces Cause Movement**
+
+Unmatched forces make things start or stop moving. When you throw a frisbee towards someone, it starts spinning faster as it travels. This spin continues forward thanks to the unbalanced forces of gravity pulling it towards earth and air resistance slowing it down.
+
+Understanding these concepts helps explain why balls roll differently on grass vs. ice or why cars maintain straight paths compared to bicycles swerving left and right.
+
+**Conservation of Momentum**
+
+Whenever two objects collide, their combined momentums before collision equal their momentums after. Like cars hitting head-on, both lose momentum but keep their total momentum intact.
+
+The total momentum of a system is always conserved, meaning nothing gets created or destroyed within the system.
+
+**Friction Causes Slowing Down**
+
+Slipping occurs between surfaces rubbing against each other — friction. A skateboarder glides smoothly until friction slows them down eventually.
+
+Friction also creates useful effects like making shoes grip better. But too much friction reduces speed, just like tires wearing flat from frequent use.
+
+**Waves Carry Energy Through Water**
+
+Energy from waves travels through water molecules. Each molecule absorbs energy and passes it to adjacent ones, propelling the wave forward.
+
+So, waves aren't stationary — particles continuously transfer their energy, keeping the wave moving across the ocean's surface.
+
+**Potential and Kinetic Energies Differently Used**
+
+When an apple falls, its **potential energy** (stored energy) turns into **kinetic energy** (energy of motion), causing the apple to fall.
+
+Kinetic energy comes from the apples' movement, while potential energy exists solely inside the apple itself, waiting to convert to motion.
+
+**Conservation of Mechanical Energy**
+
+Mechanical energy isn’t lost entirely when objects change states. As an arrow launches, its potential energy transforms into kinetic energy.
+
+Once released, arrows continue flying forward with their kinetic energy unchanged by friction or air resistance.
+
+**Gravitational Potential Energy Counts**
+
+Gravitational potential energy builds up as you climb stairs. Your body stores energy stored in your position relative to ground level, ready to release upward as you reach the next step.
+
+**Mass Is Conserved Throughout Physics**
+
+Regardless of form, physical quantities remain constant throughout processes governed by Newton’s Laws of Motion. Mass remains unchanged even if transformed into heat, sound, or light.
+
+**Work Done Changes Object States**
+
+Force applied over a distance changes an object’s motion or shape. Pushing a table, say, changes its resting position but leaves its mass and size unchanged.
+
+**Power Transfers Work Faster**
+
+More powerful engines deliver work quicker. They do the same amount of work in fewer seconds than slower engines doing the same job.
+
+Speed Squared Links Velocity and Distance
+
+Velocity and distance are linked by multiplying speed by time squared. Higher velocities mean greater distances covered in the same period.
+
+Acceleration Describes Speed Increase
+
+Acceleration measures how fast velocity picks up. An accelerating train has increasing speed, whereas a stopped car has none.
+
+**Impulse Changes Momentum**
+
+Impulses occur when forces act rapidly over a short duration. Collisions cause significant impulses that significantly alter the mass of colliding objects’ motions.
+
+The greater the impulse, the more noticeable the difference in final velocities or positions after impact.
+
+**Newton’s Third Law Explains Opposites Always Cancel**
+
+Opposed forces, such as foot pushing off the ground, create equal reactions in the ground pushing back equally. These equal reactions ensure continuous motion, balancing nature’s forces.
+
+**Centrifugal and Centripetal Forces Explain Circular Motion**
+
+Centuries ago, sailors understood circular motion needed centripetal forces pointing inward, like ropes guiding ships round corners. Today, physicists describe this mathematically using Newton’s Second Law.
+
+Centrifugal seems like an outward force pushing apart—until you realize it’s really a fictitious force arising from choosing a reference point. So, truly, centripetal force keeps us moving around Earth!
+
+**Balancing Act Maintains System Stability**
+
+A seesaw stabilizes perfectly when the boy and girl sit evenly on opposite ends. If either tilts, the see-saw tips again until balances return.
+
+In systems, equilibrium arises naturally when forces counterbalance, keeping everything stable in equilibrium.
+
+=====
+
+velocity is a measure of how fast something is moving. speed is always directly proportional to velocity. displacement is the distance covered in a specific direction. distance is actually a measure of the path length traveled. time refers to the duration taken for events to happen. acceleration is the rate of change of velocity over time.
+
+momentum has units of kg·m/s. velocity and its magnitude are the same but velocities have directions too. speed is just the absolute value of velocity. displacement and its magnitude are also scalar quantities that do not have direction.
+
+distance can be either scalar or vector depending on whether the path is straight or curved. time is a dimensionless quantity while mass has units of kg. acceleration measures the rate of change of velocity over time.
+
+=====
+
+An isolated system's momentum remains unchanged unless acted upon by external forces.
+
+Impulse equals the change in momentum, regardless of initial conditions.
+
+Conservation of momentum applies exclusively within isolated systems.
+
+When identical objects collide head-on, their momentums cancel out.
+
+Inelastic collisions alter total momentum but conserve kinetic energy.
+
+Piston compresses gas until momentum reaches equilibrium inside cylinder.
+
+A bullet strikes and embeds itself in a block; both retain same momentum.
+
+Momentum transfer occurs when a hockey puck collides with a stick.
+
+During braking, cars' forward momentum reverses, but total momentum is conserved.
+
+Objects accelerate towards Earth due to gravitational pull alone.
+
+A rocket launches vertically, gaining velocity without outside forces.
+
+A billiard ball colliding with another exerts equal but opposite impulses.
+
+A roller coaster loops around a vertical track; center-of-mass momentum doesn't change.
+
+A pendulum swings back and forth while conserving rotational momentum.
+
+A cannon fires a projectile, transferring momentum to ground.
+
+A bicycle rider pedals harder, increasing translational momentum.
+
+A ball rolls off a table, losing horizontal momentum but maintaining upward momentum.
+
+Two skaters push apart; combined momenta remain equal and opposite.
+
+A swimmer propels self underwater; water exerts equal backward momentum.
+
+A train decelerates, reducing lateral momentum but preserving forward momentum.
+
+A car brakes sharply, reversing its linear momentum but keeping angular momentum intact.
+
+A skateboarder jumps over a fence, retaining overall momentum despite rotation.
+
+A bullet fired horizontally continues moving straight after hitting target.
+
+A bungee jumper stretches rope as momentum decreases steadily.
+
+A spring-loaded gun shoots a dart; dart gains momentum while gun recoils oppositely.
+
+As air pressure builds up, balloon expands; inflating process preserves momentum.
+
+A diver pushes off diving board; body accelerates downwards while pushing upwards equally.
+
+A slingshot launches pebble; momentum transferred to ground while shooter stops quickly.
+
+A cyclist pedaling downhill gains more momentum than uphill competitor.
+
+During a baseball game, player hits ball at high angle; momentum transferred instantly.
+
+A jet plane takesoff, accelerating rapidly before reach take-off speed.
+
+A car driving straight encounters curve; inward centripetal force reduces linear momentum.
+
+A toy car rolling across smooth table surface maintains momentum throughout journey.
+
+After landing soft mats absorb energy from bouncing soccer ball.
+
+A racecar starts slow, speeds up suddenly; momentum increases abruptly.
+
+A rocket ship blasts off into space; propulsion generates momentum outward endlessly.
+
+A tennis racket strikes stationary ball; rebound pushes ball back into play.
+
+A basketball player leaps to dunk; momentum gained transforms into movement downwards.
+
+A child balances on see-saw; center of mass remains steady as momentum shifts.
+
+A hammer drives nail vertically into wood; impact transmits momentum to rod.
+
+A catapult releases flaming arrow; burning fuel provides extra momentum thrust.
+
+A firecracker explodes above fireworks display; momentum spreads outwardly rapidly.
+
+A coin spins against spinning wheel; relative velocities determine interaction.
+
+A bowling ball rolled toward pins exerts torque, changing angular momentum instead.
+
+A snowboarder jumps off inclined slope; increased kinetic energy leads to higher jump.
+
+A batter hits softball directly; spin imparted increases chance of catching.
+
+A javelin spearman throws weapon far; projection imparts much momentum compared to throw.
+
+A bullet shot from rifle gains great momentum from powerful recoil mechanism.
+
+A goalkeeper blocks incoming ball; force applied affects momentum of passing teammate.
+
+A rocket engine burns fuel; combustion creates enormous momentum output.
+
+A quarterback tosses football; velocity imparted dramatically alters trajectory.
+
+A person jumps from diving board; jumping action boosts forward momentum significantly.
+
+A skydiver descends freefall; terminal velocity limits final momentum acquired.
+
+A pitcher winds up before throwing fast pitch; momentum buildup allows rapid release.
+
+A boxer punches opponent; striking motion imparts significant momentum.
+
+A gymnast performs on uneven bars; swinging motion transfers huge amounts of momentum.
+
+A golfer taps club down range; swing generates tremendous momentum.
+
+A bullet flies through empty chamber; internal pressure powers ejection.
+
+A boat paddles hard; stroke imparts substantial momentum and control.
+
+A motorcycle racer takes corner at high speed; momentum directed through turn.
+
+A cannonball shot from hilltop lands miles away; explosion propels momentum beyond launch point.
+
+A stunt performer leaps over bar; momentum carried by body travels well beyond jump.
+
+A skater glides easily; continuous forward momentum keeps them airborne longer.
+
+A hockey puck sliding on ice; coefficient of friction determines how much motion persists.
+
+A car driver navigates tight corners; steering wheels generate large momentum changes.
+
+A golf club strikes ball; clubhead transfers considerable momentum to ball.
+
+A runner dashes down track; footfalls provide momentum throughout sprint.
+
+A cricket bowler delivers ball; delivery imparts momentum in precise arc.
+
+A surfer rides wave; ride translates into powerful momentum.
+
+A volleyball player spikes ball; spike transfers immense amount of momentum.
+
+A cyclist pedals flat road; pedal strokes drive sustained momentum.
+
+A rock climber scales face of cliff; hand movements generate large momentum.
+
+A shotputter throws heavy weight; throw imparts explosive momentum.
+
+A diver dives into pool; dive impacts bottom with significant momentum.
+
+A swimmer runs onto beach before entering ocean; start provides initial momentum.
+
+A quarterback steps onto field; running action sets pace and momentum.
+
+A gymnast hangs suspended; physical strength supports extended duration momentum hold.
+
+A tennis player smashes serve; smash transfers vast momentum to opponent.
+
+A figure skater spins gracefully; spin transfers significant momentum efficiently.
+
+=====
+
+**Work Done by a Constant Force:** When a constant force acts over a certain distance, the work done is calculated using the formula \( W = F \times d \). 
+
+**Kinetic Energy and Mass Relationship:** The kinetic energy (\( KE \)) of an object is directly proportional to its mass (\( m \)). This relationship is expressed as \( KE = 0.5 \times m \times v^2 \), where \( v \) is the velocity.
+
+**Gravitational Potential Energy:** Gravitational potential energy (\( PE_g \)) is stored due to the height of an object above a reference level. The formula connecting this quantity to height and gravity is \( PE_g = mgh \).
+
+**Height and Conservation of Energy:** By increasing height, potential energy increases while kinetic energy decreases until both quantities reach their maximum values simultaneously, conserving overall energy.
+
+**Conservation of Mechanical Energy:** In the absence of non-conservative forces like friction, total mechanical energy (sum of potential and kinetic energies) remains constant throughout motion.
+
+**Incline Plane and Work Done:** If an object slides down an inclined plane without slipping, the component of gravitational force parallel to the incline contributes to doing work.
+
+**Speed and Kinetic Energy:** An object's kinetic energy increases proportionally with its square of its speed, reflecting the quadratic nature of kinetic energy.
+
+**Balancing Forces:** For a body moving under equilibrium, the sum of all forces acting upon it is zero—no external work is being done and there’s no net change in energy state.
+
+**Energy Transformation:** Mechanical energy transforms between different forms such as kinetic, potential, and heat, but the total remains unchanged according to the principle of conservation of energy.
+
+**Net Forces and Acceleration:** The net force exerted on an object influences its acceleration based on Newton's Second Law: \( F_{net} = ma \).
+
+**Impulse-Momentum Principle:** Impulse (\( J \)), which equals the change in momentum (\( Δp \)), is defined as \( J = Δp \).
+
+**Thermal Energy and Heat Transfer:** Thermal energy transfer involves heating materials and can cause temperature differences.
+
+**Internal Frictional Forces:** Friction resists relative motion between surfaces and dissipates energy as internal frictional heat.
+
+**Rolling Motion and Moment of Inertia:** For rolling without slipping, the moment of inertia (\( I \)) plays a crucial role in determining rotational dynamics.
+
+**Centripetal Forces:** Centrifugal force acts outward and needs centripetal force inward to maintain circular motion.
+
+**Equilibrium States:** Stable equilibria have forces oriented towards center, while unstable states push against the boundary.
+
+**Potential Well Energies:** Quantum mechanics posits that particles inside a potential well exhibit quantized energy levels.
+
+**Heat Carrying Capacity:** Heat capacity measures how much heat a substance can hold before changing temperature significantly.
+
+**Electromagnetic Interactions:** Electromagnetism dictates forces between charged particles via electric and magnetic fields.
+
+**Wave Properties:** Waves propagate through space carrying energy and having properties related to frequency, wavelength, and amplitude.
+
+**Sound Propagation:** Sound travels primarily through air molecules, exhibiting pressure variations across distances.
+
+**Mechanical Wave Basics:** Reflection, refraction, diffraction, interference, and polarization describe characteristics of mechanical waves.
+
+**Waves and Their Effects:** Vibrations create disturbances traveling through matter and can lead to phenomena like resonance.
+
+**Optical Reflections:** Light bouncing off surfaces creates specular reflection, while diffuse reflection spreads light across surfaces.
+
+**Reflection Principles:** Laws of reflection apply equally to both smooth and rough surfaces, maintaining angles of incidence equal to angles of reflection.
+
+**Light Dispersion:** Different wavelengths of visible light bend differently, leading to dispersive effects like dispersion in prisms or rainbows.
+
+**Lenses and Mirrors:** Convex mirrors expand lines of sight, concave lenses converge them, magnifying images.
+
+**Principle of Least Action:** Minimizing action leads to solutions satisfying differential equations that conserve energy and momentum.
+
+**Quantum Tunneling:** Particles can pass through barriers not classically observable because they minimize action.
+
+**Atomic Structure and Electron Orbitals:** Electrons orbit nuclei within specific shells governed by quantum numbers.
+
+**Nuclear Binding Energy:** Nuclear forces bind nucleons together, releasing binding energy needed to break apart atoms.
+
+**Photoelectric Effect:** Emission of electrons occurs when photons exceed minimum energy required for excitation.
+
+**Semiconductor Physics:** Conductivity varies depending on band gaps between valence and conduction bands in semiconductors.
+
+**Electric Fields and Charges:** Electric field lines show directions of force per unit charge, defining regions attracting or repelling charges.
+
+**Magnetic Field Strength:** Magnetic field strengths vary inversely with distance from current-carrying conductors, influencing compasses.
+
+**Inductance and Resonant Circuits:** Inductive coils store energy in magnetic fields, affecting circuit behavior in resonant circuits.
+
+**Capacitors Store Electrical Charge:** Capacitors hold electrical energy in static conditions, allowing signal amplification.
+
+**Circuit Analysis Techniques:** Kirchhoff’s laws simplify analysis of electrical networks: current continuity and voltage equivalence.
+
+**Relativity Basics:** Einstein's theory shows objects travel slower near massive bodies, relativistic effects manifest physically.
+
+**Black Holes and Time Dilation:** Gravity curves spacetime, slowing clocks for objects close enough creating black hole horizons.
+
+**Cosmology Concepts:** Expansion of the universe leads to redshifts, dark energy driving accelerated expansion observed today.
+
+**Astrophysical Processes:** Fusion reactions occurring in stars power their luminosity, driven by nuclear fuel depletion and thermonuclear pressures.
+
+=====
+
+**Gravity influences everything below.**
+An object's weight measures how much gravity pulls it down.
+
+**Friction resists motion between surfaces.**
+A smooth surface allows things to move freely.
+
+**Temperature changes due to heat transfer.**
+Thermal energy makes materials warm up or cool down.
+
+**Weight always balances out.**
+On Earth, weights measure masses' pull toward the ground.
+
+**Friction opposes moving objects.**
+It keeps cars on roads and blocks sliding smoothly.
+
+**Gravitational pull affects falling bodies.**
+Objects fall because of gravity pulling them downwards.
+
+**Speeds describe how fast something moves.**
+Velocity shows direction while speed talks about rate.
+
+**Force pushes or pulls objects together.**
+Newtons show strength acting on objects.
+
+**Conservation laws state quantities remain constant.**
+Energy doesn't lose or gain without being transferred.
+
+**Inertia hinders movement when there’s a force.**
+Mass tells how hard it is to stop objects moving.
+
+**Potential energy builds up before motion starts.**
+Height stores energy for gravity to release forcefully.
+
+**Mechanical systems consist of interacting parts.**
+Cars, carts, and ramps form working machines.
+
+**Work done against resistance increases power.**
+Force multiplied by distance determines effort.
+
+**Kinetic energy is motion's energy.**
+Moving objects have potential to do work.
+
+**Potential energies store energy ready for use.**
+Storing energy in springs releases stored force.
+
+**Pressure and tension act equally upon objects.**
+Balanced forces maintain stable structures.
+
+**Density determines material properties.**
+Heavier materials need more support.
+
+**Impulse changes momentum instantly.**
+Forces acting quickly lead to significant movements.
+
+**Displacement measures object's path over time.**
+Distance traveled indicates progress made.
+
+**Time intervals tell us how long events last.**
+Seconds count important actions within moments.
+
+**Ramps help change velocities horizontally.**
+Sliding objects slow down under slope effects.
+
+**Gravitational fields vary depending on location.**
+Earth's gravity differs significantly from others.
+
+**More objects mean increased mass.**
+Adding more matter shifts centers of gravity.
+
+**Changes in temperature affect density.**
+Boiling point shifts based on external conditions.
+
+**Thermodynamics deals with energy transformations.**
+Heat engines convert chemical energy into useful work.
+
+**Net force summarizes overall motion effect.**
+Summing forces gives insight into final states.
+
+**Momentum is related to mass and velocity.**
+Carrying more mass leads to greater stopping distances.
+
+**Conservation of momentum applies to collisions.**
+Objects bounce back after hitting, preserving initial speeds.
+
+**Acceleration helps understand changing motions.**
+Increasing speed over time alters trajectories constantly.
+
+**Conservation of mass holds true across interactions.**
+Mass remains constant despite chemical transformations.
+
+**Gravitational field lines predict attraction paths.**
+Planets orbiting follow curved paths pulled by Earth's gravity.
+
+**Inertia governs stationary objects' behavior.**
+Resting objects resist changes in motion until acted upon.
+
+**Power outputs define efficient machine operations.**
+Efficient motors convert input energy to output quicker.
+
+**Thermal energy influences weather patterns globally.**
+Waves roll across oceans driven by uneven heating.
+
+**Newton's Third Law connects every action with reaction.**
+Pushes cancel rebounds, maintaining equilibrium.
+
+**Specific heats relate absorbed vs released energy.**
+Materials store energy differently based on type.
+
+**Work-energy theorem links applied force with resulting motion.**
+Faster cars achieve higher speeds by exerting more powerful efforts.
+
+**Conservation of angular momentum applies to spinning objects.**
+Cylindrical objects rotate around axes with special conservation principles.
+
+**Gravitational potential energy varies with altitude.**
+Mountains hold more potential than flat areas.
+
+**Internal energy represents random particle motion.**
+Molecules jiggle around inside substances at various temperatures.
+
+**Consistent ratios determine ideal gas constants.**
+Ideal gases follow specific relationships among pressure, volume, and temperature.
+
+**Frictional drag slows fluid flow efficiently.**
+Air resistance reduces velocity downstream.
+
+**Conservative forces perform work independently of path.**
+Spring tensions and gravity push forces don’t depend on route taken.
+
+**Equilibrium occurs when opposing forces cancel perfectly.**
+Tug-of-war scenarios demonstrate how static conditions persist.
+
+**Conserving momentum results in collinear impacts.**
+Collisions happen head-on, preserving both momentums’ directions initially.
+
+**Potential differences fuel electrical current creation.**
+Electrons jump between electrodes creating voltage drops.
+
+**Inertial frames reference absolute space-time positions.**
+Galilean relativity views relative motion unaffected.
+
+**Dissipation theory analyzes losses in dissipative systems.**
+Viscous fluids and electrical circuits lose energy irreversibly.
+
+**Energy conversions involve entropy increasing processes.**
+Chemical reactions release heat, entropy rises as disorder spreads widely.
+
+**Conservation of charge dictates charged particles' distribution.**
+Electrical charges stay constant unless exchanged via electrostatic forces.
+
+**Angular momentum preserves rotational symmetry.**
+Symmetric shapes retain rotation axes unchanged after rotations.
+
+**Thermal conductivity predicts heat spreading rapidly.**
+Metallic conductors transmit heat at high rates compared to insulators.
+
+**Gravitation follows inverse square law for distant objects.**
+Distances inversely control gravitational pull strength.
+
+**Conservation of linear momentum also acts perpendicularally.**
+Projectile motion involves horizontal components preserving vertical momentum.
+
+**Electric current behaves similarly to fluid flow.**
+Streams carry charge akin to water flowing in pipes.
+
+**Thermal expansion causes physical objects to grow larger.**
+Materials stretch and shrink proportionally based on temperature rise or fall.
+
+**Consistency of force vectors implies equilibrium.**
+Parallel forces acting oppositely ensure net null force.
+
+**Gravitational fields attract objects regardless of size.**
+Proximity matters greatly affecting gravitational potential energy calculations.
+
+**Entropy drives natural processes toward lower order states.**
+Randomness increases over time, driving decay towards simpler arrangements.
+
+**Conservative forces conserve mechanical energy locally.**
+Gases expand adiabatically while remaining thermodynamic consistent throughout cycles.
+
+**Conservation of momentum works parallelly but separately.**
+Linear momentum applies to rectilinear motions, while angular momentum pertains specifically to rotational ones.
+
+**Thermal conduction relies on direct contact mechanisms.**
+Direct contact enables rapid heat transmission between molecules.
+
+**Energy transformations often require non-conservation.**
+Exothermic reactions release internal energy to surroundings causing a loss of enthalpy.
+
+**Inertial frames differ slightly from relativistic considerations.**
+Special relativity offers modern insights on extreme frame dependencies.
+
+**Conservatism applies universally to energy transformations.**
+Quantities neither gain nor lose within systems, except via transfer.
+
+**Electrical charge distributions follow Coulomb's law.**
+Charge magnitudes interact according to the square of separation distance.
+
+**Conservation of electric charge holds true for global systems.**
+Electric charges remain constant whether free in air, bonded, or neutralized.
+
+**Fluid dynamics models complex flows using equations of motion.**
+Streamlines represent fluid paths, enabling precise predictions of future states.
+
+**Converting units requires knowledge of conversion factors.**
+Multiplying SI base units yields equivalent imperial equivalents.
+
+**Entropy increases with molecular disorder, leading to complexity growth.**
+Complex systems develop through gradual accumulation of internal randomness and unpredictability.
+
+**Conservation of momentum leads to predictable outcomes.**
+Systems evolve consistently, exhibiting identical behaviors following identical initial conditions.
+
+**Energy transformations can involve non-conservative processes.**
+Elastic deformations and friction cause irreversible diss

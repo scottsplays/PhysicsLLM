@@ -1,0 +1,673 @@
+[
+ {
+  "teacher": "qwen",
+  "round": 0,
+  "candidates": 183,
+  "kept": 2,
+  "kept_rate": 0.01092896174863388,
+  "unique_sentences_all": 2,
+  "oov_top": [
+   "to",
+   "objects",
+   "s",
+   "how",
+   "conservation",
+   "same",
+   "its",
+   "has",
+   "it",
+   "between",
+   "changing",
+   "moving",
+   "from",
+   "down",
+   "sliding",
+   "up",
+   "they",
+   "cars",
+   "than",
+   "each",
+   "pushing",
+   "after",
+   "t",
+   "move",
+   "through"
+  ],
+  "teacher_seconds": 685.3880631923676,
+  "train_seconds": 129.5966260433197,
+  "feedback_acc": 0.23529411764705885,
+  "hidden_acc": 0.2222222222222222,
+  "hidden_by_kind": {
+   "acc_fact": 0.1851851851851852,
+   "acc_novel": 0.2037037037037037,
+   "acc_relation": 0.3055555555555555
+  },
+  "missed": [
+   {
+    "prefix": "kinetic energy equals one half mass times speed",
+    "answer": "squared",
+    "pick": "time"
+   },
+   {
+    "prefix": "work equals force times",
+    "answer": "displacement",
+    "pick": "weight"
+   },
+   {
+    "prefix": "impulse equals change in",
+    "answer": "momentum",
+    "pick": "energy"
+   },
+   {
+    "prefix": "energy is measured in",
+    "answer": "joules",
+    "pick": "seconds"
+   },
+   {
+    "prefix": "mass is measured in",
+    "answer": "kilograms",
+    "pick": "meters"
+   },
+   {
+    "prefix": "time is measured in",
+    "answer": "seconds",
+    "pick": "meters"
+   },
+   {
+    "prefix": "height is measured in",
+    "answer": "meters",
+    "pick": "seconds"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "mass"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "gravitational"
+   },
+   {
+    "prefix": "gravity pulls an object",
+    "answer": "downward",
+    "pick": "faster"
+   },
+   {
+    "prefix": "velocity includes",
+    "answer": "direction",
+    "pick": "mass"
+   },
+   {
+    "prefix": "greater mass means greater",
+    "answer": "inertia",
+    "pick": "speed"
+   },
+   {
+    "prefix": "in an isolated system total momentum is",
+    "answer": "conserved",
+    "pick": "negative"
+   },
+   {
+    "prefix": "if the mass doubles and the net force stays constant the acceleration becomes",
+    "answer": "half",
+    "pick": "four"
+   },
+   {
+    "prefix": "if the height doubles the potential energy",
+    "answer": "doubles",
+    "pick": "becomes"
+   },
+   {
+    "prefix": "when the net force is zero the acceleration is",
+    "answer": "zero",
+    "pick": "constant"
+   },
+   {
+    "prefix": "friction on the car",
+    "answer": "opposes",
+    "pick": "produces"
+   },
+   {
+    "prefix": "when an object falls the potential energy",
+    "answer": "decreases",
+    "pick": "doubles"
+   },
+   {
+    "prefix": "when an object falls the kinetic energy",
+    "answer": "increases",
+    "pick": "remains"
+   },
+   {
+    "prefix": "the sled on the ramp slows when friction",
+    "answer": "opposes",
+    "pick": "gains"
+   },
+   {
+    "prefix": "a box with more mass and a box with less mass fall with equal",
+    "answer": "acceleration",
+    "pick": "momentum"
+   },
+   {
+    "prefix": "when the block moves with constant velocity the net force is",
+    "answer": "zero",
+    "pick": "positive"
+   },
+   {
+    "prefix": "the momentum of the cart equals the mass of the cart times",
+    "answer": "velocity",
+    "pick": "time"
+   },
+   {
+    "prefix": "the weight of the box is measured in",
+    "answer": "newtons",
+    "pick": "kilograms"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "increases"
+   },
+   {
+    "prefix": "the car accelerates when an unbalanced",
+    "answer": "force",
+    "pick": "time"
+   },
+   {
+    "prefix": "the displacement of the cart includes",
+    "answer": "direction",
+    "pick": "friction"
+   },
+   {
+    "prefix": "the work by friction on the sled is",
+    "answer": "negative",
+    "pick": "positive"
+   }
+  ],
+  "kept_sentences_all": [
+   "work and kinetic energy",
+   "gravitational potential energy changes"
+  ]
+ },
+ {
+  "teacher": "qwen",
+  "round": 1,
+  "candidates": 335,
+  "kept": 38,
+  "kept_rate": 0.11343283582089553,
+  "unique_sentences_all": 35,
+  "oov_top": [
+   "done",
+   "to",
+   "its",
+   "s",
+   "it",
+   "conservation",
+   "objects",
+   "for",
+   "athlete",
+   "or",
+   "due",
+   "resistance",
+   "understanding",
+   "over",
+   "both",
+   "from",
+   "heat",
+   "forward",
+   "that",
+   "their",
+   "between",
+   "magnitude",
+   "dynamics",
+   "external",
+   "two"
+  ],
+  "teacher_seconds": 1902.910649061203,
+  "train_seconds": 119.36168503761292,
+  "feedback_acc": 0.6176470588235294,
+  "hidden_acc": 0.48611111111111116,
+  "hidden_by_kind": {
+   "acc_fact": 0.4259259259259259,
+   "acc_novel": 0.5555555555555555,
+   "acc_relation": 0.47222222222222227
+  },
+  "missed": [
+   {
+    "prefix": "acceleration equals net force divided by",
+    "answer": "mass",
+    "pick": "speed"
+   },
+   {
+    "prefix": "work equals force times",
+    "answer": "displacement",
+    "pick": "velocity"
+   },
+   {
+    "prefix": "height is measured in",
+    "answer": "meters",
+    "pick": "kilograms"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "force"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "potential"
+   },
+   {
+    "prefix": "gravity pulls an object",
+    "answer": "downward",
+    "pick": "faster"
+   },
+   {
+    "prefix": "if the mass doubles and the net force stays constant the acceleration becomes",
+    "answer": "half",
+    "pick": "zero"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "half"
+   },
+   {
+    "prefix": "when an object falls the kinetic energy",
+    "answer": "increases",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "positive work on the cart",
+    "answer": "increases",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "the weight of the box is measured in",
+    "answer": "newtons",
+    "pick": "joules"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "the work by friction on the sled is",
+    "answer": "negative",
+    "pick": "zero"
+   }
+  ],
+  "kept_sentences_all": [
+   "work and kinetic energy",
+   "gravitational potential energy changes",
+   "the object accelerates in the direction of the net force",
+   "when velocity remains constant acceleration is zero",
+   "momentum of the cart equals mass times velocity",
+   "impulse equals change in momentum",
+   "kinetic energy equals one half mass times speed squared",
+   "momentum of the cart equals mass times velocity",
+   "direction of acceleration",
+   "net force balance and acceleration",
+   "momentum and momentum changes",
+   "direction of momentum changes",
+   "work equals force times distance",
+   "height doubles the potential energy",
+   "when the net force is zero the acceleration is zero",
+   "if the mass doubles the weight of the car doubles",
+   "potential energy decreases when an object falls",
+   "the sled slows on the ramp when friction opposes the motion",
+   "in an isolated system total energy is conserved",
+   "kinetic energy equals mass times velocity squared",
+   "energy is measured in joules",
+   "mass is measured in kilograms",
+   "time is measured in seconds",
+   "momentum equals mass times velocity",
+   "velocity includes direction",
+   "greater mass means greater inertia",
+   "in an isolated system total momentum is conserved",
+   "if the height doubles the potential energy doubles",
+   "when the net force is zero the acceleration is zero",
+   "friction on the car opposes the motion",
+   "when an object falls the potential energy decreases",
+   "the sled slows on the ramp when friction opposes the motion",
+   "a larger net force on the box produces a greater acceleration",
+   "total energy is conserved in an isolated system",
+   "an unbalanced force changes the velocity of the block",
+   "the ball loses potential energy and gains kinetic energy as the ball falls",
+   "if the mass of the car doubles the weight of the car doubles",
+   "the displacement of the object includes direction",
+   "if the height doubles the potential energy doubles",
+   "work equals force times distance"
+  ]
+ },
+ {
+  "teacher": "qwen",
+  "round": 2,
+  "candidates": 162,
+  "kept": 10,
+  "kept_rate": 0.06172839506172839,
+  "unique_sentences_all": 45,
+  "oov_top": [
+   "s",
+   "conservation",
+   "to",
+   "how",
+   "for",
+   "movement",
+   "collisions",
+   "systems",
+   "collision",
+   "within",
+   "moving",
+   "that",
+   "internal",
+   "objects",
+   "affects",
+   "t",
+   "overall",
+   "transfer",
+   "determines",
+   "reduces",
+   "path",
+   "points",
+   "heat",
+   "effects",
+   "external"
+  ],
+  "teacher_seconds": 2602.6028985977173,
+  "train_seconds": 102.95776295661926,
+  "feedback_acc": 0.6274509803921569,
+  "hidden_acc": 0.5,
+  "hidden_by_kind": {
+   "acc_fact": 0.4444444444444444,
+   "acc_novel": 0.48148148148148145,
+   "acc_relation": 0.6111111111111112
+  },
+  "missed": [
+   {
+    "prefix": "acceleration equals net force divided by",
+    "answer": "mass",
+    "pick": "time"
+   },
+   {
+    "prefix": "work equals force times",
+    "answer": "displacement",
+    "pick": "velocity"
+   },
+   {
+    "prefix": "height is measured in",
+    "answer": "meters",
+    "pick": "kilograms"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "force"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "gravitational"
+   },
+   {
+    "prefix": "gravity pulls an object",
+    "answer": "downward",
+    "pick": "faster"
+   },
+   {
+    "prefix": "if the mass doubles and the net force stays constant the acceleration becomes",
+    "answer": "half",
+    "pick": "greater"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "half"
+   },
+   {
+    "prefix": "when an object falls the kinetic energy",
+    "answer": "increases",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "positive work on the cart",
+    "answer": "increases",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "the weight of the box is measured in",
+    "answer": "newtons",
+    "pick": "joules"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "the work by friction on the sled is",
+    "answer": "negative",
+    "pick": "zero"
+   }
+  ],
+  "kept_sentences_all": [
+   "work and kinetic energy",
+   "gravitational potential energy changes",
+   "the object accelerates in the direction of the net force",
+   "when velocity remains constant acceleration is zero",
+   "momentum of the cart equals mass times velocity",
+   "impulse equals change in momentum",
+   "kinetic energy equals one half mass times speed squared",
+   "momentum of the cart equals mass times velocity",
+   "direction of acceleration",
+   "net force balance and acceleration",
+   "momentum and momentum changes",
+   "direction of momentum changes",
+   "work equals force times distance",
+   "height doubles the potential energy",
+   "when the net force is zero the acceleration is zero",
+   "if the mass doubles the weight of the car doubles",
+   "potential energy decreases when an object falls",
+   "the sled slows on the ramp when friction opposes the motion",
+   "in an isolated system total energy is conserved",
+   "kinetic energy equals mass times velocity squared",
+   "energy is measured in joules",
+   "mass is measured in kilograms",
+   "time is measured in seconds",
+   "momentum equals mass times velocity",
+   "velocity includes direction",
+   "greater mass means greater inertia",
+   "in an isolated system total momentum is conserved",
+   "if the height doubles the potential energy doubles",
+   "when the net force is zero the acceleration is zero",
+   "friction on the car opposes the motion",
+   "when an object falls the potential energy decreases",
+   "the sled slows on the ramp when friction opposes the motion",
+   "a larger net force on the box produces a greater acceleration",
+   "total energy is conserved in an isolated system",
+   "an unbalanced force changes the velocity of the block",
+   "the ball loses potential energy and gains kinetic energy as the ball falls",
+   "if the mass of the car doubles the weight of the car doubles",
+   "the displacement of the object includes direction",
+   "if the height doubles the potential energy doubles",
+   "work equals force times distance",
+   "unbalanced forces change velocity",
+   "work and energy changes motion",
+   "gravity causes weight",
+   "changes in velocity",
+   "thermal energy and friction",
+   "impulse and momentum",
+   "velocity and direction",
+   "time and net forces",
+   "balanced forces and motion",
+   "kinetic energy and potential energy"
+  ]
+ },
+ {
+  "teacher": "qwen",
+  "round": 3,
+  "candidates": 303,
+  "kept": 12,
+  "kept_rate": 0.039603960396039604,
+  "unique_sentences_all": 56,
+  "oov_top": [
+   "to",
+   "s",
+   "it",
+   "conservation",
+   "objects",
+   "its",
+   "from",
+   "acting",
+   "for",
+   "systems",
+   "due",
+   "pull",
+   "through",
+   "applied",
+   "between",
+   "angular",
+   "up",
+   "impact",
+   "upon",
+   "done",
+   "final",
+   "forward",
+   "over",
+   "against",
+   "velocities"
+  ],
+  "teacher_seconds": 3211.9308660030365,
+  "train_seconds": 108.30370426177979,
+  "feedback_acc": 0.6666666666666666,
+  "hidden_acc": 0.5069444444444444,
+  "hidden_by_kind": {
+   "acc_fact": 0.5370370370370371,
+   "acc_novel": 0.5185185185185185,
+   "acc_relation": 0.4444444444444444
+  },
+  "missed": [
+   {
+    "prefix": "work equals force times",
+    "answer": "displacement",
+    "pick": "velocity"
+   },
+   {
+    "prefix": "height is measured in",
+    "answer": "meters",
+    "pick": "kilograms"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "force"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "negative"
+   },
+   {
+    "prefix": "if the net force doubles the acceleration",
+    "answer": "doubles",
+    "pick": "becomes"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "half"
+   },
+   {
+    "prefix": "when an object falls the kinetic energy",
+    "answer": "increases",
+    "pick": "stays"
+   },
+   {
+    "prefix": "a box with more mass and a box with less mass fall with equal",
+    "answer": "acceleration",
+    "pick": "weight"
+   },
+   {
+    "prefix": "the weight of the box is measured in",
+    "answer": "newtons",
+    "pick": "joules"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "the work by friction on the sled is",
+    "answer": "negative",
+    "pick": "zero"
+   }
+  ],
+  "kept_sentences_all": [
+   "work and kinetic energy",
+   "gravitational potential energy changes",
+   "the object accelerates in the direction of the net force",
+   "when velocity remains constant acceleration is zero",
+   "momentum of the cart equals mass times velocity",
+   "impulse equals change in momentum",
+   "kinetic energy equals one half mass times speed squared",
+   "momentum of the cart equals mass times velocity",
+   "direction of acceleration",
+   "net force balance and acceleration",
+   "momentum and momentum changes",
+   "direction of momentum changes",
+   "work equals force times distance",
+   "height doubles the potential energy",
+   "when the net force is zero the acceleration is zero",
+   "if the mass doubles the weight of the car doubles",
+   "potential energy decreases when an object falls",
+   "the sled slows on the ramp when friction opposes the motion",
+   "in an isolated system total energy is conserved",
+   "kinetic energy equals mass times velocity squared",
+   "energy is measured in joules",
+   "mass is measured in kilograms",
+   "time is measured in seconds",
+   "momentum equals mass times velocity",
+   "velocity includes direction",
+   "greater mass means greater inertia",
+   "in an isolated system total momentum is conserved",
+   "if the height doubles the potential energy doubles",
+   "when the net force is zero the acceleration is zero",
+   "friction on the car opposes the motion",
+   "when an object falls the potential energy decreases",
+   "the sled slows on the ramp when friction opposes the motion",
+   "a larger net force on the box produces a greater acceleration",
+   "total energy is conserved in an isolated system",
+   "an unbalanced force changes the velocity of the block",
+   "the ball loses potential energy and gains kinetic energy as the ball falls",
+   "if the mass of the car doubles the weight of the car doubles",
+   "the displacement of the object includes direction",
+   "if the height doubles the potential energy doubles",
+   "work equals force times distance",
+   "unbalanced forces change velocity",
+   "work and energy changes motion",
+   "gravity causes weight",
+   "changes in velocity",
+   "thermal energy and friction",
+   "impulse and momentum",
+   "velocity and direction",
+   "time and net forces",
+   "balanced forces and motion",
+   "kinetic energy and potential energy",
+   "on a track with zero friction mechanical energy stays constant",
+   "positive work increases the kinetic energy of an object",
+   "a net force acts along the direction of the object",
+   "negative net force",
+   "momentum mass velocity",
+   "impulse change in momentum",
+   "net force times time equals impulse",
+   "work equals force times distance",
+   "kinetic energy is mass times velocity squared",
+   "gravitational potential energy changes with height",
+   "if the mass doubles and net force stays constant acceleration becomes half",
+   "a larger net force causes greater acceleration"
+  ]
+ }
+]

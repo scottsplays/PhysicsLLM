@@ -1,0 +1,936 @@
+[
+ {
+  "teacher": "llama",
+  "round": 0,
+  "candidates": 118,
+  "kept": 52,
+  "kept_rate": 0.4406779661016949,
+  "unique_sentences_all": 52,
+  "oov_top": [
+   "s",
+   "it",
+   "pushes",
+   "upward",
+   "to",
+   "blocks",
+   "due",
+   "its",
+   "push",
+   "but",
+   "this",
+   "pushed",
+   "no",
+   "longer",
+   "position",
+   "conserves",
+   "sets",
+   "up",
+   "gives",
+   "adds",
+   "starts",
+   "converted",
+   "speeds",
+   "transfer"
+  ],
+  "teacher_seconds": 153.92697978019714,
+  "train_seconds": 114.32529497146606,
+  "feedback_acc": 0.2843137254901961,
+  "hidden_acc": 0.27777777777777785,
+  "hidden_by_kind": {
+   "acc_fact": 0.25925925925925924,
+   "acc_novel": 0.2037037037037037,
+   "acc_relation": 0.4166666666666667
+  },
+  "missed": [
+   {
+    "prefix": "acceleration equals net force divided by",
+    "answer": "mass",
+    "pick": "speed"
+   },
+   {
+    "prefix": "kinetic energy equals one half mass times speed",
+    "answer": "squared",
+    "pick": "time"
+   },
+   {
+    "prefix": "work equals force times",
+    "answer": "displacement",
+    "pick": "velocity"
+   },
+   {
+    "prefix": "energy is measured in",
+    "answer": "joules",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "mass is measured in",
+    "answer": "kilograms",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "time is measured in",
+    "answer": "seconds",
+    "pick": "kilograms"
+   },
+   {
+    "prefix": "height is measured in",
+    "answer": "meters",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "force"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "potential"
+   },
+   {
+    "prefix": "gravity pulls an object",
+    "answer": "downward",
+    "pick": "faster"
+   },
+   {
+    "prefix": "velocity includes",
+    "answer": "direction",
+    "pick": "friction"
+   },
+   {
+    "prefix": "greater mass means greater",
+    "answer": "inertia",
+    "pick": "speed"
+   },
+   {
+    "prefix": "if the net force doubles the acceleration",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "half"
+   },
+   {
+    "prefix": "if the height doubles the potential energy",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "when the net force is zero the acceleration is",
+    "answer": "zero",
+    "pick": "greater"
+   },
+   {
+    "prefix": "friction on the car",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "the sled on the ramp slows when friction",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "a box with more mass and a box with less mass fall with equal",
+    "answer": "acceleration",
+    "pick": "momentum"
+   },
+   {
+    "prefix": "when the block moves with constant velocity the net force is",
+    "answer": "zero",
+    "pick": "greater"
+   },
+   {
+    "prefix": "the momentum of the cart equals the mass of the cart times",
+    "answer": "velocity",
+    "pick": "height"
+   },
+   {
+    "prefix": "the weight of the box is measured in",
+    "answer": "newtons",
+    "pick": "joules"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "increases"
+   },
+   {
+    "prefix": "the displacement of the cart includes",
+    "answer": "direction",
+    "pick": "energy"
+   },
+   {
+    "prefix": "the work by friction on the sled is",
+    "answer": "negative",
+    "pick": "greater"
+   }
+  ],
+  "kept_sentences_all": [
+   "car car increases force decreases motion",
+   "causes causes speed increases",
+   "change changes increases kinetic momentum pulls",
+   "conserved conserved increases speed",
+   "decreases decreases distance",
+   "describes describes speed increases",
+   "downward downward force decreases",
+   "distance distance increases",
+   "energy energy pulls increases",
+   "equal equals increases speed",
+   "equals equals kinetic momentum",
+   "fall falls speed decreases",
+   "faster faster motion",
+   "first first force",
+   "fixed fixed force increases",
+   "forces forces increases kinetic momentum",
+   "friction friction increases distance",
+   "gains gains distance",
+   "gravity gravity pulls speed increases",
+   "grows grows kinetic momentum",
+   "half half distance",
+   "height height increases",
+   "if if distance increases",
+   "impulse increases kinetic momentum",
+   "increase increases distance",
+   "increases increases speed",
+   "increases increases kinetic momentum",
+   "into increases distance",
+   "opposite opposite force",
+   "per positive distance",
+   "potential potential increases speed",
+   "produces produces motion",
+   "product pulls distance",
+   "relates relates speed increases",
+   "remains remains kinetic momentum",
+   "second second kinetic momentum",
+   "sled sled distance increases",
+   "slows slows motion",
+   "smaller smaller speed",
+   "speed speed distance increases",
+   "stays stays kinetic momentum",
+   "system system distance increases",
+   "thermal thermal kinetic momentum",
+   "time time distance",
+   "unbalanced unbalanced force",
+   "velocity velocity distance increases",
+   "when when force increases",
+   "a block falls downward with greater force",
+   "in an isolated system the total energy is conserved",
+   "the total kinetic energy is balanced by the force of gravity",
+   "the total potential energy is conserved",
+   "the total momentum is conserved"
+  ]
+ },
+ {
+  "teacher": "llama",
+  "round": 1,
+  "candidates": 206,
+  "kept": 13,
+  "kept_rate": 0.06310679611650485,
+  "unique_sentences_all": 61,
+  "oov_top": [
+   "raises",
+   "heats",
+   "inches",
+   "blocks",
+   "draws",
+   "earth",
+   "to",
+   "conserves",
+   "are",
+   "decreasing",
+   "falling",
+   "closed",
+   "cause",
+   "accelerate",
+   "require",
+   "action",
+   "releases",
+   "through",
+   "rate",
+   "those",
+   "that",
+   "do",
+   "results",
+   "travels",
+   "effective"
+  ],
+  "teacher_seconds": 452.1883316040039,
+  "train_seconds": 110.73606538772583,
+  "feedback_acc": 0.3137254901960784,
+  "hidden_acc": 0.2916666666666667,
+  "hidden_by_kind": {
+   "acc_fact": 0.2777777777777778,
+   "acc_novel": 0.1851851851851852,
+   "acc_relation": 0.47222222222222227
+  },
+  "missed": [
+   {
+    "prefix": "kinetic energy equals one half mass times speed",
+    "answer": "squared",
+    "pick": "time"
+   },
+   {
+    "prefix": "work equals force times",
+    "answer": "displacement",
+    "pick": "mass"
+   },
+   {
+    "prefix": "energy is measured in",
+    "answer": "joules",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "mass is measured in",
+    "answer": "kilograms",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "time is measured in",
+    "answer": "seconds",
+    "pick": "joules"
+   },
+   {
+    "prefix": "height is measured in",
+    "answer": "meters",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "mass"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "gravitational"
+   },
+   {
+    "prefix": "velocity includes",
+    "answer": "direction",
+    "pick": "friction"
+   },
+   {
+    "prefix": "greater mass means greater",
+    "answer": "inertia",
+    "pick": "speed"
+   },
+   {
+    "prefix": "if the net force doubles the acceleration",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "if the mass doubles and the net force stays constant the acceleration becomes",
+    "answer": "half",
+    "pick": "greater"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "half"
+   },
+   {
+    "prefix": "if the height doubles the potential energy",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "when the net force is zero the acceleration is",
+    "answer": "zero",
+    "pick": "greater"
+   },
+   {
+    "prefix": "friction on the car",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "when an object falls the kinetic energy",
+    "answer": "increases",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "positive work on the cart",
+    "answer": "increases",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "the sled on the ramp slows when friction",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "when the block moves with constant velocity the net force is",
+    "answer": "zero",
+    "pick": "greater"
+   },
+   {
+    "prefix": "the momentum of the cart equals the mass of the cart times",
+    "answer": "velocity",
+    "pick": "acceleration"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "increases"
+   },
+   {
+    "prefix": "the displacement of the cart includes",
+    "answer": "direction",
+    "pick": "energy"
+   },
+   {
+    "prefix": "the work by friction on the sled is",
+    "answer": "negative",
+    "pick": "greater"
+   }
+  ],
+  "kept_sentences_all": [
+   "car car increases force decreases motion",
+   "causes causes speed increases",
+   "change changes increases kinetic momentum pulls",
+   "conserved conserved increases speed",
+   "decreases decreases distance",
+   "describes describes speed increases",
+   "downward downward force decreases",
+   "distance distance increases",
+   "energy energy pulls increases",
+   "equal equals increases speed",
+   "equals equals kinetic momentum",
+   "fall falls speed decreases",
+   "faster faster motion",
+   "first first force",
+   "fixed fixed force increases",
+   "forces forces increases kinetic momentum",
+   "friction friction increases distance",
+   "gains gains distance",
+   "gravity gravity pulls speed increases",
+   "grows grows kinetic momentum",
+   "half half distance",
+   "height height increases",
+   "if if distance increases",
+   "impulse increases kinetic momentum",
+   "increase increases distance",
+   "increases increases speed",
+   "increases increases kinetic momentum",
+   "into increases distance",
+   "opposite opposite force",
+   "per positive distance",
+   "potential potential increases speed",
+   "produces produces motion",
+   "product pulls distance",
+   "relates relates speed increases",
+   "remains remains kinetic momentum",
+   "second second kinetic momentum",
+   "sled sled distance increases",
+   "slows slows motion",
+   "smaller smaller speed",
+   "speed speed distance increases",
+   "stays stays kinetic momentum",
+   "system system distance increases",
+   "thermal thermal kinetic momentum",
+   "time time distance",
+   "unbalanced unbalanced force",
+   "velocity velocity distance increases",
+   "when when force increases",
+   "a block falls downward with greater force",
+   "in an isolated system the total energy is conserved",
+   "the total kinetic energy is balanced by the force of gravity",
+   "the total potential energy is conserved",
+   "the total momentum is conserved",
+   "acceleration equals force divided by mass",
+   "force equals mass times acceleration",
+   "acceleration equals force divided by mass",
+   "gravity pulls an object downward",
+   "increases kinetic energy with speed",
+   "measured in newtons",
+   "changes direction of momentum",
+   "measured in joules",
+   "measured in meters",
+   "measured in newtons",
+   "increases gravitational potential energy",
+   "measured in joules",
+   "measured in newtons"
+  ]
+ },
+ {
+  "teacher": "llama",
+  "round": 2,
+  "candidates": 101,
+  "kept": 14,
+  "kept_rate": 0.13861386138613863,
+  "unique_sentences_all": 74,
+  "oov_top": [
+   "to",
+   "due",
+   "losing",
+   "gaining",
+   "slowing",
+   "down",
+   "objects",
+   "downwards",
+   "towards",
+   "center",
+   "earth",
+   "earths",
+   "falling",
+   "conservation",
+   "subject",
+   "accelerating",
+   "twice",
+   "rotational",
+   "requires",
+   "upward",
+   "forced",
+   "reaches",
+   "moving",
+   "resisting",
+   "speeding"
+  ],
+  "teacher_seconds": 632.4229807853699,
+  "train_seconds": 110.28440737724304,
+  "feedback_acc": 0.411764705882353,
+  "hidden_acc": 0.3888888888888889,
+  "hidden_by_kind": {
+   "acc_fact": 0.5185185185185185,
+   "acc_novel": 0.2222222222222222,
+   "acc_relation": 0.4444444444444444
+  },
+  "missed": [
+   {
+    "prefix": "mass is measured in",
+    "answer": "kilograms",
+    "pick": "joules"
+   },
+   {
+    "prefix": "time is measured in",
+    "answer": "seconds",
+    "pick": "joules"
+   },
+   {
+    "prefix": "height is measured in",
+    "answer": "meters",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "mass"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "gravitational"
+   },
+   {
+    "prefix": "greater mass means greater",
+    "answer": "inertia",
+    "pick": "speed"
+   },
+   {
+    "prefix": "if the net force doubles the acceleration",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "if the mass doubles and the net force stays constant the acceleration becomes",
+    "answer": "half",
+    "pick": "greater"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "zero"
+   },
+   {
+    "prefix": "if the height doubles the potential energy",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "friction on the car",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "when an object falls the potential energy",
+    "answer": "decreases",
+    "pick": "increases"
+   },
+   {
+    "prefix": "when an object falls the kinetic energy",
+    "answer": "increases",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "positive work on the cart",
+    "answer": "increases",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "the sled on the ramp slows when friction",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "a box with more mass and a box with less mass fall with equal",
+    "answer": "acceleration",
+    "pick": "momentum"
+   },
+   {
+    "prefix": "the weight of the box is measured in",
+    "answer": "newtons",
+    "pick": "joules"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "increases"
+   },
+   {
+    "prefix": "the work by friction on the sled is",
+    "answer": "negative",
+    "pick": "positive"
+   }
+  ],
+  "kept_sentences_all": [
+   "car car increases force decreases motion",
+   "causes causes speed increases",
+   "change changes increases kinetic momentum pulls",
+   "conserved conserved increases speed",
+   "decreases decreases distance",
+   "describes describes speed increases",
+   "downward downward force decreases",
+   "distance distance increases",
+   "energy energy pulls increases",
+   "equal equals increases speed",
+   "equals equals kinetic momentum",
+   "fall falls speed decreases",
+   "faster faster motion",
+   "first first force",
+   "fixed fixed force increases",
+   "forces forces increases kinetic momentum",
+   "friction friction increases distance",
+   "gains gains distance",
+   "gravity gravity pulls speed increases",
+   "grows grows kinetic momentum",
+   "half half distance",
+   "height height increases",
+   "if if distance increases",
+   "impulse increases kinetic momentum",
+   "increase increases distance",
+   "increases increases speed",
+   "increases increases kinetic momentum",
+   "into increases distance",
+   "opposite opposite force",
+   "per positive distance",
+   "potential potential increases speed",
+   "produces produces motion",
+   "product pulls distance",
+   "relates relates speed increases",
+   "remains remains kinetic momentum",
+   "second second kinetic momentum",
+   "sled sled distance increases",
+   "slows slows motion",
+   "smaller smaller speed",
+   "speed speed distance increases",
+   "stays stays kinetic momentum",
+   "system system distance increases",
+   "thermal thermal kinetic momentum",
+   "time time distance",
+   "unbalanced unbalanced force",
+   "velocity velocity distance increases",
+   "when when force increases",
+   "a block falls downward with greater force",
+   "in an isolated system the total energy is conserved",
+   "the total kinetic energy is balanced by the force of gravity",
+   "the total potential energy is conserved",
+   "the total momentum is conserved",
+   "acceleration equals force divided by mass",
+   "force equals mass times acceleration",
+   "acceleration equals force divided by mass",
+   "gravity pulls an object downward",
+   "increases kinetic energy with speed",
+   "measured in newtons",
+   "changes direction of momentum",
+   "measured in joules",
+   "measured in meters",
+   "measured in newtons",
+   "increases gravitational potential energy",
+   "measured in joules",
+   "measured in newtons",
+   "mass increases motion speed",
+   "kinetic energy equals mass squared times speed",
+   "potential energy increases displacement squared",
+   "zero net force increases velocity",
+   "work equals force times displacement",
+   "gravitational potential energy equals mass times distance",
+   "mass decreases speed",
+   "height increases motion direction",
+   "work by friction increases thermal potential energy",
+   "momentum equals mass times velocity",
+   "zero net force equals zero velocity",
+   "displacement includes kinetic direction",
+   "negative work equals gravitational potential",
+   "work equals force times displacement"
+  ]
+ },
+ {
+  "teacher": "llama",
+  "round": 3,
+  "candidates": 67,
+  "kept": 52,
+  "kept_rate": 0.7761194029850746,
+  "unique_sentences_all": 83,
+  "oov_top": [
+   "s",
+   "laws",
+   "generates",
+   "position",
+   "reduces",
+   "sinks"
+  ],
+  "teacher_seconds": 719.773980140686,
+  "train_seconds": 111.94808983802795,
+  "feedback_acc": 0.4313725490196078,
+  "hidden_acc": 0.3958333333333333,
+  "hidden_by_kind": {
+   "acc_fact": 0.46296296296296297,
+   "acc_novel": 0.3333333333333333,
+   "acc_relation": 0.3888888888888889
+  },
+  "missed": [
+   {
+    "prefix": "mass is measured in",
+    "answer": "kilograms",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "time is measured in",
+    "answer": "seconds",
+    "pick": "joules"
+   },
+   {
+    "prefix": "height is measured in",
+    "answer": "meters",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "mass"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "potential"
+   },
+   {
+    "prefix": "greater mass means greater",
+    "answer": "inertia",
+    "pick": "speed"
+   },
+   {
+    "prefix": "if the net force doubles the acceleration",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "if the mass doubles and the net force stays constant the acceleration becomes",
+    "answer": "half",
+    "pick": "greater"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "zero"
+   },
+   {
+    "prefix": "if the height doubles the potential energy",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "when the net force is zero the acceleration is",
+    "answer": "zero",
+    "pick": "negative"
+   },
+   {
+    "prefix": "friction on the car",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "when an object falls the potential energy",
+    "answer": "decreases",
+    "pick": "increases"
+   },
+   {
+    "prefix": "the sled on the ramp slows when friction",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "a box with more mass and a box with less mass fall with equal",
+    "answer": "acceleration",
+    "pick": "mass"
+   },
+   {
+    "prefix": "when the block moves with constant velocity the net force is",
+    "answer": "zero",
+    "pick": "greater"
+   },
+   {
+    "prefix": "the weight of the box is measured in",
+    "answer": "newtons",
+    "pick": "joules"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "increases"
+   },
+   {
+    "prefix": "the work by friction on the sled is",
+    "answer": "negative",
+    "pick": "zero"
+   }
+  ],
+  "kept_sentences_all": [
+   "car car increases force decreases motion",
+   "causes causes speed increases",
+   "change changes increases kinetic momentum pulls",
+   "conserved conserved increases speed",
+   "decreases decreases distance",
+   "describes describes speed increases",
+   "downward downward force decreases",
+   "distance distance increases",
+   "energy energy pulls increases",
+   "equal equals increases speed",
+   "equals equals kinetic momentum",
+   "fall falls speed decreases",
+   "faster faster motion",
+   "first first force",
+   "fixed fixed force increases",
+   "forces forces increases kinetic momentum",
+   "friction friction increases distance",
+   "gains gains distance",
+   "gravity gravity pulls speed increases",
+   "grows grows kinetic momentum",
+   "half half distance",
+   "height height increases",
+   "if if distance increases",
+   "impulse increases kinetic momentum",
+   "increase increases distance",
+   "increases increases speed",
+   "increases increases kinetic momentum",
+   "into increases distance",
+   "opposite opposite force",
+   "per positive distance",
+   "potential potential increases speed",
+   "produces produces motion",
+   "product pulls distance",
+   "relates relates speed increases",
+   "remains remains kinetic momentum",
+   "second second kinetic momentum",
+   "sled sled distance increases",
+   "slows slows motion",
+   "smaller smaller speed",
+   "speed speed distance increases",
+   "stays stays kinetic momentum",
+   "system system distance increases",
+   "thermal thermal kinetic momentum",
+   "time time distance",
+   "unbalanced unbalanced force",
+   "velocity velocity distance increases",
+   "when when force increases",
+   "a block falls downward with greater force",
+   "in an isolated system the total energy is conserved",
+   "the total kinetic energy is balanced by the force of gravity",
+   "the total potential energy is conserved",
+   "the total momentum is conserved",
+   "acceleration equals force divided by mass",
+   "force equals mass times acceleration",
+   "acceleration equals force divided by mass",
+   "gravity pulls an object downward",
+   "increases kinetic energy with speed",
+   "measured in newtons",
+   "changes direction of momentum",
+   "measured in joules",
+   "measured in meters",
+   "measured in newtons",
+   "increases gravitational potential energy",
+   "measured in joules",
+   "measured in newtons",
+   "mass increases motion speed",
+   "kinetic energy equals mass squared times speed",
+   "potential energy increases displacement squared",
+   "zero net force increases velocity",
+   "work equals force times displacement",
+   "gravitational potential energy equals mass times distance",
+   "mass decreases speed",
+   "height increases motion direction",
+   "work by friction increases thermal potential energy",
+   "momentum equals mass times velocity",
+   "zero net force equals zero velocity",
+   "displacement includes kinetic direction",
+   "negative work equals gravitational potential",
+   "work equals force times displacement",
+   "momentum and inertia",
+   "inertia and mass",
+   "changes depends direction increases when kinetic momentum",
+   "changes depends direction increases momentum",
+   "changes depends direction increases when kinetic",
+   "changes depends direction decreases momentum",
+   "changes depends direction increases momentum",
+   "changes depends direction increases when kinetic",
+   "changes depends direction increases momentum",
+   "changes depends direction decreases momentum",
+   "changes depends direction increases",
+   "changes depends direction increases when kinetic momentum",
+   "changes depends direction decreases",
+   "changes depends direction increases when kinetic",
+   "changes depends direction",
+   "changes depends direction increases when kinetic momentum",
+   "changes depends direction decreases momentum",
+   "changes depends direction increases",
+   "changes depends direction",
+   "changes depends direction increases when kinetic",
+   "changes depends direction decreases momentum",
+   "changes depends direction increases",
+   "changes depends direction increases when kinetic momentum",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction increases when kinetic momentum",
+   "changes depends direction decreases momentum",
+   "changes depends direction increases",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction increases when kinetic momentum",
+   "changes depends direction decreases",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction",
+   "changes depends direction"
+  ]
+ }
+]

@@ -1,0 +1,535 @@
+force causes acceleration
+more force increases acceleration
+greater mass decreases acceleration
+a force acts on a block
+net force equals total force
+balanced forces produce zero acceleration
+unbalanced forces change motion
+a balanced box remains constant
+an unbalanced cart accelerates
+larger mass means more inertia
+force equals mass times acceleration
+acceleration depends on force
+acceleration depends on mass
+if force doubles acceleration doubles
+if mass doubles acceleration decreases
+a sled moves with unbalanced force
+a car accelerates along a track
+gravity acts on the ball
+weight is a gravitational force
+friction opposes motion
+friction causes a decrease in speed
+net force acts along the ramp
+opposite forces balance a block
+one force pulls downward
+the net force is zero
+a larger net force causes greater acceleration
+a smaller net force causes smaller acceleration
+mass does not change when force acts
+acceleration is measured in meters per second squared
+force is measured in newtons
+a force can change velocity
+change in velocity means acceleration
+the law describes motion
+the first law includes inertia
+the second law relates force mass acceleration
+the third law describes opposite forces
+a cart on a floor slows with friction
+a block on a ramp gains speed downward
+a force can produce change in motion
+the sled accelerates when force is greater
+friction and gravity can balance on a ramp
+a positive net force causes acceleration
+a negative net force causes acceleration opposite direction
+speed is distance divided by time
+velocity is displacement divided by time
+acceleration is change in velocity divided by time
+distance is measured in meters
+displacement is measured in meters
+time is measured in seconds
+acceleration changes velocity
+a ball moves with constant speed
+a car moves with greater speed
+a sled slows with negative acceleration
+a block accelerates downward during fall
+speed can increase during a fall
+velocity can decrease during friction
+average speed equals total distance divided by total time
+average velocity equals total displacement divided by total time
+a car with zero acceleration stays at constant velocity
+velocity includes direction
+speed does not include direction
+unbalanced force causes acceleration
+balanced force means zero net force
+constant speed means zero acceleration
+change in velocity means acceleration
+a block on a ramp gains speed downward
+gravity causes downward acceleration
+friction causes decrease in speed
+a cart moves along a track
+a cart changes velocity with force
+momentum depends on mass and velocity
+momentum equals mass times velocity
+mass greater means momentum greater
+velocity greater means momentum greater
+positive velocity means positive momentum
+negative velocity means negative momentum
+momentum changes when force acts
+a net force changes momentum
+zero net force means constant momentum
+in an isolated system momentum remains constant
+first object loses momentum second object gains momentum
+the product of mass and velocity is momentum
+opposite momentum can balance in a system
+friction opposes momentum and causes decrease
+the system total momentum stays fixed if isolated
+the change in momentum equals force times time
+zero force during time means zero momentum change
+work changes kinetic energy
+work equals force times distance
+net work causes kinetic energy increase
+positive work increases kinetic energy
+negative work decreases kinetic energy
+gravitational potential energy decreases during fall
+kinetic energy increases during fall
+total energy is conserved in an isolated system
+height increases gravitational potential energy
+height decreases gravitational potential energy
+work by gravity equals change in kinetic energy
+friction causes thermal energy increase
+friction decreases mechanical energy
+some mechanical energy transfers into thermal energy
+a block on a ramp gains kinetic energy
+a block on a ramp loses potential energy
+as height decreases speed increases
+as speed increases kinetic energy increases
+work by a force can increase speed
+work by a force can decrease speed
+conserved energy means total energy stays constant
+work is measured in joules
+kinetic energy is measured in joules
+potential energy is measured in joules
+force along displacement does work
+force opposite motion does negative work
+gravity pulls downward on the object
+an object on a ramp can change energy
+a fixed height means fixed potential energy
+the total energy of a system remains constant
+balanced force does zero work on displacement
+a ball falls and speed grows
+the track can include friction
+mechanical energy stays constant if friction is zero
+gravity acts on a ball
+gravity acts on a block
+gravity acts on a box
+gravity acts on a car
+gravity acts on a cart
+gravity acts on a sled
+weight is a force
+weight equals mass times gravity
+weight depends on mass
+gravity pulls downward
+on a floor weight and force can balance
+a ramp causes a downward force
+friction opposes motion
+friction acts on a ball
+friction acts on a block
+friction acts on a box
+friction acts on a car
+friction acts on a cart
+friction acts on a sled
+friction decreases speed
+friction changes motion
+friction causes thermal energy
+work by friction transfers energy
+the thermal energy increases
+the total energy stays constant
+potential energy becomes kinetic energy
+when an object falls gravity does work
+a sled on a floor slows with friction
+an unbalanced force changes velocity
+force is measured in newtons
+weight is measured in newtons
+mass is measured in kilograms
+gravity causes weight
+weight equals force
+friction can balance motion change
+thermal energy grows when friction acts
+the box loses kinetic energy with friction
+the sled loses speed on the floor
+the cart decreases speed on the track
+gravity is a constant force
+weight changes if gravity changes
+a ramp includes gravity and friction
+a floor includes friction
+a track includes friction
+force causes acceleration
+net force equals mass times acceleration
+acceleration equals net force divided by mass
+mass increases inertia
+greater mass means greater inertia
+if the mass doubles the acceleration becomes half
+if the net force doubles acceleration increases
+when forces balance motion remains constant
+unbalanced force changes velocity
+friction opposes motion
+friction on the sled opposes motion
+gravity pulls a ball downward
+weight is a gravitational force
+the weight of the box is measured in newtons
+mass is measured in kilograms
+height is measured in meters
+distance is measured in meters
+displacement describes distance and direction
+the displacement of the cart includes direction
+positive work increases mechanical energy
+negative work decreases mechanical energy
+work by friction is negative
+on a track with zero friction mechanical energy remains constant
+kinetic energy equals one half mass times speed squared
+if the speed doubles kinetic energy becomes four
+if the speed increases kinetic energy increases
+potential energy depends on height
+if the height doubles the potential energy doubles
+when an object falls potential energy decreases
+when an object falls kinetic energy increases
+gravity converts potential energy into kinetic energy
+a ball on a ramp gains speed
+a cart on a ramp accelerates downward
+the force on the block causes acceleration
+the net force on the box is zero
+zero net force means zero acceleration
+greater force produces greater acceleration
+smaller mass produces greater acceleration
+mass does not change when weight changes
+weight depends on gravity and mass
+velocity changes when acceleration acts
+acceleration acts in the direction of net force
+an unbalanced force on the car changes motion
+friction and gravity can balance on a ramp
+unbalanced force on the cart increases speed
+the track can include friction
+speed is distance divided by time
+velocity is displacement divided by time
+distance is measured along a track
+speed does not include direction
+velocity includes direction
+average speed is distance divided by time
+average velocity is displacement divided by time
+acceleration is change in velocity divided by time
+a greater change in velocity during less time produces greater acceleration
+force causes acceleration
+net force causes acceleration
+balanced forces produce zero acceleration
+unbalanced force produces acceleration
+velocity changes when acceleration acts
+speed increases during positive acceleration
+speed decreases during negative acceleration
+if acceleration is zero velocity remains constant
+if speed is constant acceleration is zero
+distance is not negative
+speed is positive
+speed is measured in meters per second
+velocity is measured in meters per second
+acceleration is measured in meters per second squared
+time is measured in seconds
+distance is measured in meters
+displacement is measured in meters
+greater distance in equal time means greater speed
+greater displacement in equal time means greater velocity
+acceleration changes velocity and speed
+displacement includes direction and distance does not
+zero net force means zero acceleration
+acceleration depends on force and mass
+if force doubles acceleration doubles
+if mass doubles acceleration becomes half
+momentum is mass times velocity
+momentum depends on mass and velocity
+an isolated system stays balanced
+in an isolated system net force is zero
+with zero net force momentum remains constant
+total momentum of a system is conserved
+an impulse changes momentum
+impulse equals force times time
+the first cart slows as the second cart gains speed
+gravity acts on the ball during fall
+when the ball falls kinetic energy increases
+work on the cart increases kinetic energy
+positive work produces increase in kinetic energy
+friction opposes motion on the floor
+friction on the car opposes motion
+the work by friction on the sled is negative
+on a track with zero friction mechanical energy remains constant
+height is measured in meters
+weight is measured in newtons
+acceleration equals net force divided by mass
+if the mass doubles and force stays constant acceleration becomes half
+if the speed doubles kinetic energy becomes four times greater
+kinetic energy equals one half mass times speed squared
+if the height doubles potential energy doubles
+greater mass means greater inertia
+the total momentum of the system does not change
+an impulse can increase momentum
+the weight of the box is a force
+a force in newtons can change momentum
+momentum is conserved in an isolated system
+work is force times distance along the direction of motion
+positive work increases kinetic energy
+negative work decreases kinetic energy
+friction opposes motion
+the work by friction decreases mechanical energy
+on a track with zero friction mechanical energy remains constant
+when height increases potential energy increases
+if the height doubles the potential energy doubles
+gravitational potential energy depends on height
+gravity acts downward
+when an object falls the kinetic energy increases
+the total energy of an isolated system remains constant
+the ramp changes height and speed
+kinetic energy equals one half mass times speed squared
+if the speed doubles the kinetic energy becomes four times greater
+if the mass doubles the kinetic energy doubles
+greater mass means greater inertia
+a box with more mass and a box with less mass fall with equal acceleration
+acceleration equals net force divided by mass
+if the mass doubles and the net force stays constant the acceleration becomes half
+net force causes acceleration
+unbalanced forces change velocity
+force acts in the direction of acceleration
+weight is a gravitational force
+the weight of the box is measured in newtons
+height is measured in meters
+work is measured in joules
+kinetic energy is measured in joules
+potential energy is measured in joules
+the sled slows when friction does negative work
+as height decreases speed can increase
+as speed increases kinetic energy increases
+the track can include a ramp
+work by gravity can increase kinetic energy
+the motion of the cart changes when force acts
+greater height means greater potential energy
+greater speed means greater kinetic energy
+gravity acts on a ball
+gravity pulls a box downward
+weight is gravitational force
+weight equals mass times gravity
+the weight of a car is measured in newtons
+mass is measured in kilograms
+height is measured in meters
+acceleration equals net force divided by mass
+greater mass means greater inertia
+if mass doubles acceleration becomes half
+force causes acceleration
+net force causes change in velocity
+when net force is zero acceleration is zero
+kinetic energy equals one half mass times speed squared
+if speed doubles kinetic energy increases four
+when a block moves faster kinetic energy increases
+if height doubles potential energy doubles
+potential energy converts into kinetic energy
+when a ball falls potential energy decreases
+when a ball falls kinetic energy increases
+friction opposes motion
+friction on a car opposes motion
+friction causes thermal energy
+friction transfers energy into thermal
+the work by friction on the sled is negative
+positive work on the cart increases energy
+on a track with zero friction mechanical energy remains
+mechanical energy includes kinetic and potential
+a ball on a ramp gains speed
+a block on a ramp accelerates downward
+a sled on a floor slows by friction
+a car on a floor slows by friction
+a box on a track moves with constant speed
+unbalanced forces change motion
+a force can align with motion
+a greater force produces greater acceleration
+average speed depends on distance and time
+velocity describes speed and direction
+the displacement of the cart includes direction
+a box with more mass and a box with less mass fall with equal acceleration
+weight depends on mass
+more mass means more weight
+less mass means less weight
+a cart on a ramp gains kinetic energy
+a sled on a ramp loses potential energy
+thermal energy increases when friction acts
+the floor opposes motion with friction
+when the system is isolated total energy stays constant
+kinetic energy and potential energy can change
+the force of gravity acts downward
+the box moves along the floor
+the sled moves downward on the track
+force equals mass times acceleration
+acceleration depends on net force and mass
+if mass stays constant greater force means greater acceleration
+if force stays constant greater mass means smaller acceleration
+unbalanced force causes acceleration
+zero net force means constant velocity
+the sled moves at constant speed when forces balance
+force equals mass times acceleration and changes motion
+net force acts on a block
+opposite forces balance and acceleration remains zero
+a larger net force produces larger acceleration
+acceleration is greater when net force is greater
+acceleration is smaller when mass is greater
+the car slows when friction opposes motion
+friction produces a force opposite motion
+gravity pulls the ball downward
+weight is the gravitational force on an object
+gravitational force causes downward acceleration
+when force is unbalanced velocity changes
+when force is balanced velocity remains constant
+the box accelerates along the track
+the ramp causes acceleration downward
+mass is measured in kilograms
+force is measured in newtons
+acceleration is measured in meters per second squared
+time increases as the ball falls
+speed equals distance divided by time
+work equals force times displacement
+force along displacement produces work
+greater force along the displacement means greater work
+if the net force doubles acceleration doubles
+if force doubles and mass stays constant acceleration doubles
+if mass doubles and net force stays constant acceleration decreases
+a balanced system stays at constant velocity
+an unbalanced system accelerates
+friction and gravity can balance on a car
+inertia depends on mass
+more mass means more inertia
+less mass means less inertia
+force changes velocity
+acceleration changes velocity faster
+the ball falls and potential energy decreases
+potential energy changes into kinetic energy as the ball falls
+the object moves faster when net force increases
+speed describes distance divided by time
+velocity describes displacement divided by time
+distance is measured in meters
+time is measured in seconds
+distance remains positive during motion
+acceleration describes change in velocity
+acceleration is measured in meters per second squared
+speed increases when velocity grows
+speed decreases when motion slows
+velocity changes when direction changes
+displacement depends on direction
+speed equals distance divided by time
+velocity equals displacement divided by time
+if time doubles speed decreases
+if distance doubles speed increases
+if displacement doubles velocity increases
+if time increases acceleration can decrease
+zero acceleration means velocity remains constant
+gravity causes downward acceleration
+average speed relates distance and time
+average velocity relates displacement and time
+an unbalanced force causes acceleration
+force can change velocity
+acceleration depends on force and mass
+greater force can produce greater acceleration
+larger mass can produce smaller acceleration
+motion can include speed and direction
+velocity includes direction
+speed does not include direction
+a ramp can produce acceleration
+friction can decrease speed
+gravity can increase downward speed
+weight is a force and is not speed
+a system is isolated when the net force equals zero
+in an isolated system total momentum remains constant
+momentum equals mass times velocity
+impulse equals force times time
+impulse causes change in momentum
+a larger impulse produces a larger change in momentum
+when force increases impulse increases
+when time increases impulse increases
+momentum depends on mass and velocity
+total momentum is conserved in an isolated system
+the total momentum of the system stays constant
+an impulse can increase velocity
+an impulse can decrease velocity
+the system momentum does not change when isolated
+the first object gains momentum
+the second object loses momentum
+a greater velocity means greater momentum
+a greater mass means greater momentum
+the force on one object produces an impulse
+the opposite force produces the opposite impulse
+a larger speed can balance a smaller mass
+an impulse changes velocity and momentum
+the total momentum on the track stays constant
+work equals force times displacement
+work equals force and displacement along an direction
+kinetic energy equals one half mass times speed squared
+speed increases kinetic energy increases
+gravitational potential energy equals mass times gravity times height
+height increases gravitational potential energy increases
+as height decreases speed increases
+work on a block can change kinetic energy
+net work equals change in kinetic energy
+positive work increases kinetic energy
+negative work decreases kinetic energy
+gravity does positive work during fall
+the total energy of an isolated system stays constant
+mechanical energy stays constant when friction is zero
+friction transfers energy into thermal
+a sled on a ramp slows as thermal energy grows
+greater speed means greater kinetic energy
+less speed means less kinetic energy
+work can change height and speed
+a force along motion produces work
+a force opposite motion produces negative work
+as height decreases kinetic energy increases
+as speed decreases kinetic energy decreases
+an unbalanced force can change speed
+work by friction decreases kinetic energy
+work by gravity can increase kinetic energy
+work changes energy in a system
+potential energy becomes kinetic energy during fall
+friction changes mechanical energy into thermal
+gravity pulls a ball downward
+weight is the force of gravity on a ball
+a sled falls downward with gravity
+weight depends on mass
+a larger mass means greater weight
+gravity produces a force on a box
+the force of gravity is downward
+a cart on a floor stays balanced
+gravity along a ramp causes motion
+a ball on a track moves downward
+friction opposes motion on a floor
+friction opposes motion on a ramp
+friction slows a sled
+friction causes thermal energy
+friction increases the thermal energy
+a box on a floor loses speed with friction
+a car on a track slows with friction
+friction does work on a block
+work changes mechanical energy into thermal energy
+thermal energy grows when friction acts
+the thermal energy of a sled increases
+a block on a ramp gains speed
+a ball on a ramp accelerates downward
+greater force causes greater acceleration
+if the net force doubles the acceleration doubles
+acceleration depends on net force
+acceleration depends on mass
+a larger mass means smaller acceleration
+a smaller block accelerates more
+speed changes when acceleration acts
+velocity changes when force acts
+distance is measured along motion
+work equals force times displacement
+force and displacement produce work
+the product of force and displacement is work
+speed equals distance divided by time
+time is measured in seconds
+average speed is distance divided by time
+a cart moves along a track
+the cart moves downward on the ramp
+the block stays on the floor
+the box remains on the floor

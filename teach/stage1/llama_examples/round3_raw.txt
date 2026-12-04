@@ -1,0 +1,181 @@
+mass does not change when an object is in motion
+an increase in mass causes an increase in acceleration
+if the acceleration is constant the force is balanced mass stays constant
+unbalanced forces on the cart causes it to move
+conservation of momentum is not always a universal constant
+a force is necessary for a change in momentum
+gravity pulls the cart downwards into the track
+increases when the cart is moving quickly
+inertia is the tendency to keep the cart moving
+an increase in net force on the cart causes an increase in acceleration
+unbalanced forces can be countered by friction
+a change in mass can cause a change in force
+a change in force can cause a change in mass
+inertia is a fundamental principle of physics
+the net force is equal to the mass times the acceleration
+an object will move in a straight line unless acted upon
+gravity pulls the cart towards the center of the earth
+an increase in force on the cart causes it to accelerate
+a force is required for a change in the direction of acceleration
+momentum is the product of mass and velocity
+an increase in momentum requires an increase in mass
+a force is required to change the direction of velocity
+gravity is a force that pulls objects towards the ground
+unbalanced forces on the cart cause it to tilt
+an increase in mass increases the force on the cart
+the mass of an object is necessary for its inertia
+an increase in mass will increase the force on the cart
+gravity pulls the cart towards the center of mass
+a change in momentum requires a change in mass or velocity
+unbalanced forces on the cart cause it to oscillate
+the force of friction is proportional to the normal force
+gravity is a force that pulls objects towards the center of mass
+an increase in speed on the cart causes an increase in force
+an increase in acceleration on the cart causes an increase in speed
+the force of gravity is always acting on an object
+inertia is a fundamental property of matter
+an increase in mass will increase the force on the cart
+gravity is a force that pulls objects towards the center of mass
+the net force on the cart is equal to the force of gravity
+an increase in force on the cart causes an increase in speed
+gravity is a force that pulls objects towards the center of mass
+an increase in mass will increase the force on the cart
+an increase in frequency of an object's oscillations is proportional to its mass
+gravity is a force that pulls objects towards the center of mass
+an increase in force on the cart causes an increase in speed
+gravity is a force that pulls objects towards the center of mass
+an increase in mass will increase the force on the cart
+an increase in acceleration on the cart causes an increase in speed
+gravity is a force that pulls objects towards the center of mass
+an increase in force on the cart causes an increase in speed
+gravity is a force that pulls objects towards the center of mass
+an increase in mass will increase the force on the cart
+gravity is a force that pulls objects towards the center of mass
+an increase in mass will increase the force on the cart
+
+=====
+
+the velocity of an object changes when force is applied to it
+the speed of an object is zero at rest
+the distance covered by an object is its displacement
+the acceleration of an object is proportional to the net force acting on it
+an object at rest will always be at rest
+an object in motion will continue to move unless acted upon by an external force
+time is a measure of the duration of an event
+an object can only be in motion if there is a net force acting on it
+the direction of velocity is determined by the direction of the net force
+the speed of an object increases as its distance travels increases
+the mass of an object affects its acceleration
+the distance traveled by an object is equal to its kinetic energy
+a force is required to change an object's velocity
+the direction of an object's motion is determined by its velocity and acceleration
+an object will be at rest if its velocity is zero
+a force is necessary to change an object's acceleration
+an object at rest will always have zero displacement
+an object will only accelerate if there is a net force acting on it
+an object in motion will decelerate or come to a stop if the force acting upon it is equal to its mass
+the speed of an object is measured in meters per second
+the mass of an object affects its kinetic energy
+an object will not change its velocity if there is no net force acting upon it
+the time it takes an object to travel a certain distance is determined by its initial velocity
+an object will move forward only if there is a net force acting on it
+an object in motion will come to rest when its velocity is zero
+an object will have a greater speed if it has a greater mass
+an object will have a greater acceleration if it has a greater mass
+an object will not change its speed if there is no net force acting upon it
+an object will not change its velocity if there is no net force acting upon it
+an object moves forward only if there is a net force acting on it
+an object will have less speed if it has less mass
+an object will have greater speed if it has a greater mass
+an object will have a greater acceleration if it has a greater mass
+an object will have a greater speed if it has a greater distance traveled
+a force is required to change an object's velocity
+an object will be at rest if its velocity is zero
+an object's speed changes when an external force is applied
+the direction of an object's motion is determined by its velocity and acceleration
+an object will have a greater acceleration if it has a greater mass
+an object will have a greater speed if it has a greater distance traveled
+an object will have a greater speed if it has greater velocity
+an object will have a greater acceleration if it has a greater mass
+an object will have a greater acceleration if it has a greater distance traveled
+the velocity of an object is proportional to the force applied to it
+a force is required to change an object's velocity when there is a change in its kinetic energy
+an object will have a greater speed if it has a greater mass
+an object will have a greater speed if it has greater acceleration
+
+=====
+
+box stays at constant velocity
+a cart moves forward when friction opposes motion
+a sled gains velocity when an external force is applied
+work equals force times displacement
+an object loses kinetic energy and gains potential energy as it falls
+if the mass of the cart doubles and the external force stays constant the acceleration doubles
+a larger external force on a box produces a greater acceleration
+an object at rest in an isolated system has zero momentum
+an external force on a box changes its velocity
+work is done when a force is applied to an object
+an object in motion changes direction when an external force is applied
+an external force causes a change in the momentum of an object
+an object in motion with an external force has a greater net force
+a force that is perpendicular to the velocity of an object does not change the momentum
+an object at rest in an isolated system has zero momentum
+a force that is applied to a box and then reversed changes its direction
+an object that is in motion and is subjected to an external force slows down
+an isolated system has zero total energy
+a force that is applied to a box and then removed slows the box down
+a box that is moving and is subjected to an external force stops
+an isolated system has zero total energy
+an object that is in motion and is subjected to an external force changes its direction
+an object with zero initial momentum has zero velocity
+an isolated system has zero total energy
+an object that is in motion and is subjected to an external force changes its direction
+an external force that is applied to a box causes it to accelerate
+an object at rest in an isolated system has zero momentum
+an object that is moving and is subjected to an external force changes its direction
+an isolated system has zero total energy
+an object with zero initial velocity has zero momentum
+an external force that is applied to a box causes it to slow down
+a force that is perpendicular to the velocity of an object does not change the momentum
+an isolated system has zero total energy
+an object that is in motion and is subjected to an external force slows down
+an object that starts moving and then stops has zero velocity
+an object that is in motion and is subjected to an external force slows down
+an isolated system has zero total energy
+a force that is applied to a box and then reversed slows it down
+an object that is in motion and is subjected to an external force changes its direction
+an isolated system has zero total energy
+an object that is moving and is subjected to an external force changes its direction
+an external force that is applied to a box causes it to accelerate
+
+=====
+
+acceleration changes direction due change energy forms from kinetic gravity increases kinetic lateral movement mass of object increases in potential upward velocity decreases work force increases with height increases kinetic mass decreases in potential zero force decreases height increases distance increases due force increases potential increases with displacement gravity decreases potential energy decreases kinetic mass increases distance increases potential force increases due displacement increases kinetic mass decreases potential force decreases gravitational potential energy increases with displacement decreases potential force decreases height increases potential energy increases with force decreases potential force increases due displacement gravitational potential energy forms from kinetic kinetic energy increases with displacement decreases potential energy decreases mass increases potential energy decreases gravitational potential energy is conserved potential energy increases with mass increases velocity decreases potential energy increases due displacement potential energy is constant potential force increases due displacement gravitational potential energy forms from kinetic energy increases with displacement decreases potential force decreases mass decreases potential energy increases due displacement potential force decreases gravity increases with displacement potential energy is conserved potential energy decreases with velocity potential force decreases kinetic energy forms from gravitational kinetic energy is conserved kinetic potential energy is constant potential energy is conserved gravity increases with displacement potential energy decreases with velocity kinetic energy is conserved kinetic force increases with displacement potential energy is constant potential force decreases gravity increases with displacement kinetic energy forms from gravitational potential energy increases with displacement decreases potential force decreases gravitational potential energy is conserved potential energy is constant potential force decreases gravity increases with displacement gravitational potential energy is conserved potential energy forms from kinetic potential energy decreases with displacement gravity decreases with velocity potential energy is conserved potential force increases due displacement kinetic energy forms from gravitational potential energy decreases with displacement gravitational potential energy is conserved gravitational potential energy is constant potential energy is conserved force increases with displacement gravity decreases with velocity potential energy forms from gravitational potential energy decreases kinetic energy forms from potential energy potential energy is conserved potential energy is constant potential force decreases gravity increases with displacement gravitational potential energy is conserved gravitational potential energy decreases with velocity potential energy forms from gravitational potential energy is constant potential energy forms from kinetic energy decreases kinetic force increases with displacement potential energy is conserved force decreases gravity increases with displacement gravitational potential energy is conserved gravitational potential energy is constant potential energy forms from gravitational potential energy decreases with displacement gravitational potential energy is conserved gravitational potential energy is constant potential energy forms from kinetic energy decreases potential energy forms from gravitational potential energy is constant force increases with displacement kinetic energy forms from potential energy potential energy is conserved potential energy is constant potential force decreases gravity decreases with velocity potential energy forms from gravitational potential energy decreases gravity increases with displacement potential energy is conserved gravitational potential energy is constant potential force decreases gravity increases with displacement potential energy forms from gravitational potential energy decreases kinetic force increases with displacement potential energy is conserved kinetic potential energy is constant potential force decreases gravity increases with displacement gravitational potential energy is conserved kinetic potential energy is constant potential force decreases gravity decreases with velocity potential energy forms from gravitational potential energy decreases potential energy forms from kinetic energy potential energy is conserved potential energy forms from gravitational potential energy decreases gravitational potential energy is constant potential energy is conserved
+
+=====
+
+a ball on a flat surface falls with speed because of gravity
+a block on the floor resists downward motion due to friction
+frictional force is proportional to the mass and speed
+gravity is the result of mass times acceleration
+the block gains potential energy as it slides down the ramp
+the car on the track loses kinetic energy as it speeds up
+in a closed system, energy is conserved and remains constant
+the cart on the ramp has an initial velocity that determines its velocity
+frictional force is zero in a frictionless environment
+the ball on the floor will increase in speed as it moves down the ramp
+on a level surface, a block on the floor will not change direction
+energy is converted from potential to kinetic as the block falls
+if the car on the track doubles its speed and friction doubles the force
+the ball on the ramp will continue to fall with increasing speed
+a block on the floor will turn into a block as it rolls down the ramp
+the ball on the floor will lose potential energy as it speeds up
+frictional force increases as the ball gains speed on the floor
+the cart on the track will change direction as it carves a curve
+on a level surface, a block on the floor will maintain its position
+the car on the track will stop as it reaches the end
+the ball on the ramp will roll into the block as it comes to a stop
+frictional force is proportional to the force applied
+the car on the track will change speed as it speeds up
+the block on the floor will increase in height as it falls
+energy is conserved in an isolated system as long as no external forces act

@@ -1,0 +1,9 @@
+teacher,round,kept_rate,unique_sentences,feedback_acc,hidden_acc,acc_fact,acc_novel,acc_relation,fact_error_rate,teacher_minutes
+llama_examples,0,0.153,18,0.275,0.347,0.259,0.407,0.389,,2.1
+llama_examples,1,0.203,55,0.431,0.319,0.222,0.278,0.528,,8.1
+llama_examples,2,0.12,81,0.5,0.389,0.352,0.389,0.444,,13.2
+llama_examples,3,0.098,93,0.5,0.465,0.463,0.463,0.472,,17.3
+qwen_examples,0,0.011,2,0.235,0.222,0.185,0.204,0.306,,11.4
+qwen_examples,1,0.113,35,0.618,0.486,0.426,0.556,0.472,,31.7
+qwen_examples,2,0.062,45,0.627,0.5,0.444,0.481,0.611,,43.4
+qwen_examples,3,0.04,56,0.667,0.507,0.537,0.519,0.444,,53.5

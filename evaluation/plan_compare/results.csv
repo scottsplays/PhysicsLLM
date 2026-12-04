@@ -1,0 +1,133 @@
+id,model,skill,key,valid,seconds,tokens_out,fixes,pick,correct,steps,number,choice,short,hint_leaks,words_per_step,equations
+E-Circuits-02,gpt-5.4-mini,Circuits,D,True,17.0,2536,0,D,True,3,0,0,3,0,7.3,4
+E-Circuits-05,gpt-5.4-mini,Circuits,E,True,6.0,1027,0,E,True,3,2,1,0,0,10.7,3
+E-Circuits-24,gpt-5.4-mini,Circuits,C,True,7.5,1163,0,C,True,3,3,0,0,0,12.0,3
+E-ElectrostaA-13,gpt-5.4-mini,Electrostatics,E,True,8.4,1302,0,E,True,3,2,0,1,0,16.7,3
+E-ElectrostaA-22,gpt-5.4-mini,Electrostatics,D,True,11.4,1720,0,D,True,3,0,3,0,1,20.0,3
+E-ElectrostaC-54,gpt-5.4-mini,Electrostatics,E,True,6.4,970,0,E,True,3,0,0,3,0,11.0,3
+E-MagnetismC-36,gpt-5.4-mini,Magnetism,B,True,9.4,1296,0,B,True,3,3,0,0,0,11.3,4
+E-MagnetismC-50,gpt-5.4-mini,Magnetism,A,True,26.4,4026,0,B,False,3,0,3,0,1,15.7,3
+M-CenterofMa-06,gpt-5.4-mini,Center of Mass and Momentum,C,True,9.1,1353,0,C,True,3,2,0,1,0,15.7,4
+M-CenterofMa-16,gpt-5.4-mini,Center of Mass and Momentum,A,True,9.7,1716,0,A,True,4,4,0,0,0,11.0,4
+M-CenterofMa-26,gpt-5.4-mini,Center of Mass and Momentum,B,True,8.9,1475,0,B,True,3,1,0,2,0,11.7,4
+M-DynamicsA-12,gpt-5.4-mini,Dynamics,B,True,18.7,3414,0,B,True,4,4,0,0,0,9.5,4
+M-DynamicsA-19,gpt-5.4-mini,Dynamics,A,True,9.0,1389,0,A,True,3,3,0,0,1,13.7,4
+M-DynamicsB-01,gpt-5.4-mini,Dynamics,A,True,14.6,2296,0,A,True,3,1,2,0,1,14.7,3
+M-Gravitatio-01,gpt-5.4-mini,Gravitation,B,True,8.6,1441,0,B,True,3,3,0,0,0,8.7,3
+M-Gravitatio-10,gpt-5.4-mini,Gravitation,A,True,9.7,1420,0,A,True,3,0,3,0,0,16.3,3
+M-Kinematics-03,gpt-5.4-mini,Kinematics,B,True,19.1,3296,0,B,True,4,0,0,4,1,19.0,3
+M-Kinematics-14,gpt-5.4-mini,Kinematics,A,True,12.7,2154,0,A,True,2,1,1,0,1,7.5,3
+M-Oscillatio-15,gpt-5.4-mini,Oscillations,A,True,6.9,1066,0,A,True,3,3,0,0,0,11.0,4
+M-Oscillatio-22,gpt-5.4-mini,Oscillations,D,True,6.7,1084,0,D,True,3,2,0,1,0,13.3,3
+M-RotationB-14,gpt-5.4-mini,Rotation,D,True,7.9,1268,0,D,True,3,2,0,1,0,10.3,3
+M-RotationC-06,gpt-5.4-mini,Rotation,A,True,16.2,2285,0,A,True,3,0,3,0,0,20.0,3
+M-WorkandEne-04,gpt-5.4-mini,Work and Energy,C,True,7.4,1036,0,C,True,3,3,0,0,0,8.7,4
+M-WorkandEne-09,gpt-5.4-mini,Work and Energy,B,True,12.1,2005,0,B,True,3,1,0,2,0,13.7,3
+E-Circuits-02,gpt-5.5,Circuits,D,True,27.7,2032,0,D,True,3,0,3,0,0,9.0,4
+E-Circuits-05,gpt-5.5,Circuits,E,True,14.9,1115,0,E,True,3,2,1,0,0,10.7,3
+E-ElectrostaA-22,gpt-5.5,Electrostatics,D,True,27.1,1945,0,D,True,4,0,4,0,1,22.8,4
+E-MagnetismC-36,gpt-5.5,Magnetism,B,True,18.5,1401,0,B,True,3,0,3,0,1,16.0,3
+M-CenterofMa-16,gpt-5.5,Center of Mass and Momentum,A,True,16.9,1285,0,A,True,3,3,0,0,0,16.3,3
+M-CenterofMa-26,gpt-5.5,Center of Mass and Momentum,B,True,17.7,1238,0,B,True,3,2,1,0,2,11.7,3
+M-DynamicsA-19,gpt-5.5,Dynamics,A,True,15.0,1266,0,A,True,3,3,0,0,0,12.0,3
+M-Gravitatio-01,gpt-5.5,Gravitation,B,True,19.1,1458,0,B,True,4,3,1,0,0,9.8,3
+M-Kinematics-14,gpt-5.5,Kinematics,A,True,19.0,1297,0,A,True,3,1,2,0,1,14.3,3
+M-Oscillatio-22,gpt-5.5,Oscillations,D,True,12.0,923,0,D,True,2,1,1,0,1,13.5,2
+M-RotationB-14,gpt-5.5,Rotation,D,True,11.3,969,0,D,True,3,2,1,0,0,12.7,2
+M-WorkandEne-09,gpt-5.5,Work and Energy,B,True,20.3,1486,0,B,True,3,2,1,0,0,10.0,3
+E-Circuits-02,claude-sonnet-5-5,Circuits,D,True,7.7,1070,0,D,True,3,0,3,0,1,13.7,3
+E-Circuits-05,claude-sonnet-5-5,Circuits,E,True,10.5,1350,0,E,True,3,2,1,0,0,20.7,3
+E-Circuits-24,claude-sonnet-5-5,Circuits,C,True,13.7,2010,0,C,True,4,3,1,0,0,21.0,3
+E-ElectrostaA-13,claude-sonnet-5-5,Electrostatics,E,True,10.7,1628,0,E,True,3,1,2,0,1,22.7,2
+E-ElectrostaA-22,claude-sonnet-5-5,Electrostatics,D,True,13.6,1654,0,D,True,3,0,3,0,1,35.3,2
+E-ElectrostaC-54,claude-sonnet-5-5,Electrostatics,E,True,8.0,1166,0,E,True,3,2,1,0,1,16.0,3
+E-MagnetismC-36,claude-sonnet-5-5,Magnetism,B,True,10.9,1362,0,B,True,3,1,2,0,1,26.3,2
+E-MagnetismC-50,claude-sonnet-5-5,Magnetism,A,True,22.9,3136,0,B,False,3,0,3,0,1,32.3,3
+M-CenterofMa-06,claude-sonnet-5-5,Center of Mass and Momentum,C,True,10.5,1584,0,C,True,3,2,1,0,0,29.7,3
+M-CenterofMa-16,claude-sonnet-5-5,Center of Mass and Momentum,A,True,12.3,1592,0,A,True,4,3,1,0,0,18.8,2
+M-CenterofMa-26,claude-sonnet-5-5,Center of Mass and Momentum,B,True,15.0,1529,0,B,True,4,3,1,0,2,23.8,2
+M-DynamicsA-12,claude-sonnet-5-5,Dynamics,B,True,10.7,1702,0,B,True,4,4,0,0,0,22.5,4
+M-DynamicsA-19,claude-sonnet-5-5,Dynamics,A,True,13.9,1841,0,A,True,4,3,1,0,1,22.8,2
+M-DynamicsB-01,claude-sonnet-5-5,Dynamics,A,True,9.8,1238,0,A,True,3,1,2,0,1,25.3,1
+M-Gravitatio-01,claude-sonnet-5-5,Gravitation,B,True,9.4,1519,0,B,True,4,3,1,0,1,14.8,2
+M-Gravitatio-10,claude-sonnet-5-5,Gravitation,A,True,10.0,1403,0,A,True,3,0,3,0,0,21.7,2
+M-Kinematics-03,claude-sonnet-5-5,Kinematics,B,True,11.6,1442,0,B,True,3,1,2,0,0,32.3,2
+M-Kinematics-14,claude-sonnet-5-5,Kinematics,A,True,9.8,1561,0,A,True,4,2,2,0,1,18.0,3
+M-Oscillatio-15,claude-sonnet-5-5,Oscillations,A,True,11.8,1406,0,A,True,4,3,1,0,0,19.5,3
+M-Oscillatio-22,claude-sonnet-5-5,Oscillations,D,True,9.1,1207,0,D,True,3,1,2,0,0,12.0,2
+M-RotationB-14,claude-sonnet-5-5,Rotation,D,True,8.4,1317,0,D,True,3,1,2,0,0,15.3,2
+M-RotationC-06,claude-sonnet-5-5,Rotation,A,True,14.8,1828,0,A,True,3,0,3,0,0,19.7,2
+M-WorkandEne-04,claude-sonnet-5-5,Work and Energy,C,True,8.4,1087,0,C,True,3,2,1,0,0,16.3,3
+M-WorkandEne-09,claude-sonnet-5-5,Work and Energy,B,True,7.4,1057,0,B,True,3,2,1,0,0,17.0,2
+E-Circuits-02,gemini-3.1-pro-preview,Circuits,D,True,10.3,1171,0,D,True,4,0,4,0,3,10.0,3
+E-Circuits-05,gemini-3.1-pro-preview,Circuits,E,True,8.5,1022,0,E,True,2,1,1,0,0,20.0,1
+E-Circuits-24,gemini-3.1-pro-preview,Circuits,C,True,10.7,1505,0,C,True,3,3,0,0,0,15.0,2
+E-ElectrostaA-13,gemini-3.1-pro-preview,Electrostatics,E,True,8.9,1014,0,E,True,2,1,1,0,1,23.0,1
+E-ElectrostaA-22,gemini-3.1-pro-preview,Electrostatics,D,True,9.6,1284,0,D,True,3,0,3,0,3,27.7,1
+E-ElectrostaC-54,gemini-3.1-pro-preview,Electrostatics,E,True,9.5,819,0,E,True,2,0,1,1,1,17.0,1
+E-MagnetismC-36,gemini-3.1-pro-preview,Magnetism,B,True,8.8,1138,0,B,True,3,0,3,0,2,20.3,2
+E-MagnetismC-50,gemini-3.1-pro-preview,Magnetism,A,True,39.4,1545,0,A,True,4,0,4,0,1,31.0,2
+M-CenterofMa-06,gemini-3.1-pro-preview,Center of Mass and Momentum,C,True,10.3,1407,0,C,True,2,2,0,0,1,34.0,2
+M-CenterofMa-16,gemini-3.1-pro-preview,Center of Mass and Momentum,A,True,9.9,1274,0,A,True,3,2,1,0,0,15.0,2
+M-CenterofMa-26,gemini-3.1-pro-preview,Center of Mass and Momentum,B,True,8.7,1150,0,B,True,2,2,0,0,2,17.0,2
+M-DynamicsA-12,gemini-3.1-pro-preview,Dynamics,B,True,13.5,2127,0,B,True,4,3,1,0,0,18.8,2
+M-DynamicsA-19,gemini-3.1-pro-preview,Dynamics,A,True,9.0,1289,0,A,True,2,2,0,0,1,16.5,2
+M-DynamicsB-01,gemini-3.1-pro-preview,Dynamics,A,True,7.9,993,0,A,True,2,1,1,0,1,12.0,1
+M-Gravitatio-01,gemini-3.1-pro-preview,Gravitation,B,True,10.5,1202,0,B,True,3,3,0,0,0,23.3,1
+M-Gravitatio-10,gemini-3.1-pro-preview,Gravitation,A,True,8.1,872,0,A,True,2,0,2,0,0,20.5,1
+M-Kinematics-03,gemini-3.1-pro-preview,Kinematics,B,True,8.1,964,0,B,True,2,0,2,0,1,24.0,1
+M-Kinematics-14,gemini-3.1-pro-preview,Kinematics,A,True,9.1,1274,0,A,True,2,1,1,0,2,17.0,2
+M-Oscillatio-15,gemini-3.1-pro-preview,Oscillations,A,True,9.2,1256,0,A,True,3,2,1,0,0,18.0,2
+M-Oscillatio-22,gemini-3.1-pro-preview,Oscillations,D,True,9.2,1143,0,D,True,3,1,1,1,1,14.7,1
+M-RotationB-14,gemini-3.1-pro-preview,Rotation,D,True,8.5,1102,0,D,True,2,1,1,0,0,21.0,1
+M-RotationC-06,gemini-3.1-pro-preview,Rotation,A,True,13.1,1178,0,A,True,3,0,3,0,0,26.3,2
+M-WorkandEne-04,gemini-3.1-pro-preview,Work and Energy,C,True,11.9,1300,0,C,True,3,3,0,0,0,18.7,3
+M-WorkandEne-09,gemini-3.1-pro-preview,Work and Energy,B,True,9.7,1258,0,B,True,3,2,1,0,0,17.3,1
+E-Circuits-02,qwen2.5-1.5b,Circuits,D,True,50.1,490,1,D,True,2,0,0,2,1,6.0,0
+E-Circuits-05,qwen2.5-1.5b,Circuits,E,True,80.3,554,1,D,False,2,1,0,1,0,8.0,1
+E-Circuits-24,qwen2.5-1.5b,Circuits,C,True,110.1,809,3,C,True,3,0,0,3,0,11.3,0
+E-ElectrostaA-13,qwen2.5-1.5b,Electrostatics,E,False,148.5,1078,0,E,True,0,0,0,0,0,0,0
+E-ElectrostaA-22,qwen2.5-1.5b,Electrostatics,D,True,70.9,672,0,,False,3,0,0,3,0,15.0,0
+E-ElectrostaC-54,qwen2.5-1.5b,Electrostatics,E,False,110.6,764,0,C,False,0,0,0,0,0,0,0
+E-MagnetismC-36,qwen2.5-1.5b,Magnetism,B,True,100.7,720,0,E,False,2,2,0,0,0,4.0,1
+E-MagnetismC-50,qwen2.5-1.5b,Magnetism,A,True,119.6,910,1,B,False,4,3,0,1,0,3.2,1
+M-CenterofMa-06,qwen2.5-1.5b,Center of Mass and Momentum,C,True,79.5,581,0,C,True,2,2,0,0,0,9.0,1
+M-CenterofMa-16,qwen2.5-1.5b,Center of Mass and Momentum,A,False,150.6,893,0,D,False,0,0,0,0,0,0,0
+M-CenterofMa-26,qwen2.5-1.5b,Center of Mass and Momentum,B,True,168.4,893,0,E,False,3,3,0,0,0,7.3,1
+M-DynamicsA-12,qwen2.5-1.5b,Dynamics,B,True,140.9,1008,0,E,False,5,5,0,0,0,8.6,0
+M-DynamicsA-19,qwen2.5-1.5b,Dynamics,A,True,80.6,783,0,B,False,5,5,0,0,0,7.0,1
+M-DynamicsB-01,qwen2.5-1.5b,Dynamics,A,False,93.6,692,0,C,False,0,0,0,0,0,0,0
+M-Gravitatio-01,qwen2.5-1.5b,Gravitation,B,True,80.7,767,0,C,False,2,2,0,0,0,18.0,1
+M-Gravitatio-10,qwen2.5-1.5b,Gravitation,A,True,63.6,436,0,A,True,2,0,0,2,0,7.0,0
+M-Kinematics-03,qwen2.5-1.5b,Kinematics,B,True,106.9,715,0,C,False,3,3,0,0,0,10.3,0
+M-Kinematics-14,qwen2.5-1.5b,Kinematics,A,False,74.1,687,0,A,True,0,0,0,0,0,0,0
+M-Oscillatio-15,qwen2.5-1.5b,Oscillations,A,False,83.9,590,0,D,False,0,0,0,0,0,0,0
+M-Oscillatio-22,qwen2.5-1.5b,Oscillations,D,False,125.8,991,0,D,True,0,0,0,0,0,0,0
+M-RotationB-14,qwen2.5-1.5b,Rotation,D,True,125.2,805,0,D,True,2,2,0,0,0,31.0,1
+M-RotationC-06,qwen2.5-1.5b,Rotation,A,True,108.1,811,0,C,False,4,3,0,1,1,9.5,1
+M-WorkandEne-04,qwen2.5-1.5b,Work and Energy,C,True,106.4,709,0,C,True,3,3,0,0,0,9.3,1
+M-WorkandEne-09,qwen2.5-1.5b,Work and Energy,B,True,180.8,1187,0,A,False,4,4,0,0,1,19.2,1
+E-Circuits-02,llama3.2-1b,Circuits,D,False,24.0,289,0,,False,0,0,0,0,0,0,0
+E-Circuits-05,llama3.2-1b,Circuits,E,False,89.8,1200,0,A,False,0,0,0,0,0,0,0
+E-Circuits-24,llama3.2-1b,Circuits,C,False,86.0,1200,0,,False,0,0,0,0,0,0,0
+E-ElectrostaA-13,llama3.2-1b,Electrostatics,E,False,77.8,1116,0,A,False,0,0,0,0,0,0,0
+E-ElectrostaA-22,llama3.2-1b,Electrostatics,D,False,79.6,1076,0,B,False,0,0,0,0,0,0,0
+E-ElectrostaC-54,llama3.2-1b,Electrostatics,E,False,84.9,1200,0,A,False,0,0,0,0,0,0,0
+E-MagnetismC-36,llama3.2-1b,Magnetism,B,False,85.3,1200,0,A,False,0,0,0,0,0,0,0
+E-MagnetismC-50,llama3.2-1b,Magnetism,A,False,84.9,1200,0,,False,0,0,0,0,0,0,0
+M-CenterofMa-06,llama3.2-1b,Center of Mass and Momentum,C,False,84.7,1200,0,,False,0,0,0,0,0,0,0
+M-CenterofMa-16,llama3.2-1b,Center of Mass and Momentum,A,False,35.5,495,0,,False,0,0,0,0,0,0,0
+M-CenterofMa-26,llama3.2-1b,Center of Mass and Momentum,B,False,96.5,1200,0,,False,0,0,0,0,0,0,0
+M-DynamicsA-12,llama3.2-1b,Dynamics,B,False,27.5,353,0,,False,0,0,0,0,0,0,0
+M-DynamicsA-19,llama3.2-1b,Dynamics,A,False,90.6,1200,0,,False,0,0,0,0,0,0,0
+M-DynamicsB-01,llama3.2-1b,Dynamics,A,False,86.5,1200,0,,False,0,0,0,0,0,0,0
+M-Gravitatio-01,llama3.2-1b,Gravitation,B,False,66.9,915,0,B,True,0,0,0,0,0,0,0
+M-Gravitatio-10,llama3.2-1b,Gravitation,A,False,85.0,1200,0,A,True,0,0,0,0,0,0,0
+M-Kinematics-03,llama3.2-1b,Kinematics,B,False,88.8,1200,0,,False,0,0,0,0,0,0,0
+M-Kinematics-14,llama3.2-1b,Kinematics,A,False,87.7,1200,0,B,False,0,0,0,0,0,0,0
+M-Oscillatio-15,llama3.2-1b,Oscillations,A,False,88.5,1200,0,A,True,0,0,0,0,0,0,0
+M-Oscillatio-22,llama3.2-1b,Oscillations,D,False,86.0,1200,0,,False,0,0,0,0,0,0,0
+M-RotationB-14,llama3.2-1b,Rotation,D,False,85.6,1200,0,,False,0,0,0,0,0,0,0
+M-RotationC-06,llama3.2-1b,Rotation,A,False,85.5,1200,0,,False,0,0,0,0,0,0,0
+M-WorkandEne-04,llama3.2-1b,Work and Energy,C,False,85.7,1200,0,,False,0,0,0,0,0,0,0
+M-WorkandEne-09,llama3.2-1b,Work and Energy,B,False,85.9,1200,0,B,True,0,0,0,0,0,0,0

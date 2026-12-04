@@ -1,0 +1,230 @@
+{
+ "models": [
+  {
+   "model": "gpt-5.4-mini",
+   "label": "GPT-5.4 mini (OpenAI)",
+   "n": 24,
+   "valid": 24,
+   "correct": 23,
+   "accuracy": 0.958,
+   "ci": [
+    0.798,
+    0.993
+   ],
+   "avg_steps": 3.08,
+   "types": {
+    "number": 40,
+    "choice": 16,
+    "short": 18
+   },
+   "leak_rate": 0.027,
+   "fixes_per_plan": 0.0,
+   "words_per_step": 12.9,
+   "seconds": 11.2,
+   "vision": true
+  },
+  {
+   "model": "gpt-5.5",
+   "label": "GPT-5.5 (OpenAI)",
+   "n": 12,
+   "valid": 12,
+   "correct": 12,
+   "accuracy": 1.0,
+   "ci": [
+    0.757,
+    1.0
+   ],
+   "avg_steps": 3.08,
+   "types": {
+    "number": 19,
+    "choice": 18,
+    "short": 0
+   },
+   "leak_rate": 0.054,
+   "fixes_per_plan": 0.0,
+   "words_per_step": 13.2,
+   "seconds": 18.3,
+   "vision": true
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "label": "Claude Sonnet 5.5 (Anthropic)",
+   "n": 24,
+   "valid": 24,
+   "correct": 23,
+   "accuracy": 0.958,
+   "ci": [
+    0.798,
+    0.993
+   ],
+   "avg_steps": 3.33,
+   "types": {
+    "number": 40,
+    "choice": 40,
+    "short": 0
+   },
+   "leak_rate": 0.05,
+   "fixes_per_plan": 0.0,
+   "words_per_step": 21.6,
+   "seconds": 11.3,
+   "vision": true
+  },
+  {
+   "model": "gemini-3.1-pro-preview",
+   "label": "Gemini 3.1 Pro (Google)",
+   "n": 24,
+   "valid": 24,
+   "correct": 24,
+   "accuracy": 1.0,
+   "ci": [
+    0.862,
+    1.0
+   ],
+   "avg_steps": 2.67,
+   "types": {
+    "number": 30,
+    "choice": 32,
+    "short": 2
+   },
+   "leak_rate": 0.104,
+   "fixes_per_plan": 0.0,
+   "words_per_step": 19.9,
+   "seconds": 10.9,
+   "vision": true
+  },
+  {
+   "model": "qwen2.5-1.5b",
+   "label": "Qwen 2.5 1.5B (local GPU)",
+   "n": 24,
+   "valid": 17,
+   "correct": 9,
+   "accuracy": 0.375,
+   "ci": [
+    0.212,
+    0.573
+   ],
+   "avg_steps": 3.0,
+   "types": {
+    "number": 38,
+    "choice": 0,
+    "short": 13
+   },
+   "leak_rate": 0.02,
+   "fixes_per_plan": 0.35,
+   "words_per_step": 10.8,
+   "seconds": 106.7,
+   "vision": false
+  },
+  {
+   "model": "llama3.2-1b",
+   "label": "Llama 3.2 1B (local GPU)",
+   "n": 24,
+   "valid": 0,
+   "correct": 4,
+   "accuracy": 0.167,
+   "ci": [
+    0.067,
+    0.359
+   ],
+   "avg_steps": 0,
+   "types": {
+    "number": 0,
+    "choice": 0,
+    "short": 0
+   },
+   "leak_rate": 0.0,
+   "fixes_per_plan": 0.0,
+   "words_per_step": 0.0,
+   "seconds": 78.3,
+   "vision": false
+  }
+ ],
+ "agreement": {
+  "gpt-5.4-mini|gpt-5.5": [
+   12,
+   12
+  ],
+  "gpt-5.4-mini|qwen2.5-1.5b": [
+   10,
+   23
+  ],
+  "gpt-5.4-mini|llama3.2-1b": [
+   4,
+   10
+  ],
+  "gpt-5.5|qwen2.5-1.5b": [
+   4,
+   11
+  ],
+  "gpt-5.5|llama3.2-1b": [
+   2,
+   6
+  ],
+  "claude-sonnet-5-5|gpt-5.4-mini": [
+   24,
+   24
+  ],
+  "claude-sonnet-5-5|gpt-5.5": [
+   12,
+   12
+  ],
+  "claude-sonnet-5-5|gemini-3.1-pro-preview": [
+   23,
+   24
+  ],
+  "claude-sonnet-5-5|qwen2.5-1.5b": [
+   10,
+   23
+  ],
+  "claude-sonnet-5-5|llama3.2-1b": [
+   4,
+   10
+  ],
+  "gemini-3.1-pro-preview|gpt-5.4-mini": [
+   23,
+   24
+  ],
+  "gemini-3.1-pro-preview|gpt-5.5": [
+   12,
+   12
+  ],
+  "gemini-3.1-pro-preview|qwen2.5-1.5b": [
+   9,
+   23
+  ],
+  "gemini-3.1-pro-preview|llama3.2-1b": [
+   4,
+   10
+  ],
+  "llama3.2-1b|qwen2.5-1.5b": [
+   1,
+   9
+  ]
+ },
+ "problems": [
+  "E-Circuits-02",
+  "E-Circuits-05",
+  "E-Circuits-24",
+  "E-ElectrostaA-13",
+  "E-ElectrostaA-22",
+  "E-ElectrostaC-54",
+  "E-MagnetismC-36",
+  "E-MagnetismC-50",
+  "M-CenterofMa-06",
+  "M-CenterofMa-16",
+  "M-CenterofMa-26",
+  "M-DynamicsA-12",
+  "M-DynamicsA-19",
+  "M-DynamicsB-01",
+  "M-Gravitatio-01",
+  "M-Gravitatio-10",
+  "M-Kinematics-03",
+  "M-Kinematics-14",
+  "M-Oscillatio-15",
+  "M-Oscillatio-22",
+  "M-RotationB-14",
+  "M-RotationC-06",
+  "M-WorkandEne-04",
+  "M-WorkandEne-09"
+ ]
+}

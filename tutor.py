@@ -80,7 +80,7 @@ def build_user_message(question, hits, history=None, options=None):
 
 
 def ask(model_key, question, use_rag=True, k=4, temperature=0.2,
-        history=None, options=None, extra_chunks=None, max_tokens=1500):
+        history=None, options=None, extra_chunks=None, max_tokens=1500, persona=False):
     """Run one question through one model and configuration.
 
     extra_chunks: (label, text) pairs appended to the retrieved excerpts in
@@ -111,6 +111,9 @@ def ask(model_key, question, use_rag=True, k=4, temperature=0.2,
         return TutorResult(model_key, use_rag, question, out["text"], [], notes=note)
 
     system = system_prompt(use_rag) + (MCQ_SUFFIX if options else "")
+    if persona:  # the app's cartoon tutors; evaluations leave this off
+        import tutor_personas
+        system += tutor_personas.voice(model_key, persona)
     user = build_user_message(question, hits, history, options)
     reply = llm_clients.chat(model_key, system, user, temperature, max_tokens)
     notes = ("API refused: " + ", ".join(reply.dropped_params)) if reply.dropped_params else ""

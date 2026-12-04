@@ -1,0 +1,482 @@
+[
+ {
+  "teacher": "qwen",
+  "round": 0,
+  "candidates": 33,
+  "kept": 0,
+  "kept_rate": 0.0,
+  "unique_sentences_all": 0,
+  "oov_top": [
+   "mv",
+   "between",
+   "to",
+   "t",
+   "p",
+   "w",
+   "centripetal",
+   "waves",
+   "s",
+   "but",
+   "done",
+   "systems",
+   "conservation",
+   "balances",
+   "equilibrium",
+   "pressure",
+   "surface",
+   "varies",
+   "keeps",
+   "objects",
+   "circular",
+   "paths",
+   "particles",
+   "electrical",
+   "light"
+  ],
+  "teacher_seconds": 529.2262008190155,
+  "train_seconds": 0.0,
+  "feedback_acc": 0,
+  "hidden_acc": 0,
+  "hidden_by_kind": {},
+  "missed": [],
+  "kept_sentences_all": []
+ },
+ {
+  "teacher": "qwen",
+  "round": 1,
+  "candidates": 428,
+  "kept": 0,
+  "kept_rate": 0.0,
+  "unique_sentences_all": 0,
+  "oov_top": [
+   "waves",
+   "to",
+   "objects",
+   "its",
+   "vector",
+   "permeate",
+   "their",
+   "uniform",
+   "through",
+   "s",
+   "it",
+   "from",
+   "uniformly",
+   "ensures",
+   "evenly",
+   "for",
+   "down",
+   "they",
+   "up",
+   "even",
+   "uniformity",
+   "conservation",
+   "each",
+   "two",
+   "points"
+  ],
+  "teacher_seconds": 1544.2452969551086,
+  "train_seconds": 0.0015192031860351562,
+  "feedback_acc": 0,
+  "hidden_acc": 0,
+  "hidden_by_kind": {},
+  "missed": [],
+  "kept_sentences_all": []
+ },
+ {
+  "teacher": "qwen",
+  "round": 2,
+  "candidates": 254,
+  "kept": 2,
+  "kept_rate": 0.007874015748031496,
+  "unique_sentences_all": 2,
+  "oov_top": [
+   "to",
+   "objects",
+   "conservation",
+   "s",
+   "systems",
+   "how",
+   "but",
+   "while",
+   "from",
+   "down",
+   "through",
+   "equilibrium",
+   "electrical",
+   "charge",
+   "heat",
+   "conditions",
+   "applies",
+   "off",
+   "angular",
+   "over",
+   "pressure",
+   "up",
+   "imparts",
+   "between",
+   "for"
+  ],
+  "teacher_seconds": 2400.7835426330566,
+  "train_seconds": 110.20957946777344,
+  "feedback_acc": 0.22549019607843138,
+  "hidden_acc": 0.34027777777777773,
+  "hidden_by_kind": {
+   "acc_fact": 0.35185185185185186,
+   "acc_novel": 0.3148148148148148,
+   "acc_relation": 0.36111111111111116
+  },
+  "missed": [
+   {
+    "prefix": "acceleration equals net force divided by",
+    "answer": "mass",
+    "pick": "speed"
+   },
+   {
+    "prefix": "kinetic energy equals one half mass times speed",
+    "answer": "squared",
+    "pick": "time"
+   },
+   {
+    "prefix": "energy is measured in",
+    "answer": "joules",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "mass is measured in",
+    "answer": "kilograms",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "time is measured in",
+    "answer": "seconds",
+    "pick": "meters"
+   },
+   {
+    "prefix": "height is measured in",
+    "answer": "meters",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "force"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "potential"
+   },
+   {
+    "prefix": "gravity pulls an object",
+    "answer": "downward",
+    "pick": "along"
+   },
+   {
+    "prefix": "velocity includes",
+    "answer": "direction",
+    "pick": "friction"
+   },
+   {
+    "prefix": "greater mass means greater",
+    "answer": "inertia",
+    "pick": "speed"
+   },
+   {
+    "prefix": "in an isolated system total momentum is",
+    "answer": "conserved",
+    "pick": "negative"
+   },
+   {
+    "prefix": "if the net force doubles the acceleration",
+    "answer": "doubles",
+    "pick": "becomes"
+   },
+   {
+    "prefix": "if the mass doubles and the net force stays constant the acceleration becomes",
+    "answer": "half",
+    "pick": "greater"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "zero"
+   },
+   {
+    "prefix": "if the height doubles the potential energy",
+    "answer": "doubles",
+    "pick": "becomes"
+   },
+   {
+    "prefix": "friction on the car",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "when an object falls the potential energy",
+    "answer": "decreases",
+    "pick": "remains"
+   },
+   {
+    "prefix": "when an object falls the kinetic energy",
+    "answer": "increases",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "positive work on the cart",
+    "answer": "increases",
+    "pick": "align"
+   },
+   {
+    "prefix": "balanced forces produce zero net",
+    "answer": "force",
+    "pick": "mass"
+   },
+   {
+    "prefix": "the sled on the ramp slows when friction",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "when the block moves with constant velocity the net force is",
+    "answer": "zero",
+    "pick": "four"
+   },
+   {
+    "prefix": "the momentum of the cart equals the mass of the cart times",
+    "answer": "velocity",
+    "pick": "acceleration"
+   },
+   {
+    "prefix": "as a ball falls the ball gains",
+    "answer": "kinetic",
+    "pick": "potential"
+   },
+   {
+    "prefix": "the weight of the box is measured in",
+    "answer": "newtons",
+    "pick": "seconds"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "increases"
+   },
+   {
+    "prefix": "the car accelerates when an unbalanced",
+    "answer": "force",
+    "pick": "mass"
+   },
+   {
+    "prefix": "the displacement of the cart includes",
+    "answer": "direction",
+    "pick": "mass"
+   },
+   {
+    "prefix": "the work by friction on the sled is",
+    "answer": "negative",
+    "pick": "greater"
+   }
+  ],
+  "kept_sentences_all": [
+   "acceleration describes speed increase",
+   "impulse changes momentum"
+  ]
+ },
+ {
+  "teacher": "qwen",
+  "round": 3,
+  "candidates": 328,
+  "kept": 1,
+  "kept_rate": 0.003048780487804878,
+  "unique_sentences_all": 2,
+  "oov_top": [
+   "to",
+   "pressure",
+   "s",
+   "conservation",
+   "systems",
+   "for",
+   "buoyancy",
+   "ascent",
+   "heat",
+   "objects",
+   "earth",
+   "its",
+   "from",
+   "through",
+   "materials",
+   "laws",
+   "principle",
+   "internal",
+   "data",
+   "air",
+   "their",
+   "across",
+   "external",
+   "thermodynamics",
+   "against"
+  ],
+  "teacher_seconds": 3454.5138235092163,
+  "train_seconds": 111.63348340988159,
+  "feedback_acc": 0.2450980392156863,
+  "hidden_acc": 0.3819444444444444,
+  "hidden_by_kind": {
+   "acc_fact": 0.38888888888888884,
+   "acc_novel": 0.3148148148148148,
+   "acc_relation": 0.47222222222222227
+  },
+  "missed": [
+   {
+    "prefix": "kinetic energy equals one half mass times speed",
+    "answer": "squared",
+    "pick": "time"
+   },
+   {
+    "prefix": "work equals force times",
+    "answer": "displacement",
+    "pick": "mass"
+   },
+   {
+    "prefix": "energy is measured in",
+    "answer": "joules",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "mass is measured in",
+    "answer": "kilograms",
+    "pick": "newtons"
+   },
+   {
+    "prefix": "time is measured in",
+    "answer": "seconds",
+    "pick": "meters"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "mass"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "potential"
+   },
+   {
+    "prefix": "gravity pulls an object",
+    "answer": "downward",
+    "pick": "along"
+   },
+   {
+    "prefix": "velocity includes",
+    "answer": "direction",
+    "pick": "mass"
+   },
+   {
+    "prefix": "greater mass means greater",
+    "answer": "inertia",
+    "pick": "speed"
+   },
+   {
+    "prefix": "in an isolated system total momentum is",
+    "answer": "conserved",
+    "pick": "negative"
+   },
+   {
+    "prefix": "if the net force doubles the acceleration",
+    "answer": "doubles",
+    "pick": "becomes"
+   },
+   {
+    "prefix": "if the mass doubles and the net force stays constant the acceleration becomes",
+    "answer": "half",
+    "pick": "zero"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "negative"
+   },
+   {
+    "prefix": "if the height doubles the potential energy",
+    "answer": "doubles",
+    "pick": "becomes"
+   },
+   {
+    "prefix": "when the net force is zero the acceleration is",
+    "answer": "zero",
+    "pick": "negative"
+   },
+   {
+    "prefix": "friction on the car",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "when an object falls the potential energy",
+    "answer": "decreases",
+    "pick": "remains"
+   },
+   {
+    "prefix": "when an object falls the kinetic energy",
+    "answer": "increases",
+    "pick": "stays"
+   },
+   {
+    "prefix": "positive work on the cart",
+    "answer": "increases",
+    "pick": "align"
+   },
+   {
+    "prefix": "balanced forces produce zero net",
+    "answer": "force",
+    "pick": "mass"
+   },
+   {
+    "prefix": "the sled on the ramp slows when friction",
+    "answer": "opposes",
+    "pick": "gains"
+   },
+   {
+    "prefix": "a box with more mass and a box with less mass fall with equal",
+    "answer": "acceleration",
+    "pick": "momentum"
+   },
+   {
+    "prefix": "when the block moves with constant velocity the net force is",
+    "answer": "zero",
+    "pick": "four"
+   },
+   {
+    "prefix": "the momentum of the cart equals the mass of the cart times",
+    "answer": "velocity",
+    "pick": "acceleration"
+   },
+   {
+    "prefix": "as a ball falls the ball gains",
+    "answer": "kinetic",
+    "pick": "thermal"
+   },
+   {
+    "prefix": "the weight of the box is measured in",
+    "answer": "newtons",
+    "pick": "kilograms"
+   },
+   {
+    "prefix": "the car accelerates when an unbalanced",
+    "answer": "force",
+    "pick": "mass"
+   },
+   {
+    "prefix": "the displacement of the cart includes",
+    "answer": "direction",
+    "pick": "friction"
+   }
+  ],
+  "kept_sentences_all": [
+   "acceleration describes speed increase",
+   "impulse changes momentum",
+   "impulse changes momentum"
+  ]
+ }
+]

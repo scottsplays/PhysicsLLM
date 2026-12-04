@@ -1,0 +1,148 @@
+a box on the floor falls under the surface
+a car accelerates forward increases mass and velocity
+a force pushes the box upward increases its displacement
+a net force is acting on an object
+the acceleration of the car changes when the force is added
+the force increases the velocity of the car
+the acceleration of the car is proportional to the force
+an unbalanced force causes a change in the motion
+the force acts along the direction of motion
+the car's mass increases the acceleration of the car
+a force pushes a box upward increases its displacement
+a force decreases the velocity of an object
+a force is proportional to the mass and acceleration
+a force is greater when the acceleration is greater
+a force causes a change in the direction of motion
+a force is balanced by a counter force
+a force changes the velocity of an object
+a force is equal to the impulse of the object
+a net force is present when there is a change
+a force decreases when the object slows
+a force is greater when the object is moving
+a force causes a change in the velocity and direction
+a force is proportional to the force applied
+an object changes its velocity when a force is applied
+an object changes its direction when a force is applied
+a force is equal to the work done
+a force is greater when the distance is greater
+an object changes its velocity when the force is applied
+a net force is equal to the force applied
+a force decreases when the object slows down
+a force is proportional to the force applied
+a force changes the direction of an object
+a force is balanced by an equal and opposite force
+a force causes a change in the motion of an object
+a force is proportional to the mass and velocity
+a force is greater when the force is greater
+a net force is present when there is a change
+a force causes a change in the direction of motion
+
+=====
+
+the box on the floor moves to the left when the net force is applied slowly
+as the car accelerates the velocity of the car increases
+the sled glides smoothly down the ramp when the friction is low
+the mass of the ball is equal to its weight times the distance traveled
+the force of gravity pulls the object downwards always
+the displacement of the car is equal to the distance traveled plus the distance moved
+the speed of the car increases when the force is applied strongly
+the kinetic energy of the ball increases when it is accelerated quickly
+the displacement of the box is equal to the distance it travels plus the distance moved
+the weight of the box is equal to its mass times the acceleration
+the acceleration of the car is equal to the force applied divided by the mass
+the unit of velocity is meters per second
+the speed of the box is equal to the distance traveled divided by the time
+the distance traveled by the car is equal to the initial position plus the final position
+the time it takes to fall is equal to the distance divided by the acceleration
+the displacement of the ball is equal to the final position plus the initial position
+the mass of the object is equal to its weight times the acceleration
+the force applied to the box is equal to the mass times the acceleration
+the car accelerates faster when the force is greater than the weight
+the speed of the box is equal to the distance traveled divided by the time
+the displacement of the ball is equal to the final position plus the initial position
+the force of gravity pulls the object downwards every time
+the speed of the car is equal to the initial velocity plus the final velocity
+the acceleration of the box is equal to the net force divided by the mass
+the displacement of the box is equal to the distance traveled plus the distance moved
+the unit of acceleration is meters per second squared
+the speed of the car is equal to the distance traveled divided by the time
+the displacement of the ball is equal to the initial position plus the final position
+the time it takes to fall is equal to the distance divided by the acceleration
+the weight of the box is equal to its mass times the gravitational acceleration
+the speed of the box is equal to the distance traveled divided by the time
+the force applied to the box is equal to the mass times the acceleration
+the unit of displacement is the distance
+the speed of the car is equal to the initial velocity plus the final velocity
+the force of gravity pulls the object downwards every time
+
+=====
+
+a block on level ground is at rest when its velocity is zero
+a car accelerates faster as its force increases
+the box on the floor has the same momentum as it had
+the cart gains velocity on the ramp when gravity opposes
+the ball on the inclined plane loses potential energy as it falls
+if the mass of the sled doubles the force the acceleration increases
+the unbalanced force on the block causes its velocity to slow
+an object at rest on a level surface has zero momentum
+the law of conservation of momentum holds for isolated systems
+the box on the floor translates motion equally in the horizontal plane
+an object with mass increases when its force increases
+the impulse of a force on a moving object is equal to its mass
+the weight of an object is its force due to gravity
+the box on the ramp remains stationary when a force is applied
+an object on the inclined plane gains velocity as it rolls
+the total energy of an isolated system remains constant
+the displaced object changes motion when its velocity is changed
+the block on the floor has the same momentum as it had
+a car accelerates faster as its force increases
+an object with mass decreases when its force increases
+the impulse of a force on a moving object is equal to its mass
+the force of gravity on an object is proportional to its mass
+an object on the inclined plane changes motion as it rolls
+the total energy of an isolated system is equal to its initial energy
+the box on the floor has zero momentum when it is stationary
+the force on the block causes its velocity to slow as it rolls
+the law of conservation of momentum applies to all interactions
+the displaced object changes motion when its velocity is changed
+the block on the floor has the same momentum as it had
+
+=====
+
+a block of wood on a table falls with a consistent acceleration
+the box is pushed with a force of 10 kg and it moves faster
+the equation of motion shows that the acceleration is equal to
+the mass of the box plus the mass of the box is equal to
+the car increases its velocity when it is pushed upward
+the sled gains kinetic energy when it rolls down a hill
+the force of gravity pulls the box towards the ground
+the force that pulls the box up the ramp is equal to the force that
+the momentum of the box is equal to the product of its mass
+the ball is in a state of gravitational potential energy when it is at rest
+the increase in height of the box can be calculated using the equation
+the friction on the floor slows down the car
+the force that is applied to the car causes it to accelerate
+the box on the floor is at a constant height when there is no net force
+the work done by the force on the box is equal to the change in its kinetic
+the push on the mass of the car increases its velocity
+the net force on the box is zero when it is moving at rest
+the potential energy of the box is converted to kinetic energy as it falls
+a larger force on the box causes it to accelerate faster
+the ball gains kinetic energy as it rolls down a hill
+the object on the surface of the Earth is in a state of gravitational potential energy
+the block on the floor increases its velocity as it rolls up the ramp
+the ball of mass 5 kg is in a state of gravitational potential energy when it is at rest
+the mass of the box is equal to the mass of the object on the floor
+the push on the block causes it to accelerate downward
+the distance traveled by the block is equal to the distance it was pushed
+the force of gravity pulls the block towards the ground
+the increase in potential energy of the block is equal to its mass times
+the increase in velocity of the box is equal to the force applied
+the block on the table is at a constant height when there is no net force
+a larger force on the box causes it to accelerate upward
+the box of mass 15 kg is in a state of gravitational potential energy when it is at rest
+the block of mass 20 kg is in a state of gravitational potential energy when it is at rest
+
+=====
+
+accelerates align along a affects average balance balance becomes block box by causes change changes conservation of decreases depends direction displacement due doubles energy equals falls faster force forces gravity greater has inertia is isolated kinetic less motion moves net on the object of on produces reduces slows sled track the total unbalanced velocity

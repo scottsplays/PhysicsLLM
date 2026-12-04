@@ -1,0 +1,945 @@
+[
+ {
+  "teacher": "llama",
+  "round": 0,
+  "candidates": 124,
+  "kept": 19,
+  "kept_rate": 0.1532258064516129,
+  "unique_sentences_all": 18,
+  "oov_top": [
+   "to",
+   "its",
+   "it",
+   "applied",
+   "traveled",
+   "plus",
+   "proportional",
+   "position",
+   "initial",
+   "rolls",
+   "down",
+   "final",
+   "has",
+   "upward",
+   "moving",
+   "rest",
+   "plane",
+   "that",
+   "accelerate",
+   "downwards",
+   "unit",
+   "ground",
+   "same",
+   "had",
+   "inclined"
+  ],
+  "teacher_seconds": 126.26166987419128,
+  "train_seconds": 111.55591607093811,
+  "feedback_acc": 0.2745098039215686,
+  "hidden_acc": 0.34722222222222227,
+  "hidden_by_kind": {
+   "acc_fact": 0.25925925925925924,
+   "acc_novel": 0.4074074074074074,
+   "acc_relation": 0.3888888888888889
+  },
+  "missed": [
+   {
+    "prefix": "kinetic energy equals one half mass times speed",
+    "answer": "squared",
+    "pick": "divided"
+   },
+   {
+    "prefix": "work equals force times",
+    "answer": "displacement",
+    "pick": "velocity"
+   },
+   {
+    "prefix": "impulse equals change in",
+    "answer": "momentum",
+    "pick": "mass"
+   },
+   {
+    "prefix": "energy is measured in",
+    "answer": "joules",
+    "pick": "meters"
+   },
+   {
+    "prefix": "mass is measured in",
+    "answer": "kilograms",
+    "pick": "meters"
+   },
+   {
+    "prefix": "time is measured in",
+    "answer": "seconds",
+    "pick": "meters"
+   },
+   {
+    "prefix": "height is measured in",
+    "answer": "meters",
+    "pick": "seconds"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "force"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "gravitational"
+   },
+   {
+    "prefix": "gravity pulls an object",
+    "answer": "downward",
+    "pick": "faster"
+   },
+   {
+    "prefix": "velocity includes",
+    "answer": "direction",
+    "pick": "mass"
+   },
+   {
+    "prefix": "greater mass means greater",
+    "answer": "inertia",
+    "pick": "velocity"
+   },
+   {
+    "prefix": "in an isolated system total momentum is",
+    "answer": "conserved",
+    "pick": "zero"
+   },
+   {
+    "prefix": "if the net force doubles the acceleration",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "if the mass doubles and the net force stays constant the acceleration becomes",
+    "answer": "half",
+    "pick": "greater"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "zero"
+   },
+   {
+    "prefix": "if the height doubles the potential energy",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "when the net force is zero the acceleration is",
+    "answer": "zero",
+    "pick": "greater"
+   },
+   {
+    "prefix": "friction on the car",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "the sled on the ramp slows when friction",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "a box with more mass and a box with less mass fall with equal",
+    "answer": "acceleration",
+    "pick": "mass"
+   },
+   {
+    "prefix": "when the block moves with constant velocity the net force is",
+    "answer": "zero",
+    "pick": "greater"
+   },
+   {
+    "prefix": "as a ball falls the ball gains",
+    "answer": "kinetic",
+    "pick": "negative"
+   },
+   {
+    "prefix": "the weight of the box is measured in",
+    "answer": "newtons",
+    "pick": "seconds"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "doubles"
+   },
+   {
+    "prefix": "the work by friction on the sled is",
+    "answer": "negative",
+    "pick": "greater"
+   }
+  ],
+  "kept_sentences_all": [
+   "the force increases the velocity of the car",
+   "an unbalanced force causes a change in the motion",
+   "the force acts along the direction of motion",
+   "a force decreases the velocity of an object",
+   "a force is greater when the acceleration is greater",
+   "a force causes a change in the direction of motion",
+   "a force changes the velocity of an object",
+   "a force decreases when the object slows",
+   "a force causes a change in the velocity and direction",
+   "a force is greater when the distance is greater",
+   "a force changes the direction of an object",
+   "a force is balanced by an equal and opposite force",
+   "a force causes a change in the motion of an object",
+   "a force is greater when the force is greater",
+   "a force causes a change in the direction of motion",
+   "as the car accelerates the velocity of the car increases",
+   "the cart gains velocity on the ramp when gravity opposes",
+   "if the mass of the sled doubles the force the acceleration increases",
+   "the total energy of an isolated system remains constant"
+  ]
+ },
+ {
+  "teacher": "llama",
+  "round": 1,
+  "candidates": 320,
+  "kept": 65,
+  "kept_rate": 0.203125,
+  "unique_sentences_all": 55,
+  "oov_top": [
+   "s",
+   "it",
+   "to",
+   "its",
+   "converted",
+   "upward",
+   "applied",
+   "has",
+   "down",
+   "moving",
+   "affected",
+   "rest",
+   "rolls",
+   "doubled",
+   "from",
+   "magnitude",
+   "straight",
+   "line",
+   "external",
+   "accelerate",
+   "closed",
+   "done",
+   "slope",
+   "than",
+   "objects"
+  ],
+  "teacher_seconds": 485.74634742736816,
+  "train_seconds": 128.8447778224945,
+  "feedback_acc": 0.4313725490196078,
+  "hidden_acc": 0.3194444444444444,
+  "hidden_by_kind": {
+   "acc_fact": 0.2222222222222222,
+   "acc_novel": 0.2777777777777778,
+   "acc_relation": 0.5277777777777778
+  },
+  "missed": [
+   {
+    "prefix": "acceleration equals net force divided by",
+    "answer": "mass",
+    "pick": "speed"
+   },
+   {
+    "prefix": "work equals force times",
+    "answer": "displacement",
+    "pick": "velocity"
+   },
+   {
+    "prefix": "impulse equals change in",
+    "answer": "momentum",
+    "pick": "height"
+   },
+   {
+    "prefix": "energy is measured in",
+    "answer": "joules",
+    "pick": "meters"
+   },
+   {
+    "prefix": "mass is measured in",
+    "answer": "kilograms",
+    "pick": "meters"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "force"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "gravitational"
+   },
+   {
+    "prefix": "velocity includes",
+    "answer": "direction",
+    "pick": "height"
+   },
+   {
+    "prefix": "greater mass means greater",
+    "answer": "inertia",
+    "pick": "speed"
+   },
+   {
+    "prefix": "if the net force doubles the acceleration",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "if the mass doubles and the net force stays constant the acceleration becomes",
+    "answer": "half",
+    "pick": "zero"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "negative"
+   },
+   {
+    "prefix": "if the height doubles the potential energy",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "friction on the car",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "when an object falls the potential energy",
+    "answer": "decreases",
+    "pick": "increases"
+   },
+   {
+    "prefix": "when an object falls the kinetic energy",
+    "answer": "increases",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "positive work on the cart",
+    "answer": "increases",
+    "pick": "opposes"
+   },
+   {
+    "prefix": "the momentum of the cart equals the mass of the cart times",
+    "answer": "velocity",
+    "pick": "acceleration"
+   },
+   {
+    "prefix": "as a ball falls the ball gains",
+    "answer": "kinetic",
+    "pick": "potential"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "the displacement of the cart includes",
+    "answer": "direction",
+    "pick": "mass"
+   }
+  ],
+  "kept_sentences_all": [
+   "the force increases the velocity of the car",
+   "an unbalanced force causes a change in the motion",
+   "the force acts along the direction of motion",
+   "a force decreases the velocity of an object",
+   "a force is greater when the acceleration is greater",
+   "a force causes a change in the direction of motion",
+   "a force changes the velocity of an object",
+   "a force decreases when the object slows",
+   "a force causes a change in the velocity and direction",
+   "a force is greater when the distance is greater",
+   "a force changes the direction of an object",
+   "a force is balanced by an equal and opposite force",
+   "a force causes a change in the motion of an object",
+   "a force is greater when the force is greater",
+   "a force causes a change in the direction of motion",
+   "as the car accelerates the velocity of the car increases",
+   "the cart gains velocity on the ramp when gravity opposes",
+   "if the mass of the sled doubles the force the acceleration increases",
+   "the total energy of an isolated system remains constant",
+   "the force of friction opposes motion",
+   "the force of gravity increases the potential energy of an object",
+   "the force of gravity decreases the potential energy of an object",
+   "the force of friction increases the kinetic energy of an object",
+   "box with friction slows the block",
+   "work is measured in newtons",
+   "an unbalanced force changes the direction of the car",
+   "a larger block increases the force on the sled",
+   "total energy is conserved when the block is on the ramp",
+   "a box with more mass falls faster",
+   "when the block moves with constant velocity the force is zero",
+   "the weight of the car is measured in newtons",
+   "on a track with zero friction the acceleration is zero",
+   "the displacement of the sled is measured in meters",
+   "the displacement of the car is measured in meters",
+   "a box with more mass and a box with less mass fall with equal acceleration",
+   "the work by friction on the sled is negative",
+   "time is measured in seconds",
+   "the displacement of the sled is measured in meters",
+   "on a track with zero friction the acceleration is zero",
+   "the displacement of the car is measured in meters",
+   "the acceleration of the block is measured in meters per second squared",
+   "the displacement of the sled is measured in meters",
+   "the velocity of the block is measured in meters per second",
+   "the displacement of the car is measured in meters",
+   "a box with more mass and a box with less mass fall with equal distance",
+   "the displacement of the car is measured in meters",
+   "the displacement of the sled is measured in meters",
+   "on a track with zero friction the acceleration is zero",
+   "the acceleration of the block is measured in meters per second squared",
+   "the displacement of the sled is measured in meters",
+   "the acceleration of the block is measured in meters per second squared",
+   "the displacement of the car is measured in meters",
+   "the displacement of the sled is measured in meters",
+   "the block of the box gains momentum when friction opposes the motion",
+   "kinetic energy is zero when speed is zero",
+   "gravitational potential energy increases when mass increases",
+   "kinetic energy is conserved in an isolated system",
+   "kinetic energy decreases when speed increases",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "height is measured in meters",
+   "a decrease in kinetic energy means a decrease in velocity",
+   "an increase in gravitational potential energy means an increase in height",
+   "a decrease in gravitational potential energy means a decrease in kinetic energy",
+   "a change in velocity produces a change in kinetic energy",
+   "an increase in kinetic energy means an increase in speed",
+   "a change in velocity produces a change in kinetic energy",
+   "a decrease in gravitational potential energy means a decrease in kinetic energy",
+   "a decrease in gravitational potential energy means a decrease in kinetic energy",
+   "a decrease in kinetic energy means a decrease in velocity",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "a decrease in potential energy means an increase in kinetic energy",
+   "a decrease in kinetic energy means a decrease in velocity",
+   "an increase in kinetic energy means an increase in speed",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "a decrease in potential energy means an increase in kinetic energy",
+   "kinetic energy is conserved in an isolated system",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "a decrease in kinetic energy means a decrease in velocity",
+   "a change in velocity produces a change in kinetic energy",
+   "a car on a ramp slows when friction opposes the motion",
+   "a sled on a track pulls downward when the friction is greater",
+   "a car on a ramp slows when the force decreases",
+   "a sled on a track pulls downward when the friction is greater"
+  ]
+ },
+ {
+  "teacher": "llama",
+  "round": 2,
+  "candidates": 249,
+  "kept": 30,
+  "kept_rate": 0.12048192771084337,
+  "unique_sentences_all": 81,
+  "oov_top": [
+   "its",
+   "to",
+   "it",
+   "s",
+   "than",
+   "has",
+   "external",
+   "applied",
+   "rolls",
+   "objects",
+   "center",
+   "resistance",
+   "moving",
+   "will",
+   "accelerate",
+   "determines",
+   "rest",
+   "earth",
+   "upward",
+   "position",
+   "conservation",
+   "necessary",
+   "initial",
+   "done",
+   "toward"
+  ],
+  "teacher_seconds": 789.1772789955139,
+  "train_seconds": 112.47011971473694,
+  "feedback_acc": 0.5,
+  "hidden_acc": 0.38888888888888884,
+  "hidden_by_kind": {
+   "acc_fact": 0.3518518518518518,
+   "acc_novel": 0.38888888888888884,
+   "acc_relation": 0.4444444444444445
+  },
+  "missed": [
+   {
+    "prefix": "acceleration equals net force divided by",
+    "answer": "mass",
+    "pick": "speed"
+   },
+   {
+    "prefix": "work equals force times",
+    "answer": "displacement",
+    "pick": "velocity"
+   },
+   {
+    "prefix": "energy is measured in",
+    "answer": "joules",
+    "pick": "meters"
+   },
+   {
+    "prefix": "mass is measured in",
+    "answer": "kilograms",
+    "pick": "meters"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "height"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "gravitational"
+   },
+   {
+    "prefix": "gravity pulls an object",
+    "answer": "downward",
+    "pick": "positive"
+   },
+   {
+    "prefix": "velocity includes",
+    "answer": "direction",
+    "pick": "height"
+   },
+   {
+    "prefix": "greater mass means greater",
+    "answer": "inertia",
+    "pick": "height"
+   },
+   {
+    "prefix": "if the net force doubles the acceleration",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "if the mass doubles and the net force stays constant the acceleration becomes",
+    "answer": "half",
+    "pick": "zero"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "negative"
+   },
+   {
+    "prefix": "if the height doubles the potential energy",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "friction on the car",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "when an object falls the potential energy",
+    "answer": "decreases",
+    "pick": "increases"
+   },
+   {
+    "prefix": "balanced forces produce zero net",
+    "answer": "force",
+    "pick": "height"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "increases"
+   },
+   {
+    "prefix": "the displacement of the cart includes",
+    "answer": "direction",
+    "pick": "mass"
+   }
+  ],
+  "kept_sentences_all": [
+   "the force increases the velocity of the car",
+   "an unbalanced force causes a change in the motion",
+   "the force acts along the direction of motion",
+   "a force decreases the velocity of an object",
+   "a force is greater when the acceleration is greater",
+   "a force causes a change in the direction of motion",
+   "a force changes the velocity of an object",
+   "a force decreases when the object slows",
+   "a force causes a change in the velocity and direction",
+   "a force is greater when the distance is greater",
+   "a force changes the direction of an object",
+   "a force is balanced by an equal and opposite force",
+   "a force causes a change in the motion of an object",
+   "a force is greater when the force is greater",
+   "a force causes a change in the direction of motion",
+   "as the car accelerates the velocity of the car increases",
+   "the cart gains velocity on the ramp when gravity opposes",
+   "if the mass of the sled doubles the force the acceleration increases",
+   "the total energy of an isolated system remains constant",
+   "the force of friction opposes motion",
+   "the force of gravity increases the potential energy of an object",
+   "the force of gravity decreases the potential energy of an object",
+   "the force of friction increases the kinetic energy of an object",
+   "box with friction slows the block",
+   "work is measured in newtons",
+   "an unbalanced force changes the direction of the car",
+   "a larger block increases the force on the sled",
+   "total energy is conserved when the block is on the ramp",
+   "a box with more mass falls faster",
+   "when the block moves with constant velocity the force is zero",
+   "the weight of the car is measured in newtons",
+   "on a track with zero friction the acceleration is zero",
+   "the displacement of the sled is measured in meters",
+   "the displacement of the car is measured in meters",
+   "a box with more mass and a box with less mass fall with equal acceleration",
+   "the work by friction on the sled is negative",
+   "time is measured in seconds",
+   "the displacement of the sled is measured in meters",
+   "on a track with zero friction the acceleration is zero",
+   "the displacement of the car is measured in meters",
+   "the acceleration of the block is measured in meters per second squared",
+   "the displacement of the sled is measured in meters",
+   "the velocity of the block is measured in meters per second",
+   "the displacement of the car is measured in meters",
+   "a box with more mass and a box with less mass fall with equal distance",
+   "the displacement of the car is measured in meters",
+   "the displacement of the sled is measured in meters",
+   "on a track with zero friction the acceleration is zero",
+   "the acceleration of the block is measured in meters per second squared",
+   "the displacement of the sled is measured in meters",
+   "the acceleration of the block is measured in meters per second squared",
+   "the displacement of the car is measured in meters",
+   "the displacement of the sled is measured in meters",
+   "the block of the box gains momentum when friction opposes the motion",
+   "kinetic energy is zero when speed is zero",
+   "gravitational potential energy increases when mass increases",
+   "kinetic energy is conserved in an isolated system",
+   "kinetic energy decreases when speed increases",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "height is measured in meters",
+   "a decrease in kinetic energy means a decrease in velocity",
+   "an increase in gravitational potential energy means an increase in height",
+   "a decrease in gravitational potential energy means a decrease in kinetic energy",
+   "a change in velocity produces a change in kinetic energy",
+   "an increase in kinetic energy means an increase in speed",
+   "a change in velocity produces a change in kinetic energy",
+   "a decrease in gravitational potential energy means a decrease in kinetic energy",
+   "a decrease in gravitational potential energy means a decrease in kinetic energy",
+   "a decrease in kinetic energy means a decrease in velocity",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "a decrease in potential energy means an increase in kinetic energy",
+   "a decrease in kinetic energy means a decrease in velocity",
+   "an increase in kinetic energy means an increase in speed",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "a decrease in potential energy means an increase in kinetic energy",
+   "kinetic energy is conserved in an isolated system",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "a decrease in kinetic energy means a decrease in velocity",
+   "a change in velocity produces a change in kinetic energy",
+   "a car on a ramp slows when friction opposes the motion",
+   "a sled on a track pulls downward when the friction is greater",
+   "a car on a ramp slows when the force decreases",
+   "a sled on a track pulls downward when the friction is greater",
+   "the force of friction on the block increases",
+   "mass times acceleration causes force",
+   "if the mass of the car doubles the force of friction increases",
+   "on a fixed track the displacement of the car remains constant",
+   "as the ball falls the kinetic energy increases",
+   "the friction on the block increases the displacement of the block",
+   "the mass of the car increases the acceleration of the car",
+   "the force of friction decreases as the acceleration increases",
+   "the force of friction decreases as the displacement increases",
+   "the force of friction decreases as the displacement increases",
+   "the total energy of an isolated system remains constant",
+   "a larger mass on a sled produces a greater acceleration",
+   "the momentum of the ball equals the mass of the ball times the velocity",
+   "positive force increases the kinetic momentum",
+   "in an isolated system the momentum is conserved",
+   "the impulse of a force equals the change in momentum",
+   "the force of friction decreases the velocity of a block",
+   "the force of gravity increases the kinetic energy of an object",
+   "the impulse of a force equals the change in momentum",
+   "the impulse of a force equals the change in momentum",
+   "the force of gravity decreases the velocity of an object",
+   "gravitational forces equal weight",
+   "work changes kinetic energy",
+   "gravity increases height",
+   "negative work increases potential",
+   "displacement is negative if velocity is positive",
+   "kinetic energy decreases when velocity increases",
+   "negative work increases potential energy",
+   "displacement is positive if velocity is negative",
+   "friction decreases the speed of the block"
+  ]
+ },
+ {
+  "teacher": "llama",
+  "round": 3,
+  "candidates": 153,
+  "kept": 15,
+  "kept_rate": 0.09803921568627451,
+  "unique_sentences_all": 93,
+  "oov_top": [
+   "to",
+   "will",
+   "it",
+   "has",
+   "that",
+   "its",
+   "external",
+   "have",
+   "applied",
+   "towards",
+   "center",
+   "rest",
+   "objects",
+   "down",
+   "s",
+   "moving",
+   "proportional",
+   "subjected",
+   "acting",
+   "move",
+   "always",
+   "be",
+   "cause",
+   "accelerate",
+   "required"
+  ],
+  "teacher_seconds": 1040.346522808075,
+  "train_seconds": 120.7080249786377,
+  "feedback_acc": 0.5,
+  "hidden_acc": 0.46527777777777773,
+  "hidden_by_kind": {
+   "acc_fact": 0.46296296296296297,
+   "acc_novel": 0.46296296296296297,
+   "acc_relation": 0.47222222222222227
+  },
+  "missed": [
+   {
+    "prefix": "kinetic energy equals one half mass times speed",
+    "answer": "squared",
+    "pick": "equals"
+   },
+   {
+    "prefix": "energy is measured in",
+    "answer": "joules",
+    "pick": "meters"
+   },
+   {
+    "prefix": "mass is measured in",
+    "answer": "kilograms",
+    "pick": "meters"
+   },
+   {
+    "prefix": "speed equals distance divided by",
+    "answer": "time",
+    "pick": "mass"
+   },
+   {
+    "prefix": "friction converts kinetic energy into",
+    "answer": "thermal",
+    "pick": "gravitational"
+   },
+   {
+    "prefix": "gravity pulls an object",
+    "answer": "downward",
+    "pick": "faster"
+   },
+   {
+    "prefix": "velocity includes",
+    "answer": "direction",
+    "pick": "height"
+   },
+   {
+    "prefix": "greater mass means greater",
+    "answer": "inertia",
+    "pick": "height"
+   },
+   {
+    "prefix": "if the mass doubles and the net force stays constant the acceleration becomes",
+    "answer": "half",
+    "pick": "greater"
+   },
+   {
+    "prefix": "if the speed doubles the kinetic energy becomes",
+    "answer": "four",
+    "pick": "negative"
+   },
+   {
+    "prefix": "if the height doubles the potential energy",
+    "answer": "doubles",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "friction on the car",
+    "answer": "opposes",
+    "pick": "increases"
+   },
+   {
+    "prefix": "when an object falls the potential energy",
+    "answer": "decreases",
+    "pick": "increases"
+   },
+   {
+    "prefix": "the momentum of the cart equals the mass of the cart times",
+    "answer": "velocity",
+    "pick": "acceleration"
+   },
+   {
+    "prefix": "on a track with zero friction mechanical energy",
+    "answer": "remains",
+    "pick": "decreases"
+   },
+   {
+    "prefix": "the displacement of the cart includes",
+    "answer": "direction",
+    "pick": "energy"
+   }
+  ],
+  "kept_sentences_all": [
+   "the force increases the velocity of the car",
+   "an unbalanced force causes a change in the motion",
+   "the force acts along the direction of motion",
+   "a force decreases the velocity of an object",
+   "a force is greater when the acceleration is greater",
+   "a force causes a change in the direction of motion",
+   "a force changes the velocity of an object",
+   "a force decreases when the object slows",
+   "a force causes a change in the velocity and direction",
+   "a force is greater when the distance is greater",
+   "a force changes the direction of an object",
+   "a force is balanced by an equal and opposite force",
+   "a force causes a change in the motion of an object",
+   "a force is greater when the force is greater",
+   "a force causes a change in the direction of motion",
+   "as the car accelerates the velocity of the car increases",
+   "the cart gains velocity on the ramp when gravity opposes",
+   "if the mass of the sled doubles the force the acceleration increases",
+   "the total energy of an isolated system remains constant",
+   "the force of friction opposes motion",
+   "the force of gravity increases the potential energy of an object",
+   "the force of gravity decreases the potential energy of an object",
+   "the force of friction increases the kinetic energy of an object",
+   "box with friction slows the block",
+   "work is measured in newtons",
+   "an unbalanced force changes the direction of the car",
+   "a larger block increases the force on the sled",
+   "total energy is conserved when the block is on the ramp",
+   "a box with more mass falls faster",
+   "when the block moves with constant velocity the force is zero",
+   "the weight of the car is measured in newtons",
+   "on a track with zero friction the acceleration is zero",
+   "the displacement of the sled is measured in meters",
+   "the displacement of the car is measured in meters",
+   "a box with more mass and a box with less mass fall with equal acceleration",
+   "the work by friction on the sled is negative",
+   "time is measured in seconds",
+   "the displacement of the sled is measured in meters",
+   "on a track with zero friction the acceleration is zero",
+   "the displacement of the car is measured in meters",
+   "the acceleration of the block is measured in meters per second squared",
+   "the displacement of the sled is measured in meters",
+   "the velocity of the block is measured in meters per second",
+   "the displacement of the car is measured in meters",
+   "a box with more mass and a box with less mass fall with equal distance",
+   "the displacement of the car is measured in meters",
+   "the displacement of the sled is measured in meters",
+   "on a track with zero friction the acceleration is zero",
+   "the acceleration of the block is measured in meters per second squared",
+   "the displacement of the sled is measured in meters",
+   "the acceleration of the block is measured in meters per second squared",
+   "the displacement of the car is measured in meters",
+   "the displacement of the sled is measured in meters",
+   "the block of the box gains momentum when friction opposes the motion",
+   "kinetic energy is zero when speed is zero",
+   "gravitational potential energy increases when mass increases",
+   "kinetic energy is conserved in an isolated system",
+   "kinetic energy decreases when speed increases",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "height is measured in meters",
+   "a decrease in kinetic energy means a decrease in velocity",
+   "an increase in gravitational potential energy means an increase in height",
+   "a decrease in gravitational potential energy means a decrease in kinetic energy",
+   "a change in velocity produces a change in kinetic energy",
+   "an increase in kinetic energy means an increase in speed",
+   "a change in velocity produces a change in kinetic energy",
+   "a decrease in gravitational potential energy means a decrease in kinetic energy",
+   "a decrease in gravitational potential energy means a decrease in kinetic energy",
+   "a decrease in kinetic energy means a decrease in velocity",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "a decrease in potential energy means an increase in kinetic energy",
+   "a decrease in kinetic energy means a decrease in velocity",
+   "an increase in kinetic energy means an increase in speed",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "a decrease in potential energy means an increase in kinetic energy",
+   "kinetic energy is conserved in an isolated system",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "a decrease in gravitational potential energy means an increase in kinetic energy",
+   "a decrease in kinetic energy means a decrease in velocity",
+   "a change in velocity produces a change in kinetic energy",
+   "a car on a ramp slows when friction opposes the motion",
+   "a sled on a track pulls downward when the friction is greater",
+   "a car on a ramp slows when the force decreases",
+   "a sled on a track pulls downward when the friction is greater",
+   "the force of friction on the block increases",
+   "mass times acceleration causes force",
+   "if the mass of the car doubles the force of friction increases",
+   "on a fixed track the displacement of the car remains constant",
+   "as the ball falls the kinetic energy increases",
+   "the friction on the block increases the displacement of the block",
+   "the mass of the car increases the acceleration of the car",
+   "the force of friction decreases as the acceleration increases",
+   "the force of friction decreases as the displacement increases",
+   "the force of friction decreases as the displacement increases",
+   "the total energy of an isolated system remains constant",
+   "a larger mass on a sled produces a greater acceleration",
+   "the momentum of the ball equals the mass of the ball times the velocity",
+   "positive force increases the kinetic momentum",
+   "in an isolated system the momentum is conserved",
+   "the impulse of a force equals the change in momentum",
+   "the force of friction decreases the velocity of a block",
+   "the force of gravity increases the kinetic energy of an object",
+   "the impulse of a force equals the change in momentum",
+   "the impulse of a force equals the change in momentum",
+   "the force of gravity decreases the velocity of an object",
+   "gravitational forces equal weight",
+   "work changes kinetic energy",
+   "gravity increases height",
+   "negative work increases potential",
+   "displacement is negative if velocity is positive",
+   "kinetic energy decreases when velocity increases",
+   "negative work increases potential energy",
+   "displacement is positive if velocity is negative",
+   "friction decreases the speed of the block",
+   "mass does not change when an object is in motion",
+   "an increase in mass causes an increase in acceleration",
+   "if the acceleration is constant the force is balanced mass stays constant",
+   "an increase in net force on the cart causes an increase in acceleration",
+   "momentum is the product of mass and velocity",
+   "an increase in mass increases the force on the cart",
+   "an increase in speed on the cart causes an increase in force",
+   "an increase in acceleration on the cart causes an increase in speed",
+   "an increase in force on the cart causes an increase in speed",
+   "an increase in force on the cart causes an increase in speed",
+   "an increase in acceleration on the cart causes an increase in speed",
+   "an increase in force on the cart causes an increase in speed",
+   "the speed of an object is measured in meters per second",
+   "box stays at constant velocity",
+   "work equals force times displacement"
+  ]
+ }
+]

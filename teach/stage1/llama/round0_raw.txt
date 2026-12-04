@@ -1,0 +1,413 @@
+accelerates
+acting
+acts
+along
+alike
+and
+analogy
+average
+balance
+balanced
+ball
+becomes
+better
+blocks
+by
+can
+causes
+change
+changes
+conserved
+considers
+converting
+decreases
+depends
+describes
+displacement
+divided
+does
+doesn't
+doubles
+during
+during
+each
+elastic
+energy
+equals
+equilibrium
+finds
+first
+forces
+force
+forces
+forces
+force
+force
+forces
+force
+forces
+force
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+forces
+
+increases
+inertia
+inertia
+inertia
+increases
+inertia
+increases
+inertia
+increases
+inertia
+increases
+increases
+increases
+increases
+increases
+increases
+increases
+increases
+increases
+increases
+increases
+increases
+increases
+inertia
+inertia
+inertia
+inertia
+inertia
+inertia
+inertia
+inertia
+inertia
+inertia
+inertia
+
+measures
+measured
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+measures
+
+net
+negative
+Newton
+newton
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+newtons
+nets
+newton
+
+opposes
+opposite
+opposite
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+
+pulls
+partially
+per
+positive
+potential
+produces
+product
+products
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+pulls
+
+relates
+remains
+remain
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+reduces
+
+=====
+
+accelerates acceleration forces increases increases inertia kinetic momentum requires pushes produces rapid increases speed velocity works
+acts align align blocks blocks forces increases kinetic momentum position pulls sets speed up
+block blocks force increases gives motion adds speed increases
+acts align align increases momentum pulls starts velocity
+ball ball increases mass pushes velocity
+becomes becomes blocks distance increases
+conserves conserves increases kinetic momentum pulls
+car car increases force decreases motion
+causes causes speed increases
+change changes increases kinetic momentum pulls
+changes changes position increases
+conserved conserved increases speed
+converted converts increases kinetic momentum
+decreases decreases distance
+depends depends blocks force
+describes describes speed increases
+downward downward force decreases
+distance distance increases
+during during speeds motion
+energy energy pulls increases
+equal equals increases speed
+equals equals kinetic momentum
+fall falls speed decreases
+faster faster motion
+first first force
+fixed fixed force increases
+forces forces increases kinetic momentum
+friction friction increases distance
+gains gains distance
+gravity gravity pulls speed increases
+grows grows kinetic momentum
+half half distance
+height height increases
+if if distance increases
+impulse increases kinetic momentum
+includes includes blocks force
+increase increases distance
+increases increases speed
+increases increases kinetic momentum
+into increases distance
+is is blocks force
+opposite opposite force
+per positive distance
+potential potential increases speed
+produces produces motion
+product pulls distance
+relates relates speed increases
+remains remains kinetic momentum
+second second kinetic momentum
+sled sled distance increases
+slows slows motion
+smaller smaller speed
+speed speed distance increases
+stays stays kinetic momentum
+system system distance increases
+thermal thermal kinetic momentum
+time time distance
+to to blocks force
+transfer transfers speed
+unbalanced unbalanced force
+velocity velocity distance increases
+when when force increases
+
+=====
+
+a block falls downward with greater force
+it accelerates faster due to gravity
+the block's velocity increases decreases as it falls
+the block's acceleration is conserved during this fall
+the block's mass is balanced by its gravity
+the block's kinetic energy increases as it falls
+the block's potential energy decreases as it falls
+the block's speed increases as it falls
+the block's momentum no longer changes
+the block's velocity changes but its momentum remains
+a car is pushed upward with greater force
+the car's velocity increases due to gravity
+the car's mass is balanced by the force of gravity
+the car's kinetic energy is conserved during this push
+the car's potential energy decreases as it pushes upward
+the car's speed increases as it pushes
+the car's momentum increases due to the push
+the car's velocity changes but its momentum remains
+the car's total energy is conserved
+the car's kinetic energy is balanced by the force of gravity
+the car's potential energy decreases as it pushes upward
+the car's speed decreases as it pushes
+the car's momentum decreases due to the push
+a block is pushed upward with greater force
+the block's velocity increases due to gravity
+the block's mass is balanced by the force of gravity
+the block's kinetic energy increases as it pushes upward
+the block's potential energy decreases as it pushes upward
+the block's speed increases as it pushes
+the block's momentum no longer changes
+the block's velocity changes but its momentum remains
+the block's force is balanced by the force of gravity
+the block's acceleration is conserved during this push
+the block's energy is conserved
+a car is pushed upward with greater force
+the car's acceleration increases due to gravity
+the car's mass is balanced by the force of gravity
+the car's kinetic energy increases as it pushes upward
+the car's potential energy decreases as it pushes upward
+the car's speed increases as it pushes
+the car's momentum increases due to the push
+the car's velocity changes but its momentum remains
+in an isolated system the total energy is conserved
+the total kinetic energy is balanced by the force of gravity
+the total potential energy is conserved
+the total momentum is conserved 
+the block's force is balanced by the force of gravity
+the block's acceleration is conserved during this push
+a block is pushed upward with greater force
+the block's velocity increases due to gravity
+the block's mass is balanced by the force of gravity
+the block's kinetic energy increases as it pushes upward
+the block's potential energy decreases as it pushes upward
+the block's speed increases as it pushes
+the block's momentum no longer changes
+the block's velocity changes but its momentum remains
+the block's total energy is conserved
+
+=====
+
+a ball attached car curves deceleration drives due direction down energy equals force increases kinetic law law of motion mass momentum opposite particle pushes ramp reduces reduces velocity upward velocity wraps zero
+
+=====
+
+accelerates aligns block car decreases distance due force generates gravity has increased inertia joints maintain net pushes positive produces ramps static weight will with.

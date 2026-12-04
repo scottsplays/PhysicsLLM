@@ -1,0 +1,14 @@
+# Look of the tutor app (Streamlit theme). Colors match the presentation deck.
+[theme]
+base = "light"
+primaryColor = "#E07A2F"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6F9"
+textColor = "#1F2A44"
+linkColor = "#C4621B"
+borderColor = "#E3E7EE"
+baseRadius = "0.6rem"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"

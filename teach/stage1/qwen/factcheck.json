@@ -1,0 +1,9 @@
+{
+ "checked": 2,
+ "false": 1,
+ "error_rate": 0.5,
+ "false_sentences": [
+  "acceleration describes speed increase"
+ ],
+ "error": ""
+}

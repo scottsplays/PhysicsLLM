@@ -1,0 +1,2 @@
+acceleration describes speed increase
+impulse changes momentum

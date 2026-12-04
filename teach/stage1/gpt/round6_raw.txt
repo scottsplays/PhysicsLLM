@@ -1,0 +1,318 @@
+force causes acceleration when net force is unbalanced
+balanced forces on a block produce zero acceleration
+an object with greater mass has more inertia
+a greater net force causes greater acceleration
+for the same force larger mass means less acceleration
+for the same mass greater force means greater acceleration
+balanced force means force on one side equals force on the opposite side
+if forces balance velocity stays constant
+if net force is zero acceleration is zero
+a car accelerates when engine force is greater than friction
+friction opposes motion and decreases acceleration
+gravity pulls a ball downward and causes acceleration
+a block on a floor stays at rest with balanced force
+an unbalanced force changes speed or direction
+mass measures inertia and resists change in motion
+more mass means less acceleration for the same force
+less mass means greater acceleration for the same force
+force equals mass times acceleration
+newton law describes how force and acceleration are related
+with zero net force motion remains constant
+a sled on a ramp accelerates downward by gravity
+friction on the sled reduces the net force
+the net force on a cart equals the total force minus friction
+balanced forces can act on a moving object
+the object moves at constant velocity when forces balance
+unbalanced forces increase or decrease speed
+a push on a box can produce acceleration
+two equal opposite forces balance
+force on one side and force on the other side can balance
+when force is unbalanced acceleration is not zero
+greater inertia means smaller acceleration
+a heavy block needs more force for the same acceleration
+the law describes motion with force mass and acceleration
+force can change velocity by changing speed
+force can change velocity by changing direction
+a ramp can increase acceleration by gravity
+friction on a floor can balance a pull
+a newton is a unit of force
+one newton can produce acceleration in a small mass
+a small mass accelerates more than a larger mass
+the same net force on two objects gives different acceleration
+mass stays constant while acceleration changes
+force and acceleration point in the same direction
+friction and motion point in opposite direction
+gravity and weight act downward on a block
+the net force on the sled is downward
+balanced force keeps a ball moving with constant speed
+an unbalanced force can make a ball slow
+an unbalanced force can make a ball faster
+the first law describes inertia
+the second law relates force mass and acceleration
+the third law describes equal and opposite force
+two block on a floor can balance
+a cart moves faster when force increases
+a cart moves slower when friction increases
+a larger force produces greater acceleration on the same object
+a greater mass produces less acceleration with the same force
+balanced force does not change motion
+net force determines acceleration
+inertia means an object stays in motion or at rest
+force changes motion when forces do not balance
+
+=====
+
+speed is distance divided by time
+speed is measured in meters per second
+distance is measured in meters
+time is measured in seconds
+acceleration is change in speed per second
+acceleration is measured in meters per second squared
+a car can increase speed during time
+a sled can decrease speed during time
+speed changes when net force acts
+balanced force does not change speed
+unbalanced force causes acceleration
+acceleration depends on net force and mass
+greater force increases acceleration
+greater mass decreases acceleration
+distance can be greater than displacement
+displacement describes change in position along a direction
+displacement includes direction
+distance does not include direction
+a block moves along a track
+the block travels a distance in time
+the block has displacement on the track
+average speed is distance divided by time
+time on the floor does not change speed
+a ball falls downward and speed increases
+gravity causes downward acceleration
+during fall acceleration stays constant
+a sled on a ramp gains speed
+friction opposes motion and decreases speed
+a car at constant speed has zero acceleration
+zero acceleration means speed stays constant
+speed can remain constant during a turn
+direction changes when displacement changes
+time is measured in second or seconds
+distance and displacement can be equal
+distance can be larger than displacement
+speed is a scalar quantity
+acceleration has direction
+a force can change direction and speed
+more time can mean greater distance
+less time can mean greater speed
+a cart moves faster when acceleration is greater
+mass and force relate by acceleration
+the track can include upward and downward ramp
+upward motion slows when gravity acts
+downward motion grows faster on the ramp
+a block on a floor can stay at rest
+at rest means zero speed
+a change in speed over time is acceleration
+constant speed means no change in speed
+speed on the track can increase by force
+speed on the floor can decrease by friction
+distance is measured with meters
+time is measured with seconds
+acceleration is a change in speed and direction
+displacement can be zero after a round trip
+distance can be greater than zero after a round trip
+average speed uses total distance and total time
+a larger displacement can mean a larger speed
+a smaller time can mean a greater speed
+a ball and a block can have the same speed
+a cart and a sled can have different acceleration
+
+=====
+
+momentum equals mass times velocity
+momentum is conserved when the system is isolated
+an isolated system has zero net force
+zero net force means momentum remains constant
+force times time changes momentum
+greater force during same time causes greater change
+longer time with same force causes greater change
+an unbalanced force changes momentum
+a balanced system has constant momentum
+two carts on a track can exchange momentum
+one cart slows when another cart gains momentum
+total momentum before equals total momentum after
+motion of one object can transfer momentum
+a moving ball gives momentum to a block
+a block on a floor loses momentum by friction
+friction is not in an isolated system
+without friction momentum of the system stays constant
+a car and cart can move in opposite direction
+opposite momentum can balance total momentum
+equal and opposite motion gives zero total momentum
+more mass with same speed means greater momentum
+greater speed with same mass means greater momentum
+one moving sled can stop as another moves
+when two objects interact momentum can change for each
+the total momentum of the system stays the same
+an isolated system includes only interacting object
+a force from outside changes total momentum
+inside forces change separate momentum but not total momentum
+a ball and a box can move after a push
+the push gives momentum to both objects
+a second push can make greater momentum change
+time of force acts relates to momentum change
+momentum can move from one object into another
+a fast ball has more momentum than a slow ball
+a heavy block at same speed has more momentum
+a smaller speed gives less momentum
+a larger mass gives more momentum
+after contact one object can decrease speed
+after contact another object can increase speed
+total momentum before contact equals total momentum after contact
+momentum in one direction can be positive
+momentum in opposite direction can be negative
+two equal opposite momenta give zero total
+a system of two carts can remain balanced in momentum
+if one cart increases momentum another decreases momentum
+the sum of all momenta in the system stays constant
+a net force on the system causes momentum change
+zero net force means no change in total momentum
+a sled on a track can exchange momentum with a ball
+the ball slows as the sled grows faster
+a car on floor loses momentum by friction
+a block on ramp changes momentum by gravity
+gravity acts as a force on a falling ball
+a falling ball gains momentum downward
+the total momentum of an isolated system is conserved
+momentum conservation describes motion in collisions
+momentum conservation also describes motion in pushes
+when one object stops another may move faster
+the system momentum before and after remains equal
+inside forces do not change total system momentum
+an isolated cart system can have changing object momentum
+but total momentum of the system remains constant
+
+=====
+
+work is force times distance
+work transfers energy into or out of a system
+force along displacement produces positive work
+force opposite displacement produces negative work
+a greater force produces greater work
+a greater distance produces greater work
+work changes kinetic energy
+net work equals change in kinetic energy
+kinetic energy equals one half mass times speed squared
+speed doubles kinetic energy increases four times
+more speed means more kinetic energy
+less speed means less kinetic energy
+mass greater means kinetic energy greater
+a moving object has kinetic energy
+a block at rest has zero kinetic energy
+work by friction decreases kinetic energy
+friction transfers mechanical energy into thermal energy
+gravity does work on a falling ball
+gravity pulls downward during a fall
+during a fall speed increases
+during a fall kinetic energy increases
+during a fall height decreases
+gravitational potential energy depends on height
+gravitational potential energy increases with height
+greater height means greater gravitational potential energy
+lower height means less gravitational potential energy
+gains height means gains gravitational potential energy
+loses height means loses gravitational potential energy
+a raised box has potential energy
+a box on the floor has less potential energy
+a system on a higher ramp has more potential energy
+motion on a ramp changes potential energy into kinetic energy
+when height decreases speed increases
+when speed increases height decreases
+if friction is small mechanical energy stays constant
+mechanical energy equals kinetic energy plus potential energy
+in an isolated system mechanical energy remains constant
+energy changes form but total energy stays constant
+gravitational potential energy can become kinetic energy
+kinetic energy can become gravitational potential energy
+a sled on a ramp speeds up as height decreases
+a ball falls faster as height decreases
+work on a sled can increase height
+work against gravity increases potential energy
+gravity and speed relate through energy changes
+the higher ball has more potential energy
+the lower ball has less potential energy
+the moving car has kinetic energy
+the stopped car has zero kinetic energy
+work can increase speed
+work can increase height
+a force on a box can do work
+force times distance means work
+energy measured in joules stays conserved
+joules measure work and energy
+the total energy of an isolated system stays constant
+height and speed trade mechanical energy
+a track can change height and speed
+when the ball goes down kinetic energy grows
+when the ball goes up potential energy grows
+
+=====
+
+gravity pulls a ball downward
+gravity pulls a block downward
+gravity causes weight on a ball
+gravity causes weight on a block
+weight is a force of gravity
+weight on a box changes with gravity
+a ball on a floor has weight
+a car on a track has weight
+a sled on a ramp has weight
+gravity along a ramp causes motion
+gravity along a ramp causes acceleration
+a block on a ramp gains speed
+a sled on a ramp gains speed
+friction opposes motion on a floor
+friction opposes motion on a track
+friction slows a car on a floor
+friction slows a sled on a track
+friction causes thermal energy
+work against friction produces thermal energy
+a moving block transfers mechanical energy
+some mechanical energy becomes thermal energy
+the thermal energy of a block increases
+the thermal energy of a sled increases
+a rough floor causes greater friction
+a smooth floor causes less friction
+greater friction means greater thermal energy
+less friction means less thermal energy
+a heavy block has greater weight
+a lighter box has less weight
+weight depends on gravity
+weight increases when gravity increases
+weight decreases when gravity decreases
+a ball on a ramp has gravitational potential
+when a ball falls potential decreases
+when a ball falls kinetic increases
+gravity changes potential into kinetic
+friction decreases kinetic during motion
+friction increases thermal during motion
+a car on a floor slows by friction
+a cart on a floor slows by friction
+a sled on a floor slows by friction
+a block on a floor remains at rest
+a block moves when forces are unbalanced
+gravity acts on every object
+friction acts along the floor
+friction acts opposite motion
+a ball on a track feels gravity
+a box on a track feels gravity
+a cart on a ramp feels gravity
+a sled on a ramp feels gravity
+a block on a ramp has acceleration
+a car on a ramp has acceleration
+gravity and friction both act on a sled
+gravity and friction change motion
+friction can reduce speed
+friction can stop a cart
+thermal energy grows with friction
+thermal energy remains in the system
+weight is measured in newtons
+gravity and weight are related
+a larger mass means greater weight
+a smaller mass means less weight

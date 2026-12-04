@@ -1,0 +1,467 @@
+force causes acceleration
+more force increases acceleration
+greater mass decreases acceleration
+balanced forces means zero net force
+zero net force means zero acceleration
+an unbalanced force changes velocity
+a force on an object causes acceleration
+mass relates to inertia
+greater mass means greater inertia
+inertia describes resistance to change
+the net force is the product of mass and acceleration
+force equals mass times acceleration
+a constant force produces constant acceleration
+if force increases acceleration increases
+if mass increases acceleration decreases
+balanced forces do not change motion
+unbalanced forces produce motion changes
+a box on a floor has balanced forces
+gravity pulls downward on a ball
+the floor force balances gravity
+a sled on a track can have zero net force
+zero net force means constant velocity
+force is measured in newtons
+mass is measured in kilograms
+acceleration is measured in meters per second squared
+more force on the same mass gives greater acceleration
+the same force on larger mass gives smaller acceleration
+a car with less mass can accelerate more
+a block with more mass accelerates less
+force acts in the direction of acceleration
+opposite forces can balance
+equal and opposite forces are balanced
+the total force on a system can be zero
+when forces are balanced velocity stays constant
+when forces are unbalanced velocity changes
+mass remains constant during motion
+acceleration depends on net force
+acceleration depends on mass
+the law of motion relates force mass and acceleration
+a greater net force produces greater acceleration
+a smaller net force produces smaller acceleration
+an object with more inertia resists change
+friction can balance a pull
+friction opposes motion
+a push on a box can cause acceleration
+a pull on a sled can cause acceleration
+if forces balance the object stays at rest
+if forces balance the object stays at constant velocity
+unbalanced forces can increase speed
+unbalanced forces can decrease speed
+a net force to the right causes rightward acceleration
+a net force downward causes downward acceleration
+a bigger mass needs more force for the same acceleration
+a smaller mass needs less force for the same acceleration
+force and acceleration point in the same direction
+balanced force means no change in velocity
+net force zero means acceleration zero
+newtons second law relates force mass and acceleration
+a constant mass and greater force gives greater acceleration
+a constant force and greater mass gives smaller acceleration
+the force on a cart can be balanced by friction
+the force on a ball can be unbalanced by gravity
+
+=====
+
+speed is distance divided by time
+velocity is displacement divided by time
+acceleration is change in velocity divided by time
+distance is measured in meters
+time is measured in seconds
+speed and velocity are not the same
+velocity includes direction
+speed does not include direction
+displacement has direction
+distance does not include direction
+a ball on a track has speed and velocity
+a sled on a ramp can change velocity
+if speed stays constant acceleration is zero
+if velocity stays constant acceleration is zero
+a change in direction means acceleration
+a change in speed means acceleration
+distance can grow while displacement stays smaller
+displacement can be zero when the object returns
+average speed is total distance divided by total time
+average velocity is total displacement divided by total time
+meters per second is a unit of speed
+meters per second is a unit of velocity
+meters per second squared is a unit of acceleration
+a car can have greater speed with greater distance in less time
+an object can move with constant speed and changing velocity
+a ball falls with acceleration
+gravity causes downward acceleration
+velocity can be positive or negative
+displacement can be positive or negative
+speed is always positive
+time is measured in seconds
+distance and displacement are different
+speed depends on distance and time
+velocity depends on displacement and time
+acceleration depends on velocity and time
+a cart on a track can slow with negative acceleration
+a block on a ramp can gain speed
+greater distance in the same time means greater speed
+same distance in less time means greater speed
+greater displacement in the same time means greater velocity
+zero displacement in some time means zero average velocity
+zero change in speed in some time means zero acceleration
+speed is a scalar
+velocity is a vector
+acceleration is a vector
+the unit of distance is meters
+the unit of time is seconds
+the unit of speed is meters per second
+the unit of velocity is meters per second
+the unit of acceleration is meters per second squared
+a sled can have constant speed on a flat track
+a car can accelerate on a ramp
+an object can move with zero velocity at one time
+an object can have nonzero acceleration at zero velocity
+distance grows with motion
+displacement depends on direction of motion
+speed describes how fast motion is
+velocity describes how fast and in what direction motion is
+acceleration describes how velocity changes
+a ball on a floor can slow due to friction
+
+=====
+
+in an isolated system total momentum stays constant
+momentum is mass times velocity
+impulse equals force times time
+impulse causes change in momentum
+a larger force on one second produces greater impulse
+a longer time with the same force produces greater impulse
+an unbalanced force changes momentum
+if net force is zero momentum remains constant
+the total momentum of the system is conserved
+one object loses momentum while another gains momentum
+during a collision total momentum is conserved
+when forces are equal and opposite total momentum stays constant
+a ball and box can exchange momentum
+the momentum of the first object decreases
+the momentum of the second object increases
+the total of the two momenta is constant
+a force during a short time gives an impulse
+a force during a longer time gives a larger impulse
+the change in momentum equals impulse
+impulse is measured in newton seconds
+momentum is measured in kilograms meters per second
+in a system on a track total momentum stays the same
+if friction is zero the system is isolated
+a sled and block can conserve total momentum
+one object with greater mass can have greater momentum
+one object with greater speed can have greater momentum
+a force causes acceleration and changes momentum
+zero net force means zero change in momentum
+the system is isolated when no outside force acts
+the total momentum before equals the total momentum after
+a collision changes each object momentum
+a collision does not change total momentum in a system
+the total momentum can include positive and negative momentum
+opposite momentum can balance in a system
+one object can gain momentum as another loses momentum
+an impulse can increase velocity
+an impulse can decrease velocity
+the momentum change depends on force and time
+greater force produces greater momentum change
+greater time produces greater momentum change
+a constant force gives constant acceleration during the time
+a force in one direction produces momentum in that direction
+opposite force produces opposite impulse
+the system remains balanced when total momentum is constant
+a cart and ball can form an isolated system
+the cart can lose momentum
+the ball can gain momentum
+the sum of momenta before the collision equals after
+the sum of momenta in an isolated system stays constant
+work changes energy but impulse changes momentum
+kinetic energy can change during a collision
+momentum conservation does not depend on friction inside the system
+a system with zero outside force conserves momentum
+the impulse on one object equals the opposite impulse on the other
+equal and opposite impulses produce equal and opposite momentum changes
+the total momentum of the system remains constant during interaction
+a short large force can equal a longer smaller force
+both can produce the same impulse
+the same impulse can produce the same momentum change
+an object with zero velocity can gain momentum by impulse
+an isolated box system can conserve momentum during a collision
+a force on a ramp can change momentum but not total system momentum
+
+=====
+
+work equals force times distance
+
+work is measured in joules
+
+force along displacement produces work
+
+force opposite displacement causes negative work
+
+zero force means zero work
+
+greater force produces greater work
+
+greater distance produces greater work
+
+work can change kinetic energy
+
+work can change potential energy
+
+work transfers energy into motion
+
+kinetic energy depends on mass
+
+kinetic energy depends on speed squared
+
+greater speed gives greater kinetic energy
+
+greater mass gives greater kinetic energy
+
+a faster ball has greater kinetic energy
+
+a heavier block has greater kinetic energy
+
+gravitational potential energy depends on height
+
+gravitational potential energy depends on mass
+
+greater height gives greater potential energy
+
+a higher box has greater potential energy
+
+a higher ball has greater potential energy
+
+falling decreases gravitational potential energy
+
+falling increases kinetic energy
+
+as height decreases speed increases
+
+as height decreases kinetic energy increases
+
+at top potential energy is greater
+
+at bottom kinetic energy is greater
+
+on a ramp potential energy decreases
+
+on a ramp kinetic energy increases
+
+if friction is zero energy stays constant
+
+the system is isolated energy stays constant
+
+mechanical energy remains constant when friction is zero
+
+potential energy converts into kinetic energy
+
+kinetic energy converts into potential energy
+
+work by gravity changes energy
+
+gravity does positive work during fall
+
+gravity does negative work during rise
+
+friction decreases mechanical energy
+
+friction transfers energy into thermal
+
+work by friction changes mechanical energy
+
+the total energy of the system stays constant
+
+energy is conserved in an isolated system
+
+mass and height relate potential energy
+
+mass and speed relate kinetic energy
+
+a cart on a ramp gains speed
+
+a sled on a ramp loses height
+
+losing height means losing potential energy
+
+gaining height means gaining potential energy
+
+speed increases when potential energy decreases
+
+height decreases when kinetic energy increases
+
+work equals change in mechanical energy
+
+the change in kinetic energy equals work
+
+the change in potential energy depends on height
+
+gravitational force pulls down a ball
+
+gravity causes a ball to fall
+
+a ball at greater height stores more energy
+
+a block at greater height stores more energy
+
+a moving car has kinetic energy
+
+a still box has zero kinetic energy
+
+work can produce a change in speed
+
+work can produce a change in height
+
+=====
+
+gravity acts on a ball
+gravity pulls a block downward
+weight is the force of gravity on an object
+weight depends on gravity
+a box on a floor has weight no maybe can't use has. remove. Need 60 lines, all valid.
+
+Let's write carefully with exact vocab only.
+
+gravity acts on a ball
+gravity pulls a block downward
+weight is the force of gravity on an object
+weight depends on gravity
+gravity acts on a box
+gravity acts on a car
+gravity acts on a cart
+gravity acts on a sled
+gravity pulls an object downward
+gravity causes a ball to fall no to not vocab. remove.
+a ball falls downward
+a block falls downward
+a box falls downward
+a sled falls downward
+gravity makes a cart fall no makes not vocab. remove.
+a cart falls on a ramp
+a ball falls on a ramp
+a block falls on a ramp
+weight is measured in newtons
+force equals mass times acceleration no mass not vocab? mass yes. acceleration yes. times yes. good.
+weight is a force
+gravity makes motion downward no makes not vocab. remove.
+weight changes when gravity changes
+gravity is a force
+a ball on a floor stays on the floor
+friction acts on a ball
+friction acts on a block
+friction acts on a box
+friction acts on a car
+friction acts on a cart
+friction acts on a sled
+friction opposes motion
+friction slows a ball
+friction slows a block
+friction slows a box
+friction slows a car
+friction slows a cart
+friction slows a sled
+friction causes thermal energy
+friction transfers mechanical energy
+mechanical energy decreases when friction acts
+thermal energy increases when friction acts
+friction converts mechanical energy into thermal energy
+a rough floor increases friction
+a smooth floor decreases friction
+a ramp increases speed downward
+gravity causes faster speed on a ramp
+a steeper ramp increases acceleration
+a ball on a ramp gains speed
+a block on a ramp gains speed
+a cart on a ramp gains speed
+a sled on a ramp gains speed
+a track can include friction
+friction on a track slows a cart
+gravity and friction act on a sled
+weight and friction are forces
+gravity and weight relate no relate not vocab. remove.
+gravity and weight are connected no connected not vocab. remove.
+a box on a floor has friction
+a cart on a floor has friction
+a sled on a floor has friction
+friction can change motion
+weight can change with gravity
+gravity remains constant on a floor
+a ball on a track slows by friction no by not vocab. remove.
+a cart on a track slows by friction no by not vocab. remove.
+thermal energy stays in the system
+friction transfers energy into thermal energy
+gravity pulls on a sled on a ramp
+weight pulls on a box on a floor
+a block on a floor has friction and weight no has. remove.
+
+Need 60 valid lines. Need count current valid maybe 54? Let's count and fix invalids. I'll produce exactly 60 clean lines from scratch, all valid and countable. Need avoid "has", "makes", "due", "with" yes with vocab. "can" yes.
+
+Let's craft 60 with counts simple.
+
+1 gravity acts on a ball
+2 gravity pulls a block downward
+3 weight is the force of gravity on an object
+4 weight depends on gravity
+5 gravity acts on a box
+6 gravity acts on a car
+7 gravity acts on a cart
+8 gravity acts on a sled
+9 gravity pulls an object downward
+10 a ball falls downward
+11 a block falls downward
+12 a box falls downward
+13 a sled falls downward
+14 a cart falls on a ramp
+15 a ball falls on a ramp
+16 a block falls on a ramp
+17 weight is measured in newtons
+18 weight is a force
+19 force equals mass times acceleration
+20 weight changes when gravity changes
+21 gravity is a force
+22 friction acts on a ball
+23 friction acts on a block
+24 friction acts on a box
+25 friction acts on a car
+26 friction acts on a cart
+27 friction acts on a sled
+28 friction opposes motion
+29 friction slows a ball
+30 friction slows a block
+31 friction slows a box
+32 friction slows a car
+33 friction slows a cart
+34 friction slows a sled
+35 friction causes thermal energy
+36 friction transfers mechanical energy
+37 mechanical energy decreases when friction acts
+38 thermal energy increases when friction acts
+39 friction converts mechanical energy into thermal energy
+40 a rough floor increases friction
+41 a smooth floor decreases friction
+42 a ramp increases speed downward
+43 gravity causes faster speed on a ramp
+44 a steeper ramp increases acceleration
+45 a ball on a ramp gains speed
+46 a block on a ramp gains speed
+47 a cart on a ramp gains speed
+48 a sled on a ramp gains speed
+49 a track can include friction
+50 friction on a track slows a cart
+51 gravity and friction act on a sled
+52 weight and friction are forces
+53 gravity remains constant on a floor
+54 friction can change motion
+55 weight can change with gravity
+56 thermal energy stays in the system
+57 friction transfers energy into thermal energy
+58 gravity pulls on a sled on a ramp
+59 weight pulls on a box on a floor
+60 a ball on a floor stays balanced
+
+Need check every word vocab. "on" yes. "a" yes. "object" yes. "measured" yes. "in" yes. "mass" yes. Great. Line 60 balanced maybe physics okay? A ball on a floor stays balanced is odd but okay? Better "a ball on a floor stays on the floor" uses the. all vocab. Let's use that instead. Count words: a1 ball2 on3 a4 floor5 stays6 on7 the8 floor9. Good.
+
+Need line 3: weight is the force of gravity on an object. Correct enough.
+
+Let's ensure no punctuation. Done.

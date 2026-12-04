@@ -1,0 +1,351 @@
+the force of gravity pulls objects towards the center of the earth
+an unbalanced force on an object causes it to change direction
+a force applied to an object changes its motion
+the net force is the vector sum of all forces acting on an object
+mass is a measure of an object's resistance to changes in its motion
+when an object is moving the net force is the difference between the forces acting on it
+friction reduces the motion of an object
+an object at rest will remain at rest unless a force is applied to it
+the force of friction opposes motion
+an unbalanced force on an object changes its velocity
+a force applied to an object changes its acceleration
+the motion of an object is determined by the net force acting on it
+the force of gravity is a force that attracts objects with mass towards each other
+the acceleration of an object is determined by the net force acting on it
+an object in motion changes its motion when a force is applied to it
+the net force is greater than or equal to the force required to change the object's motion
+an object at rest will remain at rest unless an external force is applied
+the force of gravity increases the potential energy of an object
+an object falls under the influence of gravity until it hits the ground
+the force of friction opposes the motion of an object on a surface
+an object with more mass is more resistant to changes in its motion
+the force of gravity pulls an object towards the center of the earth
+a force applied to an object increases its acceleration
+an object will accelerate until it reaches a constant velocity
+the net force is the vector sum of all forces acting on an object
+an object at rest will remain at rest unless a net force is applied to it
+an object in motion changes its motion when a force is applied to it
+the force of friction opposes motion on a surface
+an unbalanced force on an object causes it to accelerate
+an object's mass determines the force required to change its motion
+the force of gravity decreases the potential energy of an object
+an object falls under the influence of gravity unless a force is applied to it
+an object will accelerate until it reaches a constant velocity
+the force of friction increases the kinetic energy of an object
+
+=====
+
+box with friction slows the block
+a block on the floor moves faster when gravity pulls it down
+the car increases its speed when the force is upward
+work is measured in newtons
+the ball gains kinetic energy as it falls
+if the mass is doubled the weight doubles
+an unbalanced force changes the direction of the car
+a larger block increases the force on the sled
+total energy is conserved when the block is on the ramp
+if the mass is doubled the acceleration becomes greater
+the sled on the ramp slows down when friction decreases
+a box with more mass falls faster
+when the block moves with constant velocity the force is zero
+a lighter block loses kinetic energy as it falls
+the weight of the car is measured in newtons
+on a track with zero friction the acceleration is zero
+the block with more mass gains kinetic energy as it falls
+the time it takes for the block to fall is measured in seconds
+the displacement of the sled is measured in meters
+a block with constant velocity is moving in a straight line
+the displacement of the car is measured in meters
+the block on the floor is moving with constant velocity
+the speed of the car is measured in kilometers per hour
+a box with more mass and a box with less mass fall with equal acceleration
+when the force is upward the block gains kinetic energy
+the work by friction on the sled is negative
+time is measured in seconds
+the displacement of the sled is measured in meters
+a block with constant velocity is moving in a straight line
+the block with more mass increases its acceleration
+on a track with zero friction the acceleration is zero
+the time it takes for the block to fall is measured in seconds
+the displacement of the car is measured in meters
+the block with more mass gains kinetic energy as it falls
+the block on the floor is moving with constant velocity
+a block with constant velocity is moving in a straight line
+the acceleration of the block is measured in meters per second squared
+the displacement of the sled is measured in meters
+a block with more mass loses kinetic energy as it falls
+the speed of the car is measured in kilometers per hour
+the block on the ramp slows down when friction decreases
+the velocity of the block is measured in meters per second
+the displacement of the car is measured in meters
+a box with more mass and a box with less mass fall with equal distance
+the block on the floor is moving with constant velocity
+the displacement of the car is measured in meters
+the block with more mass increases its acceleration
+the block on the ramp slows down when friction increases
+a block with constant velocity is moving in a straight line
+the time it takes for the block to fall is measured in seconds
+the displacement of the sled is measured in meters
+the block with more mass gains kinetic energy as it falls
+on a track with zero friction the acceleration is zero
+the block with more mass gains kinetic energy as it falls
+the acceleration of the block is measured in meters per second squared
+the displacement of the sled is measured in meters
+the block on the floor is moving with constant velocity
+a block with more mass loses kinetic energy as it falls
+the block on the ramp slows down when friction increases
+the block with constant velocity is moving in a straight line
+the acceleration of the block is measured in meters per second squared
+the displacement of the car is measured in meters
+the block with more mass gains kinetic energy as it falls
+the block on the floor is moving with constant velocity
+the displacement of the sled is measured in meters
+the block with constant velocity is moving in a straight line
+the block with more mass increases its acceleration
+
+=====
+
+The block of the box slides down the ramp at a speed of four meters per second when gravity pulls an object downward.
+the block of the box gains momentum when friction opposes the motion.
+a change in the direction of the block's momentum results in a change in the block's velocity.
+the block's velocity is measured in meters squared per second.
+when the net force of friction is zero the block comes to rest.
+the block's mass increases when the box is dropped.
+the block's velocity is affected by the force applied to it.
+the block's momentum is conserved when the block is isolated from external forces.
+a larger block causes the same block to move faster when the same force is applied.
+the block's acceleration is greater when the force is greater.
+the block's velocity depends on the force applied to it.
+the block's momentum depends on the mass and velocity of the block.
+the block's acceleration is affected by the force applied to it.
+the block's energy is converted into kinetic energy when an object falls.
+the block's potential energy decreases when the weight is reduced.
+an increase in the block's mass results in an increase in the force of the block.
+the block's velocity is greater when the force is greater and the mass is less.
+the block's momentum is conserved in an isolated system.
+the block's kinetic energy is converted into thermal energy when friction is present.
+the block's force of friction decreases when the block's velocity increases.
+the block's acceleration is greater when the force is greater and the object is heavier.
+when an object rolls down a ramp the force of friction opposes its motion.
+the block's potential energy is converted into kinetic energy when the block falls.
+the block's inertia determines its response to a change in its velocity.
+the block's energy is conserved in a closed system.
+the block's velocity is affected by the force applied to it.
+an object's momentum is conserved in an isolated system.
+the block's potential energy is converted into kinetic energy when the force is removed.
+a change in the block's velocity opposes a change in the block's momentum.
+the block's energy is conserved in a closed system.
+the block's force of friction opposes the motion of the block.
+the block's velocity depends on the force applied to it.
+the block's kinetic energy is greater when the force is greater and the velocity is faster.
+an object of greater mass has greater kinetic energy.
+the block's potential energy decreases when the block falls.
+an increase in the block's velocity results in a decrease in its potential energy.
+the block's momentum is affected by the force applied to it.
+the block's force of friction decreases when the velocity increases.
+the block's acceleration depends on the force applied to it.
+the block's energy is conserved in an isolated system.
+an object of greater mass has greater kinetic energy.
+the block's potential energy is greater when the block falls.
+when an object falls the block's energy is converted into thermal energy.
+an increase in the block's mass means greater kinetic energy.
+the block's velocity is greater when the force is greater and the mass is more.
+the block's energy is conserved in a closed system.
+an object of greater mass has greater potential energy.
+the block's momentum is conserved when the block is isolated from external forces.
+the block's velocity is affected by the force applied to it.
+the block's force of friction opposes the motion of the block.
+the block's kinetic energy is greater when the force is greater and the velocity is faster.
+the block's potential energy is greater when the block falls.
+an object of greater mass has greater kinetic energy.
+the block's force of friction increases when the block's velocity increases.
+the block's acceleration is greater when the force is greater and the mass is more.
+the block's momentum is conserved in an isolated system.
+the block's velocity is affected by the force applied to it.
+an object of greater mass has greater potential energy.
+the block's energy is converted into thermal energy when friction is present.
+the block's force of friction decreases when the velocity increases.
+the block's velocity depends on the force applied to it.
+the block's kinetic energy is greater when the force is greater and the velocity is faster.
+the block's potential energy decreases when the block falls.
+the block's momentum is conserved when the block is isolated from external forces.
+an object of greater mass has greater kinetic energy.
+the block's force of friction increases when the block's velocity increases.
+the block's energy is conserved in a closed system.
+an object of greater mass has greater potential energy.
+the block's velocity is affected by the force applied to it.
+the block's kinetic energy is greater when the force is greater and the velocity is faster.
+the block's force of friction decreases when the velocity increases.
+the block's momentum is conserved in an isolated system.
+an object's momentum is conserved in an isolated system.
+the block's velocity is affected by the force applied to it.
+the block's kinetic energy is greater when the force is greater and the velocity is faster.
+the block's potential energy is greater when the block falls.
+an object of greater mass has greater potential energy.
+the block's momentum is conserved when the block is isolated from external forces.
+the block's velocity is affected by the force applied to it.
+the block's force of friction increases when the velocity increases.
+the block's kinetic energy is greater when the force is greater and the velocity is faster.
+an object of greater mass has greater kinetic energy.
+
+=====
+
+work increases when force is applied slowly
+kinetic energy is zero when speed is zero
+gravitational potential energy increases when mass increases
+height is measured by altitude
+kinetic energy is conserved in an isolated system
+a force of two objects cannot be cancelled
+work is done on an object by friction
+kinetic energy decreases when speed increases
+gravity is a force that opposes motion
+a decrease in gravitational potential energy means an increase in kinetic energy
+height is measured in meters
+a force of equal magnitude produces equal work
+a decrease in kinetic energy means a decrease in velocity
+gravitational force is necessary to keep an object in orbit
+a force of two objects with equal mass and velocity cannot be cancelled
+an increase in gravitational potential energy means an increase in height
+an object's velocity increases when its potential energy decreases
+a decrease in gravitational potential energy means a decrease in kinetic energy
+a change in velocity produces a change in kinetic energy
+when an object is in free fall the gravitational potential energy is zero
+work is done by friction when an object is moving
+a force of equal magnitude produces an equal change in momentum
+the energy of an object is given by the sum of its kinetic and potential energy
+a change in the height of an object means a change in its kinetic energy
+if an object falls through a certain distance its potential energy increases
+an object's velocity increases when it gains kinetic energy
+an object's potential energy is converted to kinetic energy when it moves upward
+an increase in kinetic energy means an increase in speed
+a force of equal magnitude produces an equal change in kinetic energy
+a change in velocity produces a change in kinetic energy
+a decrease in gravitational potential energy means a decrease in kinetic energy
+gravitational force can be cancelled by a force of equal magnitude
+a decrease in gravitational potential energy means a decrease in kinetic energy
+an object's potential energy is converted to kinetic energy when it moves downward
+a decrease in kinetic energy means a decrease in velocity
+an object's velocity increases when its potential energy decreases
+work is done by friction when an object is moving
+kinetic energy is conserved in a closed system
+a decrease in gravitational potential energy means an increase in kinetic energy
+a decrease in potential energy means an increase in kinetic energy
+an object's potential energy is converted to kinetic energy when it moves upward
+a decrease in kinetic energy means a decrease in velocity
+the force required to accelerate an object is its mass times its acceleration
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves downward
+gravity is a force that opposes motion
+the energy of an object is given by the sum of its kinetic and potential energy
+an object's potential energy is converted to kinetic energy when it moves upward
+work is done by friction when an object is moving
+an object's velocity increases when its potential energy decreases
+an increase in kinetic energy means an increase in speed
+an object's velocity increases when its potential energy decreases
+a change in the height of an object means a change in its kinetic energy
+an object's potential energy is converted to kinetic energy when it moves upward
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves downward
+a force of equal magnitude produces an equal change in kinetic energy
+an object's velocity increases when its potential energy decreases
+a decrease in gravitational potential energy means an increase in kinetic energy
+an object's potential energy is converted to kinetic energy when it moves upward
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves downward
+the force required to accelerate an object is its mass times its acceleration
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves downward
+a decrease in potential energy means an increase in kinetic energy
+work is done by friction when an object is moving
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves upward
+kinetic energy is conserved in an isolated system
+an object's potential energy is converted to kinetic energy when it moves downward
+an object's velocity increases when its potential energy decreases
+a decrease in gravitational potential energy means an increase in kinetic energy
+an object's potential energy is converted to kinetic energy when it moves upward
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves downward
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves upward
+an object's velocity increases when its potential energy decreases
+an object's velocity increases when its potential energy decreases
+a decrease in gravitational potential energy means an increase in kinetic energy
+an object's potential energy is converted to kinetic energy when it moves upward
+a decrease in kinetic energy means a decrease in velocity
+an object's potential energy is converted to kinetic energy when it moves upward
+an object's velocity increases when its potential energy decreases
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves upward
+a force of equal magnitude produces an equal change in kinetic energy
+a change in velocity produces a change in kinetic energy
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves downward
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves upward
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves downward
+a force of equal magnitude produces an equal change in kinetic energy
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves upward
+an object's velocity increases when its potential energy decreases
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves upward
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves downward
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves upward
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves downward
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves upward
+an object's velocity increases when its potential energy decreases
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves upward
+an object's velocity increases when its potential energy decreases
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves upward
+an object's velocity increases when its potential energy decreases
+an object's potential energy is converted to kinetic energy when it moves downward
+
+=====
+
+a ball falls faster on the floor if the block is more massive
+a block on the floor stays at constant velocity when the ball is thrown upward
+a car on a ramp slows when friction opposes the motion
+a box on the floor has zero potential energy when it is released from rest
+a block on the floor loses kinetic energy as it rolls down the ramp
+a sled on a slope gains thermal energy as it moves down
+a cart on a track pulls upward when the weight is greater than the force
+a box on a track gains kinetic energy as it rolls down the incline
+a block on a floor has greater velocity when the weight is doubled
+a car on a ramp slows down when the force increases
+a box on a track gains thermal energy as it moves uphill
+a block on the floor has greater force when the weight is doubled
+a sled on a track pulls downward when the friction is greater
+a box on the floor gains kinetic energy as it rolls to the right
+a cart on a track pulls upward when the weight is less than the force
+a block on a slope loses kinetic energy as it rolls back up
+a car on a ramp slows when the force decreases
+a box on a track gains thermal energy as it moves down the incline
+a block on the floor loses potential energy as it falls
+a sled on a slope gains kinetic energy as it moves to the left
+a cart on a track pulls upward when the force is greater
+a box on the track gains kinetic energy as it rolls across the floor
+a block on the floor has greater acceleration when the force is doubled
+a car on a ramp slows down when the speed increases
+a box on a track has zero potential energy when it is released from rest
+a block on a slope gains thermal energy as it moves uphill
+a sled on a track pulls upward when the friction is greater
+a cart on a track pulls upward when the force is greater than the weight
+a block on the floor has greater velocity when the mass is doubled
+a car on a ramp slows down when the acceleration is greater
+a box on a track gains kinetic energy as it rolls down the incline
+a sled on a track pulls downward when the friction is greater
+a block on the floor has greater force when the mass is doubled
+a cart on a track pulls upward when the weight is greater than the force
+a box on a slope gains thermal energy as it moves uphill
+a block on the floor has zero potential energy when it is released from rest
+a sled on a track pulls upward when the friction is greater
+a car on a ramp slows down when the force is greater than the acceleration
+a box on a track gains kinetic energy as it rolls across the floor

@@ -1,0 +1,11 @@
+{
+ "checked": 40,
+ "false": 3,
+ "error_rate": 0.075,
+ "false_sentences": [
+  "the first object gains momentum",
+  "a ramp includes gravity and friction",
+  "the net force on the box is zero"
+ ],
+ "error": ""
+}

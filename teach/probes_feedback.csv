@@ -1,0 +1,35 @@
+id,kind,prefix,options,answer
+F01,fact,acceleration equals net force divided by,mass|time|speed|height,mass
+F02,fact,kinetic energy equals one half mass times speed,squared|divided|equals|time,squared
+F03,fact,work equals force times,displacement|mass|velocity|weight,displacement
+F04,fact,impulse equals change in,momentum|height|mass|energy,momentum
+F05,fact,energy is measured in,joules|newtons|meters|seconds,joules
+F06,fact,mass is measured in,kilograms|joules|newtons|meters,kilograms
+F07,fact,time is measured in,seconds|meters|joules|kilograms,seconds
+F08,fact,height is measured in,meters|seconds|newtons|kilograms,meters
+F09,fact,speed equals distance divided by,time|mass|force|height,time
+F10,fact,friction converts kinetic energy into,thermal|potential|gravitational|negative,thermal
+F11,fact,gravity pulls an object,downward|faster|along|positive,downward
+F12,fact,velocity includes,direction|height|friction|mass,direction
+F13,fact,greater mass means greater,inertia|speed|velocity|height,inertia
+F14,fact,in an isolated system total momentum is,conserved|zero|negative|half,conserved
+F15,relation,if the net force doubles the acceleration,doubles|decreases|remains|becomes,doubles
+F16,relation,if the mass doubles and the net force stays constant the acceleration becomes,half|four|greater|zero,half
+F17,relation,if the speed doubles the kinetic energy becomes,four|half|zero|negative,four
+F18,relation,if the height doubles the potential energy,doubles|decreases|remains|becomes,doubles
+F19,relation,when the net force is zero the acceleration is,zero|greater|negative|constant,zero
+F20,relation,friction on the car,opposes|increases|produces|gains,opposes
+F21,relation,when an object falls the potential energy,decreases|increases|doubles|remains,decreases
+F22,relation,when an object falls the kinetic energy,increases|decreases|remains|stays,increases
+F23,relation,positive work on the cart,increases|decreases|opposes|align,increases
+F24,relation,balanced forces produce zero net,force|mass|height|time,force
+F25,novel,the sled on the ramp slows when friction,opposes|increases|gains|doubles,opposes
+F26,novel,a box with more mass and a box with less mass fall with equal,acceleration|weight|momentum|mass,acceleration
+F27,novel,when the block moves with constant velocity the net force is,zero|positive|greater|four,zero
+F28,novel,the momentum of the cart equals the mass of the cart times,velocity|height|time|acceleration,velocity
+F29,novel,as a ball falls the ball gains,kinetic|thermal|potential|negative,kinetic
+F30,novel,the weight of the box is measured in,newtons|joules|kilograms|seconds,newtons
+F31,novel,on a track with zero friction mechanical energy,remains|decreases|increases|doubles,remains
+F32,novel,the car accelerates when an unbalanced,force|mass|height|time,force
+F33,novel,the displacement of the cart includes,direction|mass|energy|friction,direction
+F34,novel,the work by friction on the sled is,negative|positive|zero|greater,negative

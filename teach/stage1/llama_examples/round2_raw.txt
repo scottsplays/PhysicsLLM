@@ -1,0 +1,276 @@
+a force on the cart pulls the cart forward
+the force of friction on the block increases
+mass times acceleration causes force
+gravity pulls objects toward the center of the earth
+the force of an unbalanced force is directed away from the center of the earth
+a force is necessary to stop a moving object
+an object will maintain its velocity if the net force is zero
+work is done by a force on an object when it moves in the direction of the force
+the mass of an object does not affect its acceleration
+the acceleration of a force is proportional to the force and inversely proportional to the mass of the object
+if the net force is zero an object will have no acceleration
+negative force causes an object to accelerate in the opposite direction
+an object will accelerate faster when the force is greater
+an object will accelerate faster when the mass is greater
+the magnitude of the force required to accelerate an object is determined by its mass and the net force
+when an object falls it gains speed
+the force of gravity pulls the ball upward
+the force of friction on the block decreases as the block rolls
+an unbalanced force on the cart creates an acceleration
+the force of an external force is directed away from the center of the earth
+an object's mass determines its resistance to an external force
+the force of an unbalanced force can cause an object to accelerate
+an object's resistance to an external force depends on its mass
+a force is necessary to start a moving object moving
+the force of gravity on the earth pulls objects toward its center
+a force on the car increases the car's speed
+the force of friction on the block increases as the block rolls
+an object will not accelerate if the net force is zero
+a force on the cart is necessary to stop it
+the force of gravity on the earth pulls objects toward its center
+the force of friction on the block decreases as the block rolls
+an object's mass determines its resistance to an external force
+the force of an external force is proportional to the magnitude of the force and inversely proportional to the mass of the object
+an object's acceleration is proportional to the force applied and inversely proportional to its mass
+an object's speed increases as the force of an external force increases
+the force of gravity on the earth pulls objects toward its center
+an object will accelerate faster when the force is greater
+a force on the block increases as the block rolls
+the force of friction on the block decreases as the block rolls
+the force of an external force is proportional to the magnitude of the force and inversely proportional to the mass of the object
+an object's mass determines its resistance to an external force
+the force of an external force is proportional to the magnitude of the force and inversely proportional to the mass of the object
+a force is necessary to start a moving object moving
+an object will not accelerate if the net force is zero
+an object's acceleration depends on the force applied and its mass
+the force of an external force is proportional to the magnitude of the force and inversely proportional to the mass of the object
+an object's speed is determined by the force of gravity
+the force of friction on the block increases as the block rolls
+a force on the block decreases as the block rolls
+an object's mass determines its resistance to an external force
+an object's acceleration is proportional to the force applied and inversely proportional to its mass
+a force on the car increases the car's speed
+an object's speed is determined by the force of gravity
+an object's mass determines its resistance to an external force
+an object's acceleration is determined by the force applied and its mass
+the force of gravity on the earth pulls objects toward its center
+an object will accelerate faster when the force is greater
+a force on the block increases as the block rolls
+an object's mass determines its resistance to an external force
+an object's acceleration is proportional to the force applied and inversely proportional to its mass
+a force on the cart is necessary to stop it
+an object's acceleration depends on the force applied and its mass
+an object's speed increases as the force of an external force increases
+an object's mass determines its resistance to an external force
+an object's acceleration is proportional to the force applied and inversely proportional to its mass
+an object's speed is determined by the force of gravity
+a force is necessary to start a moving object moving
+a force on the block decreases as the block rolls
+an object's mass determines its resistance to an external force
+an object's acceleration is proportional to the force applied and inversely proportional to its mass
+the force of an external force is proportional to the magnitude of the force and inversely proportional to the mass of the object
+a force on the car increases the car's speed
+
+=====
+
+a velocity is the rate of change of an object's position
+the speed of the box on the floor increases as it rolls down the ramp
+couples of force push against the sled
+the momentum of the ball is greater than its mass times velocity
+work is performed as the ball falls downward
+if the mass of the car doubles the force of friction increases
+a larger distance traveled is achieved by the car
+the potential energy of the block is greater than its mass times acceleration
+when an object moves upward the displacement is greater than its initial position
+the kinetic energy of the ball increases as it gains speed
+on a fixed track the displacement of the car remains constant
+the momentum of the cart is equal to its mass times velocity
+as the ball falls the kinetic energy increases
+the friction on the block increases the displacement of the block
+when an object moves downward the displacement is less than its initial position
+the velocity of the ball is greater than its mass times acceleration
+the energy of the ball is converted from thermal to kinetic
+the force applied to the car doubles its acceleration
+the speed of the ball increases as its potential energy decreases
+the work done on the block is positive
+the direction of the displacement of the car is leftward
+the potential energy of the block is greater than its mass times time
+the mass of the car increases the acceleration of the car
+if the displacement of the car is greater than its mass times time the velocity increases
+the kinetic energy of the ball is greater than its potential energy
+when an object moves upward the displacement is less than its initial position
+the force of friction decreases as the acceleration increases
+the velocity of the ball decreases as its potential energy increases
+the force applied to the car doubles its acceleration
+the speed of the block is greater than its mass times acceleration
+the potential energy of the block increases as its mass increases
+the displacement of the car is less than its initial position
+the kinetic energy of the ball increases as its potential energy decreases
+the direction of the displacement of the car is rightward
+the force of friction decreases as the displacement increases
+the momentum of the car increases as its mass increases
+the potential energy of the block increases as its mass decreases
+the velocity of the ball is greater than its mass times time
+the force of friction decreases as the displacement increases
+the kinetic energy of the ball is greater than its potential energy
+the velocity of the block is greater than its mass times acceleration
+the displacement of the car is greater than its initial position
+the potential energy of the block is greater than its mass times time
+the force applied to the car doubles its acceleration
+the speed of the ball is greater than its mass times velocity
+the potential energy of the block increases as its mass decreases
+the momentum of the car is greater than its mass times velocity
+the displacement of the block is less than its initial position
+the velocity of the ball is greater than its mass times acceleration
+the force applied to the car doubles its acceleration
+the kinetic energy of the ball increases as its potential energy decreases
+the direction of the displacement of the car is leftward
+
+=====
+
+box on the floor slows down when friction opposes the motion
+the sled gains momentum when the force of gravity is on it
+the momentum of a car is the product of its mass and velocity
+work is done on an object when a force is applied
+an unbalanced force on a block changes its velocity
+the total energy of an isolated system remains constant
+a larger mass on a sled produces a greater acceleration
+VOCABULARY (use ONLY these words, exactly as spelled, all lowercase)
+a ball decreases its kinetic energy when friction opposes it
+an object at rest is at zero momentum
+the momentum of the ball equals the mass of the ball times the velocity
+positive force increases the kinetic momentum
+the ball gains mass when it falls
+on a track the forces on the cart are balanced
+in an isolated system the momentum is conserved
+a force on a block decreases its displacement
+when a force is applied to a cart the acceleration increases
+the velocity of an object increases when a force is applied
+the impulse of a force equals the change in momentum
+the kinetic energy of a ball is zero when it is at rest
+the potential energy of an object is zero when it is at rest
+an isolated system has zero total energy
+the force of friction decreases the velocity of a block
+the momentum of a car is equal to the product of its mass and velocity
+an object at rest has zero momentum
+the motion of an object is influenced by external forces
+the momentum of a rock is zero when it is at rest
+a force on a block increases its displacement
+the total energy of a system is the sum of kinetic and potential energy
+the force of gravity increases the kinetic energy of an object
+an isolated system has zero total momentum
+a force on a car increases its acceleration
+on a track the forces on the sled are balanced
+the momentum of an object is affected by external forces
+the impulse of a force equals the change in momentum
+the kinetic energy of a ball is equal to the product of its mass and velocity
+a system has zero total energy when all forces are balanced
+an object at rest has zero momentum and zero kinetic energy
+the momentum of a car is equal to the product of its mass and velocity
+an isolated system has zero total momentum
+an object in motion has kinetic energy
+a force on a block increases its displacement
+the total energy of a system is the sum of kinetic and potential energy
+the potential energy of an object is zero when it is at rest
+the impulse of a force equals the change in momentum
+the kinetic energy of an object is zero when it is at rest
+an isolated system has zero total momentum
+the velocity of an object increases when a force is applied
+an object has momentum when it is moving
+the momentum of an object is affected by external forces
+the kinetic energy of an object increases when a force is applied
+the force of gravity decreases the velocity of an object
+the momentum of an object is equal to the product of its mass and velocity
+
+=====
+
+mass conserves potential
+gravitational forces equal weight
+work changes kinetic energy
+gravity increases height
+potential energy is created by displacement
+conservation of mechanical energy remains constant
+kinetic energy is increased by displacement
+gravity pulls objects towards ground
+negative work increases potential
+displacement is determined by force and time
+conservation of energy requires work to be done
+gravity is a force that attracts objects
+friction converts kinetic to potential
+potential energy is converted to kinetic
+conservation of energy requires conservation of kinetic
+displacement is negative if velocity is positive
+gravity pulls objects towards the center
+kinetic energy decreases when velocity increases
+conservation of energy requires work to be done
+gravity is a force that affects displacement
+negative work increases potential energy
+conservation of energy requires work to be done
+displacement is positive if velocity is negative
+gravity pulls objects towards the ground
+conservation of mechanical energy requires work to be done
+
+=====
+
+gravity pulls objects towards the center
+the box on the floor is subject to downward weight
+friction decreases the speed of the block
+the cart on the track is balanced by its weight
+the car on the slope is driven by its force
+the box rolls on the floor due to its mass
+the sled on the ramp moves due to its momentum
+a force on the cart increases its acceleration
+the box on the floor has an upward force
+the weight of the ball increases as it falls
+the car on the track is slowed by friction
+the block on the floor is subject to gravity
+a force on the sled increases its speed
+the box on the ramp increases its potential energy
+the weight of the car decreases as it climbs
+the momentum of the block equals its mass times velocity
+the block on the floor decreases its speed
+the car on the track increases its kinetic energy
+the box on the floor has a greater force
+the sled on the ramp increases its potential energy
+friction on the block decreases its speed
+the weight of the ball increases as it falls
+the car on the slope increases its acceleration
+the momentum of the sled equals its mass times velocity
+the block on the floor decreases its potential energy
+the car on the track is driven by its force
+a force on the box increases its displacement
+the weight of the block decreases as it falls
+the block on the track increases its kinetic energy
+the sled on the ramp increases its potential energy
+the cart on the floor has an upward force
+the weight of the car increases as it climbs
+the momentum of the sled equals its mass times direction
+the block on the floor has a greater force
+the car on the slope increases its speed
+the block on the track decreases its potential energy
+a force on the car increases its acceleration
+the weight of the ball decreases as it falls
+the box on the floor decreases its displacement
+the car on the track increases its kinetic energy
+the block on the ramp increases its potential energy
+the sled on the floor decreases its speed
+the block on the track increases its momentum
+friction on the block decreases its speed
+the weight of the car increases as it climbs
+the block on the floor has a greater force
+the momentum of the sled equals its mass times direction
+a force on the car increases its velocity
+the weight of the block decreases as it falls
+the car on the slope increases its potential energy
+the box on the floor has an upward force
+the block on the track increases its speed
+the block on the floor decreases its potential energy
+the car on the track is driven by its force
+a force on the box increases its displacement
+the weight of the ball decreases as it falls
+the momentum of the car equals its mass times velocity
+the block on the ramp increases its kinetic energy
+the sled on the floor decreases its potential energy
+the block on the track increases its momentum
+the car on the floor has an upward force
+the weight of the block decreases as it falls

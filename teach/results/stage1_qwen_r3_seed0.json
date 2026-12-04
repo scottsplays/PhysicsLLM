@@ -1,0 +1,458 @@
+{
+ "name": "stage1_qwen_r3",
+ "seed": 0,
+ "config": {
+  "n_embed": 32,
+  "num_heads": 4,
+  "n_blocks": 3,
+  "block_size": 16,
+  "lr": 0.05,
+  "seed": 0
+ },
+ "steps": 3000,
+ "parameters": 34048,
+ "tokens": 14997,
+ "sentences_kept": 3461,
+ "unique_sentences": 2,
+ "sentences_dropped": 0,
+ "dropped_examples": [],
+ "curve": [
+  {
+   "step": 0,
+   "choice_acc": 0.3958333333333333,
+   "chance": 0.2916666666666667,
+   "top1_acc": 0.02564102564102564,
+   "acc_fact": 0.4444444444444444,
+   "acc_novel": 0.2222222222222222,
+   "acc_relation": 0.5833333333333334,
+   "train_loss": null
+  },
+  {
+   "step": 500,
+   "choice_acc": 0.375,
+   "chance": 0.2916666666666667,
+   "top1_acc": 0.02564102564102564,
+   "acc_fact": 0.4444444444444444,
+   "acc_novel": 0.2222222222222222,
+   "acc_relation": 0.5,
+   "train_loss": 0.1529980321384116
+  },
+  {
+   "step": 1000,
+   "choice_acc": 0.375,
+   "chance": 0.2916666666666667,
+   "top1_acc": 0.02564102564102564,
+   "acc_fact": 0.4444444444444444,
+   "acc_novel": 0.2777777777777778,
+   "acc_relation": 0.4166666666666667,
+   "train_loss": 0.14120912510879977
+  },
+  {
+   "step": 2000,
+   "choice_acc": 0.375,
+   "chance": 0.2916666666666667,
+   "top1_acc": 0.0,
+   "acc_fact": 0.4444444444444444,
+   "acc_novel": 0.2777777777777778,
+   "acc_relation": 0.4166666666666667,
+   "train_loss": 0.1361615835367699
+  },
+  {
+   "step": 3000,
+   "choice_acc": 0.375,
+   "chance": 0.2916666666666667,
+   "top1_acc": 0.02564102564102564,
+   "acc_fact": 0.3888888888888889,
+   "acc_novel": 0.3333333333333333,
+   "acc_relation": 0.4166666666666667,
+   "train_loss": 0.1299080696122582
+  }
+ ],
+ "final_probes": [
+  {
+   "id": "H01",
+   "kind": "fact",
+   "pick": "acceleration",
+   "correct": true,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H02",
+   "kind": "fact",
+   "pick": "acceleration",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H03",
+   "kind": "fact",
+   "pick": "acceleration",
+   "correct": true,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H04",
+   "kind": "fact",
+   "pick": "meters",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H05",
+   "kind": "fact",
+   "pick": "newtons",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H06",
+   "kind": "fact",
+   "pick": "meters",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H07",
+   "kind": "fact",
+   "pick": "meters",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H08",
+   "kind": "fact",
+   "pick": "meters",
+   "correct": true,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H09",
+   "kind": "fact",
+   "pick": "mass",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H10",
+   "kind": "fact",
+   "pick": "speed",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H11",
+   "kind": "fact",
+   "pick": "momentum",
+   "correct": true,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H12",
+   "kind": "fact",
+   "pick": "speed",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H13",
+   "kind": "fact",
+   "pick": "acceleration",
+   "correct": true,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H14",
+   "kind": "fact",
+   "pick": "mass",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H15",
+   "kind": "fact",
+   "pick": "divided",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H16",
+   "kind": "fact",
+   "pick": "system",
+   "correct": true,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H17",
+   "kind": "fact",
+   "pick": "displacement",
+   "correct": true,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H18",
+   "kind": "fact",
+   "pick": "distance",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H19",
+   "kind": "relation",
+   "pick": "greater acceleration",
+   "correct": false,
+   "top1": null,
+   "chance": 0.5
+  },
+  {
+   "id": "H20",
+   "kind": "relation",
+   "pick": "greater acceleration",
+   "correct": true,
+   "top1": null,
+   "chance": 0.5
+  },
+  {
+   "id": "H21",
+   "kind": "relation",
+   "pick": "four times greater",
+   "correct": false,
+   "top1": false,
+   "chance": 0.3333333333333333
+  },
+  {
+   "id": "H22",
+   "kind": "relation",
+   "pick": "four times greater",
+   "correct": true,
+   "top1": null,
+   "chance": 0.3333333333333333
+  },
+  {
+   "id": "H23",
+   "kind": "relation",
+   "pick": "increase kinetic energy",
+   "correct": false,
+   "top1": null,
+   "chance": 0.5
+  },
+  {
+   "id": "H24",
+   "kind": "relation",
+   "pick": "increase kinetic energy",
+   "correct": true,
+   "top1": null,
+   "chance": 0.5
+  },
+  {
+   "id": "H25",
+   "kind": "relation",
+   "pick": "friction acts",
+   "correct": true,
+   "top1": null,
+   "chance": 0.3333333333333333
+  },
+  {
+   "id": "H26",
+   "kind": "relation",
+   "pick": "increases",
+   "correct": true,
+   "top1": false,
+   "chance": 0.5
+  },
+  {
+   "id": "H27",
+   "kind": "relation",
+   "pick": "increases",
+   "correct": false,
+   "top1": false,
+   "chance": 0.5
+  },
+  {
+   "id": "H28",
+   "kind": "relation",
+   "pick": "mass",
+   "correct": false,
+   "top1": false,
+   "chance": 0.3333333333333333
+  },
+  {
+   "id": "H29",
+   "kind": "relation",
+   "pick": "energy",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H30",
+   "kind": "relation",
+   "pick": "distance",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H31",
+   "kind": "novel",
+   "pick": "greater",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H32",
+   "kind": "novel",
+   "pick": "acceleration",
+   "correct": true,
+   "top1": true,
+   "chance": 0.25
+  },
+  {
+   "id": "H33",
+   "kind": "novel",
+   "pick": "acceleration",
+   "correct": true,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H34",
+   "kind": "novel",
+   "pick": "downward",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H35",
+   "kind": "novel",
+   "pick": "potential energy",
+   "correct": false,
+   "top1": null,
+   "chance": 0.25
+  },
+  {
+   "id": "H36",
+   "kind": "novel",
+   "pick": "zero",
+   "correct": true,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H37",
+   "kind": "novel",
+   "pick": "acceleration",
+   "correct": true,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H38",
+   "kind": "novel",
+   "pick": "acceleration",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H39",
+   "kind": "novel",
+   "pick": "thermal energy",
+   "correct": false,
+   "top1": null,
+   "chance": 0.25
+  },
+  {
+   "id": "H40",
+   "kind": "novel",
+   "pick": "half",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H41",
+   "kind": "novel",
+   "pick": "doubles",
+   "correct": true,
+   "top1": false,
+   "chance": 0.3333333333333333
+  },
+  {
+   "id": "H42",
+   "kind": "novel",
+   "pick": "greater",
+   "correct": false,
+   "top1": false,
+   "chance": 0.3333333333333333
+  },
+  {
+   "id": "H43",
+   "kind": "novel",
+   "pick": "time",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H44",
+   "kind": "novel",
+   "pick": "speed",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H45",
+   "kind": "novel",
+   "pick": "greater",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H46",
+   "kind": "novel",
+   "pick": "kinetic energy",
+   "correct": true,
+   "top1": null,
+   "chance": 0.25
+  },
+  {
+   "id": "H47",
+   "kind": "novel",
+   "pick": "accelerates",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  },
+  {
+   "id": "H48",
+   "kind": "novel",
+   "pick": "speed",
+   "correct": false,
+   "top1": false,
+   "chance": 0.25
+  }
+ ],
+ "seconds": 1557.6809809207916
+}
