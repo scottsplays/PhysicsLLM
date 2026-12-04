@@ -7,7 +7,7 @@ compares hosted LLMs, local open models and a Transformer written from scratch (
 **Author:** [Scott Kennedy](https://github.com/scottsplays) · CMPE 259, Fall 2026
 
 - **Report:** `REPORT.pdf` (approach, evaluation, results)
-- **Demo video (about 16 min):** [paste video link]
+- **Demo video (about 16 min):** [https://drive.google.com/file/d/1dyc92JndOW3Qm9de3ATz5qv_OgjQnkiA/view?usp=sharing](https://drive.google.com/file/d/1dyc92JndOW3Qm9de3ATz5qv_OgjQnkiA/view?usp=sharing)
 - **Full user guide:** [`TUTOR.md`](TUTOR.md) (every page, how answers are checked, evaluation details)
 - **Prompt templates:** [`PROMPTS.md`](PROMPTS.md)
 
@@ -63,6 +63,7 @@ One key is enough. GPT-5.4 mini (OpenAI) is the default tutor. Check which model
 It sends each model one tiny request and prints OK or the error. It never prints keys.
 
 **Without any key** these still work:
+
 - the 13 hand-written practice problems, with hints, answer checking and mistake diagnosis;
 - the lessons, diagrams, simulations and calculator;
 - every saved evaluation result;
@@ -113,13 +114,15 @@ The workbook-based evaluations need the workbook (see above). Saved summaries ar
 A decoder-only Transformer written in plain Python on a small `Vector` / `Matrix` library (`tensor.py`).
 NumPy is used only in `mathematics.py`, and there is no PyTorch. It is a study model, not a production
 language model.
+
 - It has a 32-word vocabulary (`poc-corpus.txt`) and only continues text. It cannot answer questions.
 - Its Research lab pages show it training live, its components (embedding, attention, softmax), and how it
-  learns from text written by the LLMs.
+learns from text written by the LLMs.
 - To run it on its own: `pip install -r requirements.txt`, then `streamlit run app.py`.
 - Hosted version: [physicsllm.streamlit.app](https://physicsllm.streamlit.app).
 
 Recorded run (`physics_slm_run.json`):
+
 - **Model:** 3 blocks, width 16, 4 heads, context 16, 7,648 parameters.
 - **Training:** 1,000 steps at learning rate 0.05.
 - **Loss:** validation loss 1.283, compared with 3.466 for uniform guessing.
@@ -141,16 +144,16 @@ Recorded run (`physics_slm_run.json`):
 
 - **Textbook:** OpenStax *University Physics* Vols 1 and 2 (CC BY 4.0).
 - **Workbook:** the AP Physics C workbook problems are used locally only. Only summaries and problem ids are
-  published.
+published.
 - **Written for this project:** the practice problems, lessons and test sets.
 
 ## Use of AI
 
 - I used Claude (Anthropic) throughout this project as a coding and writing assistant. It wrote much of the
-  tutoring application code, the evaluation scripts and test sets, and the first drafts of the README and
-  user guide.
+tutoring application code, the evaluation scripts and test sets, and the first drafts of the README and
+user guide.
 - I designed the project and its requirements, ran every experiment, scored the human-graded results, ran
-  the peer tests, and reviewed, tested and edited all code and text.
+the peer tests, and reviewed, tested and edited all code and text.
 - **I wrote the from-scratch Transformer myself:** `mathematics.py`, `tensor.py`, `Transformer.py` and
-  `dataloader.py`.
+`dataloader.py`.
 - All reported numbers come from saved runs in `evaluation/`.
